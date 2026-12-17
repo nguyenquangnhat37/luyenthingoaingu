@@ -1,0 +1,1115 @@
+{
+ "id": "ha-tinh-2026",
+ "title": "Chuyên Anh Hà Tĩnh 2026–2027",
+ "school": "THPT chuyên Hà Tĩnh",
+ "province": "Hà Tĩnh",
+ "year": 2026,
+ "date": "",
+ "minutes": 150,
+ "source": "Đề Chuyên Anh Hà Tĩnh 2026.txt",
+ "sections": [
+  {
+   "title": "I. LISTENING (5 POINTS)",
+   "parts": [
+    {
+     "type": "listening",
+     "title": "Part 1–3. Listening (25 câu)",
+     "points": 5,
+     "items": [],
+     "graded": false,
+     "range": [
+      1,
+      25
+     ],
+     "note": "Không có file nghe đi kèm đề nên phần này không chấm tự động."
+    }
+   ]
+  },
+  {
+   "title": "II. GRAMMAR AND LEXICAL ITEMS (5 POINTS)",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Part 1. Choose the best option (câu 26–45 = câu 1–20 trong đề).",
+     "points": 2.5,
+     "items": [
+      {
+       "n": 26,
+       "q": "Weather ______, we will start tomorrow.",
+       "options": [
+        "permitting",
+        "permits",
+        "will permit",
+        "is permitting"
+       ],
+       "answer": 0,
+       "explain": "Weather permitting = nếu thời tiết cho phép (mệnh đề tuyệt đối)."
+      },
+      {
+       "n": 27,
+       "q": "John’s father bought him a(n) ______ bike as a birthday gift.",
+       "options": [
+        "blue Japanese expensive",
+        "expensive Japanese blue",
+        "Japanese expensive blue",
+        "expensive blue Japanese"
+       ],
+       "answer": 3,
+       "explain": "Trật tự tính từ: ý kiến (expensive) – màu (blue) – nguồn gốc (Japanese)."
+      },
+      {
+       "n": 28,
+       "q": "Let’s not decide yet where to stop on the journey – we’ll just play it by ______ and see how we feel.",
+       "options": [
+        "lip",
+        "eye",
+        "ear",
+        "hand"
+       ],
+       "answer": 2,
+       "explain": "play it by ear = tùy cơ ứng biến."
+      },
+      {
+       "n": 29,
+       "q": "This museum is known ______ since the 20th century.",
+       "options": [
+        "to be building",
+        "having been built",
+        "to build",
+        "to have been built"
+       ],
+       "answer": 3,
+       "explain": "be known to have been built (bị động, hoàn thành – xảy ra trước)."
+      },
+      {
+       "n": 30,
+       "q": "It is wrongly believed that natural resources will never be used ______.",
+       "options": [
+        "off",
+        "out",
+        "away",
+        "up"
+       ],
+       "answer": 3,
+       "explain": "use up = dùng cạn kiệt."
+      },
+      {
+       "n": 31,
+       "q": "I don't suppose he will be a good leader, ______?",
+       "options": [
+        "do I",
+        "will I",
+        "will he",
+        "doesn’t he"
+       ],
+       "answer": 2,
+       "explain": "I don't suppose + mệnh đề → câu hỏi đuôi theo mệnh đề sau, đảo nghĩa: will he?"
+      },
+      {
+       "n": 32,
+       "q": "This morning, I awoke with an ______sense of foreboding which I could find no reason for.",
+       "options": [
+        "intelligible",
+        "intangible",
+        "intensive",
+        "indelible"
+       ],
+       "answer": 1,
+       "explain": "intangible = mơ hồ, không rõ ràng."
+      },
+      {
+       "n": 33,
+       "q": "The firm went bankrupt and their shares became ______.",
+       "options": [
+        "priceless",
+        "unworthy",
+        "invaluable",
+        "worthless"
+       ],
+       "answer": 3,
+       "explain": "worthless = vô giá trị (priceless/invaluable = vô giá)."
+      },
+      {
+       "n": 34,
+       "q": "Most whole milk undergoes homogenization, ______ hot milk is pumped through valves to break up and permanently disperse the fat globules.",
+       "options": [
+        "which is a process",
+        "a process",
+        "which process",
+        "a process in which"
+       ],
+       "answer": 3,
+       "explain": "a process in which … = một quá trình mà trong đó …"
+      },
+      {
+       "n": 35,
+       "q": "One way to let off ______ after a stressful day is to take some vigorous exercise.",
+       "options": [
+        "steam",
+        "tension",
+        "cloud",
+        "sweat"
+       ],
+       "answer": 0,
+       "explain": "let off steam = xả stress."
+      },
+      {
+       "n": 36,
+       "q": "It _____ my mind yesterday that you must be a bit short of staff – Shall I send someone to help out?",
+       "options": [
+        "took",
+        "had",
+        "crossed",
+        "washed"
+       ],
+       "answer": 2,
+       "explain": "cross one's mind = chợt nghĩ ra."
+      },
+      {
+       "n": 37,
+       "q": "______ in this national park has declined from a few thousand to a few hundred for the past ten years.",
+       "options": [
+        "The number of tigers",
+        "For a number of tigers",
+        "A number of tigers",
+        "That the number of tigers"
+       ],
+       "answer": 0,
+       "explain": "The number of + N số nhiều + V số ít."
+      },
+      {
+       "n": 38,
+       "q": "My mother ______ most of her time to taking care of my family.",
+       "options": [
+        "assigns",
+        "devotes",
+        "allocates",
+        "distributes"
+       ],
+       "answer": 1,
+       "explain": "devote time to V-ing = dành thời gian cho."
+      },
+      {
+       "n": 39,
+       "q": "You gave me some useful advice. ______, I couldn’t have finished my report.",
+       "options": [
+        "Otherwise",
+        "However",
+        "Moreover",
+        "Therefore"
+       ],
+       "answer": 0,
+       "explain": "Otherwise = Nếu không thì."
+      },
+      {
+       "n": 40,
+       "q": "The film lasted every three hours with ______ of 15 minutes between part one and part two.",
+       "options": [
+        "a pause",
+        "an interruption",
+        "an interval",
+        "a stop"
+       ],
+       "answer": 2,
+       "explain": "an interval = giờ nghỉ giữa hai phần."
+      },
+      {
+       "n": 41,
+       "q": "______ he works, he cannot earn enough to support his growing children.",
+       "options": [
+        "How hard",
+        "However hard",
+        "No matter hard",
+        "So hard as"
+       ],
+       "answer": 1,
+       "explain": "However + adj/adv + S + V = dù … đến đâu."
+      },
+      {
+       "n": 42,
+       "q": "I’d rather you a noise last night; I couldn’t concentrate on my work.",
+       "options": [
+        "wouldn’t make",
+        "didn’t make",
+        "hadn’t made",
+        "haven’t made"
+       ],
+       "answer": 2,
+       "explain": "would rather sb had V3 (ước điều trái quá khứ – \"last night\")."
+      },
+      {
+       "n": 43,
+       "q": "I may look half asleep, but I can assure you I am ______ awake.",
+       "options": [
+        "wide",
+        "well",
+        "full",
+        "broad"
+       ],
+       "answer": 0,
+       "explain": "wide awake = hoàn toàn tỉnh táo."
+      },
+      {
+       "n": 44,
+       "q": "Sarah and I ________ reserved the room in the same hotel. She was very surprised to see me there.",
+       "options": [
+        "practically",
+        "intentionally",
+        "deliberately",
+        "coincidentally"
+       ],
+       "answer": 3,
+       "explain": "coincidentally = tình cờ (cô ấy bất ngờ khi gặp tôi)."
+      },
+      {
+       "n": 45,
+       "q": "Searching for one man in this city is like looking for a ________.",
+       "options": [
+        "salt of the earth",
+        "sand in the desert",
+        "needle in a haystack",
+        "drop in the ocean"
+       ],
+       "answer": 2,
+       "explain": "look for a needle in a haystack = mò kim đáy bể."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "title": "Part 2. Write the correct FORM of each capital word (câu 46–55 = câu 21–30).",
+     "points": 1.25,
+     "items": [
+      {
+       "n": 46,
+       "answers": [
+        "essential"
+       ],
+       "explain": "the essential part = vai trò thiết yếu.",
+       "base": "ESSENCE"
+      },
+      {
+       "n": 47,
+       "answers": [
+        "mediators",
+        "mediator"
+       ],
+       "explain": "from advisers or mediators into listeners (danh từ chỉ người, song song với advisers).",
+       "base": "MEDIATE"
+      },
+      {
+       "n": 48,
+       "answers": [
+        "stability"
+       ],
+       "explain": "offer support and stability = sự ổn định.",
+       "base": "STABLE"
+      },
+      {
+       "n": 49,
+       "answers": [
+        "underlying"
+       ],
+       "explain": "the underlying sense of responsibility = ý thức trách nhiệm tiềm ẩn.",
+       "base": "UNDERLIE"
+      },
+      {
+       "n": 50,
+       "answers": [
+        "absolutely"
+       ],
+       "explain": "absolutely dependable = hoàn toàn đáng tin cậy.",
+       "base": "ABSOLUTE"
+      },
+      {
+       "n": 51,
+       "answers": [
+        "rebellious"
+       ],
+       "explain": "Rebellious children = trẻ nổi loạn.",
+       "base": "REBEL"
+      },
+      {
+       "n": 52,
+       "answers": [
+        "feeling"
+       ],
+       "explain": "convey this feeling = truyền đạt cảm giác này.",
+       "base": "FEEL"
+      },
+      {
+       "n": 53,
+       "answers": [
+        "outlooks",
+        "outlook"
+       ],
+       "explain": "changing outlooks = quan điểm thay đổi.",
+       "base": "LOOK"
+      },
+      {
+       "n": 54,
+       "answers": [
+        "weakened",
+        "weakening"
+       ],
+       "explain": "has eroded … and weakened … (song song).",
+       "base": "WEAK"
+      },
+      {
+       "n": 55,
+       "answers": [
+        "traditional"
+       ],
+       "explain": "traditional belief = niềm tin truyền thống.",
+       "base": "TRADITION"
+      }
+     ],
+     "passage": "The role of grandparents in children’s upbringing\n\nThe word grandparents is descriptive of the unique dual parenting role that this generation assume. It emphasises the ___ (46. ESSENCE) ___ part they play in family life. With a wealth of old world experience behind them, and with the unique ability to metamorphose from advisers or ___ (47. MEDIATE) ___ into listeners or friends, they can offer support and ___ (48. STABLE) ___ in an ever-changing world.\n\nThe ___ (49. UNDERLIE) ___ sense of responsibility that goes with this is tremendous. Grandparents perform a balancing act between the needs of their adult children and those of their grandchildren. This role is varied. It is imperial at times, muted at others. It goes underground whenever required, but it is solid and ___ (50. ABSOLUTE) ___ dependable.\n\nGrandparents often bridge the gap between parents and their children. ___ (51. REBEL) ___ children who are trying to find their feet are almost always at loggerheads with their parents. The role of grandparents can be very important provided they act as impartial judges and are able to convey this ___ (52. FEEL) ___ to both parties. Grandchildren prefer to listen to their grandparents rather than their parents, who often find themselves up against a brick wall.\n\nOne important thing, which seems to be missing in the lives of children today, is a sense of family, values, beliefs and principles. This is where the grandparents step in. However, instilling beliefs and values is not as easy as it was fifty or sixty years ago. Then, no questions were asked and there was an implicit sense of trust. With changing times and changing ___ (53. LOOK) ___, children have started to question the validity of everything around them. Globalisation has eroded their sense of belonging and ___ (54. WEAK) ___ identification with their roots. Science and technology force them to doubt every ___ (55. TRADITION) ___ belief. It’s grandparents who can teach them to appreciate cultural traditions and inform their moral development."
+    },
+    {
+     "type": "gap",
+     "title": "Part 3. Match A with B and use the full phrases (câu 56–65 = câu 31–40).",
+     "points": 1.25,
+     "items": [
+      {
+       "n": 56,
+       "answers": [
+        "identity theft"
+       ],
+       "explain": "identity theft = đánh cắp danh tính.",
+       "q": "After clicking a fake link, he discovered that his bank account had been drained - a classic case of ___."
+      },
+      {
+       "n": 57,
+       "answers": [
+        "safety protocol"
+       ],
+       "explain": "safety protocol = quy trình an toàn.",
+       "q": "Before entering the chemical storage area, all staff must follow the ___ and sign the logbook."
+      },
+      {
+       "n": 58,
+       "answers": [
+        "warranty claim"
+       ],
+       "explain": "file a warranty claim = yêu cầu bảo hành.",
+       "q": "The device stopped working within two weeks, so she filed a ___ with the manufacturer."
+      },
+      {
+       "n": 59,
+       "answers": [
+        "market volatility"
+       ],
+       "explain": "market volatility = biến động thị trường.",
+       "q": "Because of recent events, investors have become cautious about ___ in emerging markets."
+      },
+      {
+       "n": 60,
+       "answers": [
+        "communication breakdown"
+       ],
+       "explain": "communication breakdown = đổ vỡ trong giao tiếp.",
+       "q": "The delay was caused not by lack of effort but by a ___ between departments."
+      },
+      {
+       "n": 61,
+       "answers": [
+        "subject to approval"
+       ],
+       "explain": "subject to approval = phải được phê duyệt.",
+       "q": "The scholarship is ___ by the selection committee, so meeting the criteria does not guarantee an award."
+      },
+      {
+       "n": 62,
+       "answers": [
+        "fit for purpose"
+       ],
+       "explain": "fit for purpose = phù hợp mục đích sử dụng.",
+       "q": "The supplier promised “high performance”, but the parts were not ___ for industrial use."
+      },
+      {
+       "n": 63,
+       "answers": [
+        "prone to overheating"
+       ],
+       "explain": "prone to overheating = dễ bị quá nhiệt.",
+       "q": "If the laptop is ___, check whether the fan is blocked and stop using it immediately."
+      },
+      {
+       "n": 64,
+       "answers": [
+        "capable of recovery"
+       ],
+       "explain": "capable of recovery = có khả năng hồi phục.",
+       "q": "After the shock, he seemed calm in public, but still ___ with proper support."
+      },
+      {
+       "n": 65,
+       "answers": [
+        "consistent with the contract"
+       ],
+       "explain": "consistent with the contract = phù hợp với hợp đồng.",
+       "q": "Your cancellation request is only valid if it is ___, especially the notice period clause."
+      }
+     ],
+     "instr": "Cột A: prone, consistent, fit, identity, market, warranty, communication, safety, capable, subject. Cột B: of recovery, theft, to approval, protocol, claim, to overheating, with the contract, volatility, for purpose, breakdown."
+    }
+   ]
+  },
+  {
+   "title": "III. READING (5 POINTS)",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Part 1. Choose the answer that best fits each gap (câu 66–75 = câu 1–10).",
+     "points": 1.25,
+     "items": [
+      {
+       "n": 66,
+       "q": "",
+       "options": [
+        "undergone",
+        "undertaken",
+        "underachieved",
+        "understated"
+       ],
+       "answer": 0,
+       "explain": "undergo changes = trải qua thay đổi."
+      },
+      {
+       "n": 67,
+       "q": "",
+       "options": [
+        "forward",
+        "back",
+        "from",
+        "toward"
+       ],
+       "answer": 1,
+       "explain": "date back to = có từ thời."
+      },
+      {
+       "n": 68,
+       "q": "",
+       "options": [
+        "padding",
+        "upholstery",
+        "newsprint",
+        "blotter"
+       ],
+       "answer": 2,
+       "explain": "newsprint = giấy in báo."
+      },
+      {
+       "n": 69,
+       "q": "",
+       "options": [
+        "luxurious",
+        "exclusive",
+        "fancy",
+        "affordable"
+       ],
+       "answer": 3,
+       "explain": "making it affordable = khiến giá phải chăng."
+      },
+      {
+       "n": 70,
+       "q": "",
+       "options": [
+        "shelf",
+        "press",
+        "client",
+        "bureau"
+       ],
+       "answer": 1,
+       "explain": "go to press = được đưa đi in."
+      },
+      {
+       "n": 71,
+       "q": "",
+       "options": [
+        "subscribers",
+        "biographers",
+        "editors",
+        "browsers"
+       ],
+       "answer": 0,
+       "explain": "newspaper subscribers = người đặt báo dài hạn."
+      },
+      {
+       "n": 72,
+       "q": "",
+       "options": [
+        "contraction",
+        "alternation",
+        "explosion",
+        "deflation"
+       ],
+       "answer": 2,
+       "explain": "the explosion in the users of technology = sự bùng nổ."
+      },
+      {
+       "n": 73,
+       "q": "",
+       "options": [
+        "turn",
+        "swap",
+        "refill",
+        "lieu"
+       ],
+       "answer": 3,
+       "explain": "in lieu of = thay cho."
+      },
+      {
+       "n": 74,
+       "q": "",
+       "options": [
+        "adapted",
+        "adopted",
+        "traded",
+        "bartered"
+       ],
+       "answer": 0,
+       "explain": "adapt to = thích nghi với."
+      },
+      {
+       "n": 75,
+       "q": "",
+       "options": [
+        "bound",
+        "niche",
+        "leap",
+        "hassle"
+       ],
+       "answer": 1,
+       "explain": "have a niche = có chỗ đứng riêng."
+      }
+     ],
+     "passage": "The newspaper has been a part of our daily life for several centuries. They have been a way for the public to be informed of important events that are occurring around the world. Newspapers have ___ (66) ___ dramatic changes over the course of history. Some of the earliest newspapers date ___ (67) ___ to Ancient Rome where important announcements were carved in stone tablets and placed in highly populated areas where citizens could be informed of the announcements. The biggest change was printing them on ___ (68) ___ and use of the printing machine. By automating the production of the newspaper, the number of papers available to the public greatly increased, while making it ___ (69) ___ for people to purchase one. These developments led to a boom in the newspaper industry where several different newspapers started to appear in major cities, and morning, afternoon and evening editions went to ___ (70) ___ in large numbers. These papers gave readers news, weather, sports and other features that informed and entertained them.\n\nHowever, newspaper costs continued to rise and the number of newspaper ___ (71) ___ continued to fall. This led to a vast reduction in the number of newspapers and newspaper editions in every market. In addition, with the ___ (72) ___ in the users of technology, the public no longer needed the newspaper for its source of information. In ___ (73) ___ of the paper, people started to take other media such as radio, television and the Internet as an information source. In recent years, newspapers and other media have ___ (74) ___ to the changing technology environment by starting to offer online editions to cater to the needs of the public. In the future, the trend towards more electronic delivery of the news will continue with more emphasis on the Internet, social media and other electronic delivery methods. However, while the method of delivery is changing, the newspaper and the industry still have a ___ (75) ___ in the world."
+    },
+    {
+     "type": "gap",
+     "title": "Part 2. Fill each gap with ONE word (câu 76–85 = câu 11–20).",
+     "points": 1.25,
+     "items": [
+      {
+       "n": 76,
+       "answers": [
+        "their"
+       ],
+       "explain": "predecessors from their homeland = người đi trước từ quê hương của họ."
+      },
+      {
+       "n": 77,
+       "answers": [
+        "pace",
+        "rate",
+        "growth",
+        "spread",
+        "progress"
+       ],
+       "explain": "the rapid pace of industrialization = tốc độ công nghiệp hóa."
+      },
+      {
+       "n": 78,
+       "answers": [
+        "view"
+       ],
+       "explain": "confirm the point of view that … = củng cố quan điểm rằng."
+      },
+      {
+       "n": 79,
+       "answers": [
+        "for"
+       ],
+       "explain": "Paid for by … = được chi trả bằng."
+      },
+      {
+       "n": 80,
+       "answers": [
+        "will",
+        "can",
+        "would",
+        "shall"
+       ],
+       "explain": "ensures that retired persons will get … = đảm bảo người nghỉ hưu sẽ nhận được."
+      },
+      {
+       "n": 81,
+       "answers": [
+        "aid",
+        "assistance",
+        "rescue",
+        "help"
+       ],
+       "explain": "come to sb's aid = giúp đỡ ai."
+      },
+      {
+       "n": 82,
+       "answers": [
+        "until",
+        "till"
+       ],
+       "explain": "wait until age 65 = chờ đến 65 tuổi."
+      },
+      {
+       "n": 83,
+       "answers": [
+        "enough",
+        "sufficient"
+       ],
+       "explain": "not have enough money = không đủ tiền."
+      },
+      {
+       "n": 84,
+       "answers": [
+        "up"
+       ],
+       "explain": "make up the deficit = bù đắp thâm hụt."
+      },
+      {
+       "n": 85,
+       "answers": [
+        "being"
+       ],
+       "explain": "is still being debated = vẫn đang được tranh luận."
+      }
+     ],
+     "passage": "Traditionally in America, helping the poor was a matter for private charities or local government. Arriving immigrants depended mainly on predecessors from ___ (76) ___ homeland to help them start a new life. In the late 19th and early 20th centuries, several European nations instituted public – welfare programs. But such a movement was slow to take hold in the United States because the rapid ___ (77) ___ of industrialization and the ready availability of farmland seemed to confirm the points of ___ (78) ___ that anyone who was willing to work could find a job.\n\nMost of the programs started during the Depression era were temporary relief measures, but one of the programs - Social Security - has become an American institution. Paid ___ (79) ___ by deduction from the paychecks of working people, Social Security ensures that retired persons ___ (80) ___ get a modest monthly income, provides people with unemployment insurance, disability insurance, and comes to their ___ (81) ___. Social Security payments to retired persons can start at age 62, but many wait ___ (82) ___ age 65, when the payments are slightly higher. Recently, there has been concern that the Social Security fund may not have ___ (83) ___ money to fulfill its obligations in the 21st century, when the population of elderly Americans is expected to increase dramatically. Policy makers have proposed various ways to make ___ (84) ___ the anticipated deficit, but a long- term solution is still ___ (85) ___ debated."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 3. Questions 21–24 (câu 86–89). Choose the correct heading.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 86,
+       "q": "Paragraph B",
+       "options": [
+        "Restoring control by making impulsive use less convenient",
+        "A popular label for a mind that feels crowded and restless",
+        "Why adolescents are more susceptible to this pattern",
+        "The hidden cost to deep learning and mental stamina",
+        "A small habit that quietly consumes more time than expected",
+        "Online enjoyment should not be treated as the enemy",
+        "Why unpredictability keeps users engaged",
+        "A broader lesson about defending attention in modern life"
+       ],
+       "answer": 1,
+       "explain": "B: không phải chẩn đoán y khoa mà là cách nói chỉ trạng thái đầu óc \"crowded\", bồn chồn."
+      },
+      {
+       "n": 87,
+       "q": "Paragraph C",
+       "options": [
+        "Restoring control by making impulsive use less convenient",
+        "A popular label for a mind that feels crowded and restless",
+        "Why adolescents are more susceptible to this pattern",
+        "The hidden cost to deep learning and mental stamina",
+        "A small habit that quietly consumes more time than expected",
+        "Online enjoyment should not be treated as the enemy",
+        "Why unpredictability keeps users engaged",
+        "A broader lesson about defending attention in modern life"
+       ],
+       "answer": 6,
+       "explain": "C: nội dung khó đoán trước khiến não luôn cảnh giác → bị \"móc\" sự chú ý."
+      },
+      {
+       "n": 88,
+       "q": "Paragraph E",
+       "options": [
+        "Restoring control by making impulsive use less convenient",
+        "A popular label for a mind that feels crowded and restless",
+        "Why adolescents are more susceptible to this pattern",
+        "The hidden cost to deep learning and mental stamina",
+        "A small habit that quietly consumes more time than expected",
+        "Online enjoyment should not be treated as the enemy",
+        "Why unpredictability keeps users engaged",
+        "A broader lesson about defending attention in modern life"
+       ],
+       "answer": 3,
+       "explain": "E: hậu quả học tập – giảm khả năng chú ý bền bỉ (\"shrinking appetite for sustained attention\")."
+      },
+      {
+       "n": 89,
+       "q": "Paragraph H",
+       "options": [
+        "Restoring control by making impulsive use less convenient",
+        "A popular label for a mind that feels crowded and restless",
+        "Why adolescents are more susceptible to this pattern",
+        "The hidden cost to deep learning and mental stamina",
+        "A small habit that quietly consumes more time than expected",
+        "Online enjoyment should not be treated as the enemy",
+        "Why unpredictability keeps users engaged",
+        "A broader lesson about defending attention in modern life"
+       ],
+       "answer": 0,
+       "explain": "H: tạo \"friction\" – tắt thông báo, để điện thoại xa → giảm dùng theo phản xạ."
+      }
+     ],
+     "passage": "Brain Rot\n\nA. A teenager opens a phone while waiting for the kettle to boil and promises to watch just one short video. A few minutes later, the water is cold, the homework has not begun, and ten unrelated clips have already passed across the screen. None of them was particularly memorable, yet together they created a strange mental fog. This experience is now often described online as “brain rot” - a phrase that sounds humorous at first, but points to a serious concern about how constant low-value stimulation may shape the way young people think, feel, and focus.\n\nB. The expression does not refer to a medical diagnosis, nor does it mean that a person’s intelligence is literally disappearing. Instead, it is a cultural shorthand for the dull, restless, overloaded state that can follow hours of consuming fragmented, repetitive, or trivial content. In that state, the mind is not empty; it is crowded. Thoughts feel jumpy rather than clear. Silence becomes uncomfortable. Even when a teenager wants to concentrate, the brain seems to keep asking for one more tiny burst of novelty.\n\nC. One reason this pattern is so difficult to resist is that digital platforms rarely provide stimulation in a steady, predictable form. They rely on interruption, surprise, and rapid contrast. A user may encounter a joke, then a beauty tip, then a conspiracy theory, then a heartbreaking story, all within a single minute. Because the next post might be funnier, stranger, or more emotionally intense than the last, the brain remains alert. This constant state of anticipation keeps attention hooked, even when the overall experience is unsatisfying.\n\nD. Teenagers are especially exposed to this pattern, not because they are careless, but because adolescence is a period when identity, belonging, and curiosity matter enormously. Young people are naturally more attentive to trends, peer approval, and social signals. At the same time, the parts of the brain responsible for long-term planning and self-regulation are still developing. This means that a teenager trying to revise for an exam is not simply choosing between study and entertainment. They are negotiating with a digital system built to feel immediate, personal, and difficult to leave.\n\nE. The academic consequences are easy to underestimate. Brain rot does not usually make students forget everything they know, but it can weaken the habits required for demanding learning. When the mind becomes used to constant novelty, slower forms of thought begin to feel unusually heavy. Reading a dense passage, solving a multi-step problem, or drafting a careful essay may seem less rewarding than they once did, not because these activities have changed, but because the student's tolerance for delay and effort has been reduced. In other words, the issue is not only distraction; it is a shrinking appetite for sustained attention.\n\nF. The emotional effects can be just as important. Many teenagers report feeling both overstimulated and strangely flat after long periods online. They have consumed dozens of images and opinions, yet feel less satisfied, not more. Some begin to treat every topic ironically, as if seriousness itself were embarrassing. Others compare their ordinary lives with endlessly edited versions of other people's success, beauty, or confidence. Over time, this can produce a mix of envy, numbness, insecurity, and low-level exhaustion that is difficult to name but hard to ignore.\n\nG. Still, it would be simplistic to blame every online habit for this problem. Not all entertainment is mindless, and not every hour on a screen is wasted. Teenagers also use digital spaces to learn, create, organize, and stay connected. The danger appears when passive consumption starts replacing richer forms of engagement - reading for depth, speaking face to face, making something original, or even allowing boredom to exist for a while. Brain rot, then, is less about technology itself than about imbalance.\n\nH. The most realistic solutions are usually small rather than dramatic. Deleting every app may sound impressive, but many students benefit more from introducing friction into their habits. Turning off non- essential notifications, moving social apps off the home screen, setting a fixed moment to check messages, or keeping the phone out of reach while studying can all reduce automatic use. Equally important is rebuilding tolerance for slower experiences. The first ten minutes of reading or revising may feel uncomfortable after weeks of fragmented scrolling, but that discomfort is not failure. It is evidence that attention is being trained again.\n\nI. In the end, brain rot is not merely a trendy insult about internet culture. It reflects a deeper struggle over what deserves our attention and how easily that attention can be manipulated. For teenagers growing up in an economy built around clicks, swipes, and endless refreshes, protecting the mind may require more than willpower. It may require deliberate habits, critical awareness, and the courage to choose depth when the world keeps offering speed.",
+     "labels": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii"
+     ],
+     "shared": true
+    },
+    {
+     "type": "mcq",
+     "title": "Part 3. Questions 25–30 (câu 90–95). TRUE / FALSE / NOT GIVEN",
+     "points": 0.75,
+     "items": [
+      {
+       "n": 90,
+       "q": "The passage presents brain rot as an officially recognized psychological disorder.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "B: \"does not refer to a medical diagnosis\" → FALSE."
+      },
+      {
+       "n": 91,
+       "q": "The writer suggests that online feeds are compelling partly because users cannot reliably predict what will appear next.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 0,
+       "explain": "C: \"Because the next post might be funnier, stranger…, the brain remains alert\" → TRUE."
+      },
+      {
+       "n": 92,
+       "q": "According to the passage, teenagers mainly struggle with brain rot because they usually have more homework than adults.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "D nêu lý do là đặc điểm tuổi vị thành niên (bản sắc, não bộ đang phát triển), không phải vì nhiều bài tập hơn người lớn → FALSE (có thể tranh luận NG)."
+      },
+      {
+       "n": 93,
+       "q": "The text indicates that frequent exposure to rapid, low-value content may reduce a student’s willingness to persist with demanding tasks.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 0,
+       "explain": "E: \"the student's tolerance for delay and effort has been reduced\" → TRUE."
+      },
+      {
+       "n": 94,
+       "q": "The writer argues that enjoyable online content should be eliminated completely if students want to improve their focus.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "G: \"Not all entertainment is mindless\"; H: xóa mọi ứng dụng không phải giải pháp tốt nhất → FALSE."
+      },
+      {
+       "n": 95,
+       "q": "The passage states that schools have already introduced compulsory lessons to teach students how to avoid brain rot.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 2,
+       "explain": "Bài không nhắc tới việc trường học đưa vào bài học bắt buộc → NOT GIVEN."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "title": "Part 4. Choose the best answer (câu 96–105 = câu 31–40).",
+     "points": 1.25,
+     "items": [
+      {
+       "n": 96,
+       "q": "What is the primary purpose of the passage?",
+       "options": [
+        "To describe the physical characteristics of horses and their evolution.",
+        "To argue that horses are superior to other zodiac animals in terms of reflection.",
+        "To explore the multifaceted significance of horses beyond common stereotypes.",
+        "To explain how horses are used in modern therapeutic practices."
+       ],
+       "answer": 2,
+       "explain": "Bài khám phá ý nghĩa nhiều mặt của loài ngựa vượt ra ngoài định kiến quen thuộc."
+      },
+      {
+       "n": 97,
+       "q": "The word escort in paragraph 2 is closest in meaning to ______.",
+       "options": [
+        "accompany",
+        "supervise",
+        "externalize",
+        "enslave"
+       ],
+       "answer": 0,
+       "explain": "escort = accompany (đi kèm, hộ tống)."
+      },
+      {
+       "n": 98,
+       "q": "According to the passage, what was the horse’s main survival strategy in its early evolution?",
+       "options": [
+        "Using vigilance and rapid absconding",
+        "Relying on group hunting techniques",
+        "Adapting to aquatic environments",
+        "Developing strong defensive weapons like claws and fangs"
+       ],
+       "answer": 0,
+       "explain": "\"their evolutionary survival depended … on heightened awareness and rapid escape\"."
+      },
+      {
+       "n": 99,
+       "q": "What can be inferred about the relationship between humans and horses?",
+       "options": [
+        "Humans completely controlled horses.",
+        "The relationship involved both control and cooperation.",
+        "Horses were only used in farming and transporting goods.",
+        "Horses were rarely used outside war."
+       ],
+       "answer": 1,
+       "explain": "\"communication rather than control… mutual understanding\" nhưng ngựa vẫn \"under human control\" → vừa kiểm soát vừa hợp tác."
+      },
+      {
+       "n": 100,
+       "q": "The word subtle in paragraph 9 is closest in meaning to ______.",
+       "options": [
+        "blatant",
+        "discernible",
+        "indistinct",
+        "legible"
+       ],
+       "answer": 2,
+       "explain": "subtle = tinh tế, khó nhận ra ≈ indistinct."
+      },
+      {
+       "n": 101,
+       "q": "The word they in paragraph 10 refers to ______.",
+       "options": [
+        "settings",
+        "disabilities",
+        "opportunities",
+        "horses"
+       ],
+       "answer": 3,
+       "explain": "\"they provide immediate feedback\" – they = horses."
+      },
+      {
+       "n": 102,
+       "q": "What best describes the author’s attitude?",
+       "options": [
+        "Neutral and scientific",
+        "Critical",
+        "Indifferent",
+        "Appreciative and analytical"
+       ],
+       "answer": 3,
+       "explain": "Tác giả trân trọng và phân tích sâu sắc."
+      },
+      {
+       "n": 103,
+       "q": "Which best summarizes the passage?",
+       "options": [
+        "Horses symbolize both speed and spirit during human civilization.",
+        "Horses represent a complex mix of symbolism, history, and sensitivity.",
+        "Horses evolved from small animals into strong ones over millions of years.",
+        "Horses play crucial roles in farming, transportation and military today."
+       ],
+       "answer": 1,
+       "explain": "Ngựa = sự kết hợp phức tạp của biểu tượng, lịch sử và sự nhạy cảm."
+      },
+      {
+       "n": 104,
+       "q": "Where in the passage (bracketing [A], [B], [C], [D]) does the following sentence best fit? “In this sense, the horse’s legacy is not confined to the past but continues to evolve in unexpected ways.”",
+       "options": [
+        "[A]",
+        "[B]",
+        "[C]",
+        "[D]"
+       ],
+       "answer": 2,
+       "explain": "[C] nằm ngay sau đoạn về trị liệu: di sản của ngựa \"continues to evolve in unexpected ways\"."
+      },
+      {
+       "n": 105,
+       "q": "What does the author imply about zodiac symbols?",
+       "options": [
+        "They are meaningless.",
+        "They oversimplify reality.",
+        "They are completely accurate.",
+        "They should be replaced."
+       ],
+       "answer": 1,
+       "explain": "\"zodiac traditions may present the horse in simplified terms, the reality is far more complex\"."
+      }
+     ],
+     "passage": "When the Lunar New Year turns toward the Year of the Horse, many people instinctively associate it with energy, freedom, and restless ambition. The horse, in popular imagination, is a creature of movement and vitality, embodying both independence and charisma. Yet this familiar image, though appealing, captures only a fraction of the horse’s true significance. The horse is not merely a symbol of speed or spirit; it is one of the few animals that has fundamentally shaped the trajectory of human civilization.\n\nWhat makes the horse particularly fascinating, especially in a year such as Bính Ngọ, is its unique position between myth and reality. Unlike purely mythical creatures, the horse has lived alongside humans for thousands of years, occupying both practical and symbolic roles. It has pulled ploughs, carried messengers, transported goods, and enabled military campaigns. In doing so, it did not simply escort human progress - it actively transformed it. Entire trade networks expanded because of the horse, and political power was often determined by mobility, which horses made possible.\n\nOne of the lesser-known facts about horses is that, despite their strength and imposing presence, they are biologically prey animals. This may seem counterintuitive, as horses are often perceived as powerful and dominant. However, their evolutionary survival depended not on aggression but on heightened awareness and rapid escape. This explains their extraordinary sensitivity. Horses can detect subtle changes in human body language, tone, and emotional state. Long before a person speaks, a horse may already “read” their tension or calmness.\n\nThis sensitivity has shaped the way horses appear in literature and folklore. They are frequently depicted not merely as tools but as perceptive companions. Unlike animals that are portrayed as blindly loyal or entirely independent, horses occupy a middle ground. They respond, interpret, and adapt. Skilled riders often emphasize that working with a horse requires communication rather than control. True horsemanship is not about domination but about mutual understanding.\n\n[A] From an evolutionary perspective, the modern horse is the result of a long and complex transformation. Its earliest ancestors were small, forest-dwelling creatures, quite unlike the large, fast animals we recognize today. Over millions of years, as environments changed, horses adapted by developing longer limbs, stronger bodies, and a single hoof that enabled efficient movement across open landscapes. Speed became a defining characteristic, not as a luxury, but as a necessity for survival.\n\nThe domestication of horses marked a turning point in human history. Once humans learned not only to tame but also to breed and train horses, the impact was profound. Travel became faster, communication more efficient, and warfare more dynamic. Armies gained mobility, and trade routes expanded dramatically. In many ways, the horse reduced distances between communities, making the world more interconnected long before modern technology existed. [B]\n\nYet the symbolic meaning of the horse often goes beyond its practical contributions. Humans have long associated horses with freedom, even though most horses have lived under human control. This apparent contradiction reveals something deeper about human psychology. The horse represents not literal freedom, but the idea of untamed energy - the sense that something essential cannot be entirely subdued. A galloping horse appears to embody motion itself, as if vitality were made visible.\n\nThis symbolic power is reflected in art and culture. Artists across centuries have struggled to capture the dynamic movement of horses. Before the invention of photography, depicting motion was a significant artistic challenge, and the horse became a central subject for this exploration. Equestrian statues, in particular, attempt to freeze a moment of motion, presenting strength and balance in a static form. Yet even in stillness, the horse seems to resist immobility.\n\nAnother often overlooked aspect of horses is their social intelligence. Horses live in structured groups where communication is subtle but effective. They use body language, posture, and movement to establish relationships and maintain order. Leadership within a herd is not always based on strength alone; calmness and experience can be equally important. This complexity challenges the stereotype of horses as purely instinctive or impulsive animals.\n\nIn modern contexts, horses continue to play meaningful roles beyond their traditional uses. One notable example is their application in therapeutic settings. Horses are used to support individuals with physical disabilities, emotional difficulties, and developmental conditions. The rhythmic movement of a horse can assist in physical rehabilitation, while its sensitivity to human emotions creates opportunities for psychological engagement. Because horses respond so directly to human behavior, they provide immediate feedback, making them valuable partners in certain forms of therapy.\n\n[C] Although machines have replaced horses in many practical functions, their symbolic and emotional significance remains strong. We still use expressions like “horsepower” and continue to admire the grace and strength associated with them. The horse persists in language, art, and cultural imagination, even in an age dominated by technology.\n\nUltimately, the Year of the Horse invites a deeper reflection on what this animal truly represents. Beyond speed and strength, the horse embodies a balance between power and sensitivity, independence and cooperation. Its historical importance lies not only in what it did for humanity, but also in how it shaped human perception of movement, of freedom, and of connection.\n\nThus, while zodiac traditions may present the horse in simplified terms, the reality is far more complex. The horse is not merely a symbol we have created; it is a living being whose characteristics have influenced human history in profound ways. Its enduring fascination lies in this dual identity - both real and symbolic, both practical and poetic. [D]"
+    }
+   ]
+  },
+  {
+   "title": "IV. WRITING (5 POINTS)",
+   "parts": [
+    {
+     "type": "rewrite",
+     "title": "Part 1. Finish each sentence so that it means the same (câu 106–110 = câu 1–5).",
+     "points": 1,
+     "items": [
+      {
+       "n": 106,
+       "q": "The film was so moving that she couldn’t stop herself from shedding tears.",
+       "word": "",
+       "frame": "It was ___",
+       "answers": [
+        "such a moving film that she couldn't stop herself from shedding tears",
+        "such a moving film that she couldn't help shedding tears",
+        "such a moving film that she couldn't help but shed tears",
+        "such a moving film that she couldn't stop shedding tears"
+       ],
+       "explain": "so + adj + that … = such + a + adj + N + that …"
+      },
+      {
+       "n": 107,
+       "q": "If only I had studied hard enough to pass the final exam.",
+       "word": "",
+       "frame": "I regret ___",
+       "answers": [
+        "not having studied hard enough to pass the final exam",
+        "not studying hard enough to pass the final exam",
+        "that I did not study hard enough to pass the final exam",
+        "that I had not studied hard enough to pass the final exam"
+       ],
+       "explain": "If only + quá khứ hoàn thành → regret (not) having V3."
+      },
+      {
+       "n": 108,
+       "q": "It was careless of you to allow your 9-year-old son to ride an electric bike.",
+       "word": "",
+       "frame": "You shouldn’t ___",
+       "answers": [
+        "have allowed your 9-year-old son to ride an electric bike",
+        "have let your 9-year-old son ride an electric bike",
+        "have permitted your 9-year-old son to ride an electric bike"
+       ],
+       "explain": "shouldn't have V3 = lẽ ra không nên (đã làm)."
+      },
+      {
+       "n": 109,
+       "q": "As soon as I finished my speech, the audience broke into applause.",
+       "word": "",
+       "frame": "No sooner ___",
+       "answers": [
+        "had I finished my speech than the audience broke into applause",
+        "had I finished my speech than the audience burst into applause"
+       ],
+       "explain": "No sooner had + S + V3 + than + S + V2."
+      },
+      {
+       "n": 110,
+       "q": "This T-shirt is three times as expensive as the red one.",
+       "word": "",
+       "frame": "The red T-shirt is a ___",
+       "answers": [
+        "third of the price of this one",
+        "third as expensive as this one",
+        "third of the price of this T-shirt",
+        "third as expensive as this T-shirt",
+        "third the price of this one",
+        "third the price of this T-shirt"
+       ],
+       "explain": "three times as expensive → the other is a third of the price."
+      }
+     ]
+    },
+    {
+     "type": "rewrite",
+     "title": "Part 2. Use the word in CAPITAL (3–6 words) (câu 111–115 = câu 6–10).",
+     "points": 1,
+     "items": [
+      {
+       "n": 111,
+       "q": "The best solution was thought of by Jimmy.",
+       "word": "CAME",
+       "frame": "Jimmy ___ solution.",
+       "answers": [
+        "came up with the best"
+       ],
+       "explain": "come up with = nghĩ ra."
+      },
+      {
+       "n": 112,
+       "q": "It was the film’s music that impressed me most.",
+       "word": "IMPRESSION",
+       "frame": "The film’s music was what ___ me.",
+       "answers": [
+        "made the greatest impression on",
+        "made the biggest impression on",
+        "made the strongest impression on",
+        "made the most impression on",
+        "made the deepest impression on"
+       ],
+       "explain": "make an impression on sb = gây ấn tượng với ai."
+      },
+      {
+       "n": 113,
+       "q": "Please don’t tell anyone but I’m going to throw a party for my mother’s fiftieth birthday.",
+       "word": "HAT",
+       "frame": "You had ___, but I’m going to throw a party for my mother’s fiftieth birthday.",
+       "answers": [
+        "better keep it under your hat",
+        "better keep this under your hat"
+       ],
+       "explain": "keep sth under one's hat = giữ bí mật."
+      },
+      {
+       "n": 114,
+       "q": "Your attitude will have to change if you want to succeed.",
+       "word": "LEAF",
+       "frame": "You will have to ___ if you want to succeed.",
+       "answers": [
+        "turn over a new leaf"
+       ],
+       "explain": "turn over a new leaf = thay đổi, làm lại từ đầu."
+      },
+      {
+       "n": 115,
+       "q": "Every possible effort was made by the orphanage to find the boy’s parents.",
+       "word": "STONE",
+       "frame": "The orphanage left ___ their attempt to find the boy’s parents.",
+       "answers": [
+        "no stone unturned in"
+       ],
+       "explain": "leave no stone unturned = tìm mọi cách."
+      }
+     ]
+    },
+    {
+     "type": "essay",
+     "title": "Part 3. Essay writing (about 250 words)",
+     "points": 3,
+     "items": [],
+     "graded": false,
+     "prompt": "As part of their study, students should learn not only how to answer questions but also how to question answers. To what extent do you agree with this idea? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write about 250 words.",
+     "guide": "Mở bài: đồng ý phần lớn – biết trả lời là nền tảng, biết đặt câu hỏi cho đáp án là tư duy phản biện. Thân bài 1: học trả lời câu hỏi giúp nắm kiến thức nền, vượt qua kỳ thi. Thân bài 2: chất vấn đáp án → tư duy phản biện, tránh tin mù quáng (tin giả, AI có thể sai), thúc đẩy sáng tạo, khám phá khoa học (VD: Galileo, Einstein). Nhượng bộ: cần nền tảng đủ vững mới đặt câu hỏi có giá trị; giáo viên cần khuyến khích. Kết bài: cân bằng cả hai kỹ năng.",
+     "words": 250
+    }
+   ]
+  }
+ ]
+}

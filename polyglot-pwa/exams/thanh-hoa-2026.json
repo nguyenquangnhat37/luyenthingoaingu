@@ -1,0 +1,987 @@
+{
+ "id": "thanh-hoa-2026",
+ "title": "Chuyên Anh Thanh Hoá 2026–2027",
+ "school": "THPT chuyên Lam Sơn",
+ "province": "Thanh Hoá",
+ "year": 2026,
+ "date": "06/6/2026",
+ "minutes": 150,
+ "source": "Đề Chuyên Anh Thanh Hoá 2026.txt",
+ "sections": [
+  {
+   "title": "PART A: LISTENING",
+   "parts": [
+    {
+     "type": "listening",
+     "title": "Part 1–3. Listening (Q1–20)",
+     "points": 20,
+     "items": [],
+     "graded": false,
+     "range": [
+      1,
+      20
+     ],
+     "note": "Không có file nghe đi kèm đề nên phần này không chấm tự động."
+    }
+   ]
+  },
+  {
+   "title": "PART B: PHONETICS",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "I. Choose the word whose underlined part is pronounced differently.",
+     "points": 3,
+     "items": [
+      {
+       "n": 21,
+       "q": "",
+       "options": [
+        "crooke̲d̲",
+        "ragge̲d̲",
+        "jagge̲d̲",
+        "notice̲d̲"
+       ],
+       "answer": 3,
+       "explain": "noticed đọc /t/; crooked, ragged, jagged (tính từ) đọc /ɪd/."
+      },
+      {
+       "n": 22,
+       "q": "",
+       "options": [
+        "abo̲a̲rd",
+        "keybo̲a̲rd",
+        "cupbo̲a̲rd",
+        "overbo̲a̲rd"
+       ],
+       "answer": 2,
+       "explain": "cupboard /ˈkʌbəd/ – \"oa\" đọc /ə/; các từ còn lại /ɔː/."
+      },
+      {
+       "n": 23,
+       "q": "",
+       "options": [
+        "enclo̲s̲e̲",
+        "suppo̲s̲e̲",
+        "compo̲s̲e̲",
+        "purpo̲s̲e̲"
+       ],
+       "answer": 3,
+       "explain": "purpose /ˈpɜːpəs/ – \"ose\" đọc /əs/; các từ còn lại /əʊz/."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "title": "II. Choose the word whose stress pattern is different.",
+     "points": 2,
+     "items": [
+      {
+       "n": 24,
+       "q": "",
+       "options": [
+        "evaporate",
+        "mausoleum",
+        "computerize",
+        "compulsory"
+       ],
+       "answer": 1,
+       "explain": "mausoleum nhấn âm 3 (mau-so-LE-um); còn lại nhấn âm 2."
+      },
+      {
+       "n": 25,
+       "q": "",
+       "options": [
+        "veterinary",
+        "preliminary",
+        "incendiary",
+        "contemporary"
+       ],
+       "answer": 0,
+       "explain": "veterinary nhấn âm 1 (VET-); còn lại nhấn âm 2."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PART C: GRAMMAR AND VOCABULARY",
+   "parts": [
+    {
+     "type": "gap",
+     "title": "I. Supply the correct form of the verbs in brackets.",
+     "points": 5,
+     "items": [
+      {
+       "n": 26,
+       "answers": [
+        "to hear"
+       ],
+       "explain": "the first + N + to V.",
+       "q": "Dave's mother was the first person in his family ___ the news of his promotion.",
+       "base": "HEAR"
+      },
+      {
+       "n": 27,
+       "answers": [
+        "Having been convinced"
+       ],
+       "explain": "Phân từ hoàn thành bị động: đã được thuyết phục nhiều lần (trước khi quyết tâm).",
+       "q": "___ of the advantages of studying overseas several times, the students were determined to apply for the scholarship.",
+       "base": "CONVINCE"
+      },
+      {
+       "n": 28,
+       "answers": [
+        "had been informed"
+       ],
+       "explain": "Điều kiện loại 3, bị động: had been informed.",
+       "q": "If she ___ earlier about the schedule change, she would not have missed the interview.",
+       "base": "INFORM"
+      },
+      {
+       "n": 29,
+       "answers": [
+        "not stay",
+        "should not stay"
+       ],
+       "explain": "recommendation that + S + (should) not + V (giả định cách).",
+       "q": "It's the family doctor's recommendation that he ___ up late for the sake of his health.",
+       "base": "NOT STAY"
+      },
+      {
+       "n": 30,
+       "answers": [
+        "to have been living",
+        "to have lived"
+       ],
+       "explain": "S + is believed + to have been V-ing (việc kéo dài đến nay, xảy ra trước thời điểm nói).",
+       "q": "The missing scientist is believed ___ in a remote mountainous area for several months.",
+       "base": "LIVE"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "title": "II. Supply the correct form of the words in capital.",
+     "points": 5,
+     "items": [
+      {
+       "n": 31,
+       "answers": [
+        "inflexible"
+       ],
+       "explain": "remain inflexible = vẫn cứng rắn, không lay chuyển.",
+       "q": "The committee remained ___ despite mounting pressure from the media and the public.",
+       "base": "FLEX"
+      },
+      {
+       "n": 32,
+       "answers": [
+        "upskill",
+        "reskill"
+       ],
+       "explain": "upskill/reskill = nâng cao/đào tạo lại kỹ năng (song song với \"hone\").",
+       "q": "The program aims at people wanting to ___ or hone their technique in technological field.",
+       "base": "SKILL"
+      },
+      {
+       "n": 33,
+       "answers": [
+        "unfailingly"
+       ],
+       "explain": "unfailingly polite = luôn luôn lịch sự.",
+       "q": "He is ___ polite and tries desperately to understand other people's views.",
+       "base": "FAIL"
+      },
+      {
+       "n": 34,
+       "answers": [
+        "acid-free"
+       ],
+       "explain": "acid-free paper = giấy không axit (bền lâu).",
+       "q": "The books are printed on ___ paper so that they will last for generations.",
+       "base": "ACID"
+      },
+      {
+       "n": 35,
+       "answers": [
+        "cast-offs"
+       ],
+       "explain": "my sister's cast-offs = quần áo cũ chị bỏ lại.",
+       "q": "When I was a child, my family couldn't afford new clothes at Tet. Therefore, I always had to wear my sister's ___.",
+       "base": "CAST"
+      }
+     ]
+    },
+    {
+     "type": "errors",
+     "title": "III. The passage contains mistakes. Find and correct them.",
+     "points": 4,
+     "items": [],
+     "first": 36,
+     "count": 4,
+     "unit": "Dòng",
+     "fixed": false,
+     "lines": [
+      {
+       "no": 1,
+       "text": "Adolescent risk-taking behaviors frequent occur in peer-group settings, yet gender"
+      },
+      {
+       "no": 2,
+       "text": "differences in susceptibility to deviant peer pressure remains unclear. A review of 26 studies"
+      },
+      {
+       "no": 3,
+       "text": "identifying two major trends: adolescent males were often found to be more vulnerable"
+      },
+      {
+       "no": 4,
+       "text": "than peer influences encouraging risky behaviors, or no consistent gender difference was"
+      },
+      {
+       "no": 5,
+       "text": "observed. Only two studies suggested that females were more susceptible than males."
+      },
+      {
+       "no": 6,
+       "text": "Researchers propose that gender socialization may explain why boys are more likely"
+      },
+      {
+       "no": 7,
+       "text": "to conform to risky peer expectations, as if such behaviors are often associated with"
+      },
+      {
+       "no": 8,
+       "text": "traditionally masculine ideals. Additionally, methodological limitations, including the use of"
+      },
+      {
+       "no": 9,
+       "text": "male-oriented risk-taking assessments, may obscure actual gender differences. The review"
+      },
+      {
+       "no": 10,
+       "text": "recommends further research to develop more effective interventions for adolescents."
+      }
+     ],
+     "key": [
+      {
+       "line": 2,
+       "wrong": "remains",
+       "right": "remain"
+      },
+      {
+       "line": 3,
+       "wrong": "identifying",
+       "right": "identified"
+      },
+      {
+       "line": 4,
+       "wrong": "than",
+       "right": "to"
+      },
+      {
+       "line": 7,
+       "wrong": "as if",
+       "right": "as"
+      },
+      {
+       "line": 7,
+       "wrong": "as if",
+       "right": "because"
+      },
+      {
+       "line": 7,
+       "wrong": "as if",
+       "right": "since"
+      }
+     ],
+     "explain": {
+      "remain": "Chủ ngữ \"gender differences\" số nhiều → remain.",
+      "identified": "Câu cần động từ chính: A review … identified two major trends.",
+      "to": "vulnerable to sth = dễ bị ảnh hưởng bởi.",
+      "as": "\"as if\" (như thể) sai nghĩa → as/because: vì những hành vi đó gắn với hình mẫu nam tính.",
+      "because": "Cũng chấp nhận because.",
+      "since": "Cũng chấp nhận since."
+     },
+     "instr": "Ví dụ: line 1: frequent → frequently. Đề yêu cầu 5 lỗi (câu 36–40) nhưng Claude chỉ xác định chắc chắn được 4 lỗi nên phần này chấm 4 câu."
+    },
+    {
+     "type": "mcq",
+     "title": "IV. Choose the word/phrase that best fits the gap.",
+     "points": 10,
+     "items": [
+      {
+       "n": 41,
+       "q": "Just think, ______ two years’ time, we’ll be 18!",
+       "options": [
+        "under",
+        "in",
+        "after",
+        "over"
+       ],
+       "answer": 1,
+       "explain": "in two years' time = trong hai năm nữa."
+      },
+      {
+       "n": 42,
+       "q": "Emily and Jane are talking about their holiday: - Emily: “It’s nearly the end of the holiday already” - Jane: “______!”",
+       "options": [
+        "Let’s call it a day",
+        "It’s a small world",
+        "How time flies",
+        "There’s nothing to it"
+       ],
+       "answer": 2,
+       "explain": "How time flies! = Thời gian trôi nhanh quá!"
+      },
+      {
+       "n": 43,
+       "q": "The witness finally agreed, ______ reluctantly, to help us.",
+       "options": [
+        "let alone",
+        "thereby",
+        "nonetheless",
+        "albeit"
+       ],
+       "answer": 3,
+       "explain": "albeit + adv/adj = mặc dù (miễn cưỡng)."
+      },
+      {
+       "n": 44,
+       "q": "There was hardly ______ money left in my bank account. I’m a penniless student.",
+       "options": [
+        "any",
+        "no",
+        "some",
+        "more"
+       ],
+       "answer": 0,
+       "explain": "hardly any = hầu như không có."
+      },
+      {
+       "n": 45,
+       "q": "______ AI-driven technology is undeniable.",
+       "options": [
+        "It is our life that benefits from",
+        "That our life benefits from",
+        "What benefits from our life",
+        "Our life benefits from"
+       ],
+       "answer": 1,
+       "explain": "That + mệnh đề làm chủ ngữ: Việc cuộc sống được hưởng lợi từ AI là không thể phủ nhận."
+      },
+      {
+       "n": 46,
+       "q": "The volunteers ______ gave of their time and energy to help the poor.",
+       "options": [
+        "hesitantly",
+        "unstintingly",
+        "incessantly",
+        "reluctantly"
+       ],
+       "answer": 1,
+       "explain": "give unstintingly = cống hiến hết lòng, không tiếc."
+      },
+      {
+       "n": 47,
+       "q": "The professor’s lecture was so ______ that even the most attentive students struggled to follow.",
+       "options": [
+        "convoluted",
+        "succinct",
+        "profound",
+        "lucid"
+       ],
+       "answer": 0,
+       "explain": "convoluted = rắc rối, khó hiểu."
+      },
+      {
+       "n": 48,
+       "q": "The police are often soft on young offenders. All they do is give them ______.",
+       "options": [
+        "a pat on the back",
+        "a pain in the neck",
+        "a slap on the wrist",
+        "a pack on the cheek"
+       ],
+       "answer": 2,
+       "explain": "a slap on the wrist = hình phạt nhẹ, cảnh cáo."
+      },
+      {
+       "n": 49,
+       "q": "The singer is always surrounded by a(n) ______ of assistants, hairdressers, make-up artists, and bodyguards.",
+       "options": [
+        "following",
+        "clique",
+        "staff",
+        "entourage"
+       ],
+       "answer": 3,
+       "explain": "entourage = đoàn tùy tùng."
+      },
+      {
+       "n": 50,
+       "q": "Before launching the new software, the team needed to ______ any remaining bugs and issues to ensure a smooth user experience.",
+       "options": [
+        "iron out",
+        "brush up on",
+        "run through",
+        "set up"
+       ],
+       "answer": 0,
+       "explain": "iron out = giải quyết, khắc phục (lỗi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PART D: READING",
+   "parts": [
+    {
+     "type": "gap",
+     "title": "I. Fill in each gap with ONE suitable word.",
+     "points": 8,
+     "items": [
+      {
+       "n": 51,
+       "answers": [
+        "installed",
+        "placed",
+        "fitted",
+        "mounted",
+        "put"
+       ],
+       "explain": "Thiết bị internet được lắp đặt trên xe buýt."
+      },
+      {
+       "n": 52,
+       "answers": [
+        "transformed",
+        "turned",
+        "changed"
+       ],
+       "explain": "be transformed into = biến thành."
+      },
+      {
+       "n": 53,
+       "answers": [
+        "from",
+        "during",
+        "after"
+       ],
+       "explain": "got the idea from = nảy ra ý tưởng từ."
+      },
+      {
+       "n": 54,
+       "answers": [
+        "pairs",
+        "twos",
+        "tandem"
+       ],
+       "explain": "go in pairs = đi theo cặp (một người lái, một người làm việc)."
+      },
+      {
+       "n": 55,
+       "answers": [
+        "came",
+        "stumbled",
+        "ran"
+       ],
+       "explain": "come across = tình cờ thấy."
+      },
+      {
+       "n": 56,
+       "answers": [
+        "if"
+       ],
+       "explain": "What if …? = Nếu … thì sao?"
+      },
+      {
+       "n": 57,
+       "answers": [
+        "amount",
+        "volume",
+        "quantity"
+       ],
+       "explain": "the amount of homework = lượng bài tập."
+      },
+      {
+       "n": 58,
+       "answers": [
+        "sites"
+       ],
+       "explain": "social networking sites = mạng xã hội."
+      }
+     ],
+     "passage": "The Internet bus\n\nIn the desert areas that surround Tucson city, USA, students spend hundreds of hours on yellow buses each year getting to and fro their schools. But when mobile internet equipment was (51) ______ on a yellow school bus, the bored, often noisy, teens were (52) ______ into quiet, studious individuals.\n\nDistrict officials got the idea (53) ______ occasional drives on school business to Phoenix, two hours each way, realizing that when they went in (54) ______, one person could drive and the other could work using a laptop and a wireless card. They wondered if internet access on a school bus could boost students’ academic productivity, too. But the idea for what students call “the internet bus” really took shape when the district’s chief information officer (55) ______ across an article about having internet across in cars. He thought, “What (56) ______ you could put that in a bus?”\n\nThe officials have been delighted to see the (57) ______ of homework getting done, both morning and evening, as the internet bus picks up and drops off students along the 70-minute drive. Although some students spend their time playing games or visiting social networking (58) ______, most students do make use of their travel time to study."
+    },
+    {
+     "type": "mcq",
+     "title": "II. Choose the best option to complete the passage.",
+     "points": 8,
+     "items": [
+      {
+       "n": 59,
+       "q": "",
+       "options": [
+        "that",
+        "which",
+        "where",
+        "what"
+       ],
+       "answer": 1,
+       "explain": "in which = trong đó (giới từ + which)."
+      },
+      {
+       "n": 60,
+       "q": "",
+       "options": [
+        "Thereby",
+        "Instead",
+        "However",
+        "Therefore"
+       ],
+       "answer": 1,
+       "explain": "Instead: thay vì dùng mỏ (không vừa), chúng ghép que."
+      },
+      {
+       "n": 61,
+       "q": "",
+       "options": [
+        "likely",
+        "likewise",
+        "wisely",
+        "otherwise"
+       ],
+       "answer": 3,
+       "explain": "otherwise impossible tasks = những việc mà nếu không có công cụ thì không thể làm."
+      },
+      {
+       "n": 62,
+       "q": "",
+       "options": [
+        "intensifies",
+        "evolves",
+        "amplifies",
+        "accumulates"
+       ],
+       "answer": 1,
+       "explain": "How intelligence evolves = trí thông minh tiến hóa thế nào."
+      },
+      {
+       "n": 63,
+       "q": "",
+       "options": [
+        "vending",
+        "purchasing",
+        "roaming",
+        "wondering"
+       ],
+       "answer": 0,
+       "explain": "a vending machine = máy bán hàng tự động."
+      },
+      {
+       "n": 64,
+       "q": "",
+       "options": [
+        "behavioral",
+        "communicative",
+        "nesting",
+        "cognitive"
+       ],
+       "answer": 3,
+       "explain": "cognitive abilities = khả năng nhận thức."
+      },
+      {
+       "n": 65,
+       "q": "",
+       "options": [
+        "Covered",
+        "Equipped",
+        "Presented",
+        "Supplied"
+       ],
+       "answer": 2,
+       "explain": "be presented with = được đưa cho (nhiệm vụ)."
+      },
+      {
+       "n": 66,
+       "q": "",
+       "options": [
+        "instinctual",
+        "intuitive",
+        "intrinsic",
+        "inherent"
+       ],
+       "answer": 0,
+       "explain": "instinctual behaviour = hành vi bản năng."
+      }
+     ],
+     "passage": "Clever Crows - the most intelligent birds?\n\nCrows have yet again confounded scientists with their remarkable problem-solving skills. Researchers carried out an experiment on a group of New Caledonian crows, in (59) ______ their food was placed in a passageway too narrow for their beaks to access. (60) ______, four out of eight birds spontaneously put together two short sticks located nearby to make a longer fishing rod-type device to enable them to reach the food. In the wild, crows have been known to also use leaves, rocks and even their own feathers to facilitate (61) ______ impossible tasks. They even craft and use hooks to snare insects.\n\nHow intelligence (62) ______ was studied in one cleverly-designed experiment when birds were gain to use a kind of (63) ______ machine to prompted rewards. By studying the birds’ (64) ______ abilities, the researchers hope that their findings could help the development of Artificial Intelligence (AI) technology. (65) ______ with these tasks, unlike anything crows would come upon in nature, the birds in the study adapted their own (66) ______ behaviour to complete the fabricated tests."
+    },
+    {
+     "type": "mcq",
+     "title": "III. Read the passage and choose the best answer.",
+     "points": 8,
+     "items": [
+      {
+       "n": 67,
+       "q": "The word “undermine” in paragraph 1 is OPPOSITE in meaning to ______.",
+       "options": [
+        "destabilize",
+        "alleviate",
+        "stabilize",
+        "enhance"
+       ],
+       "answer": 3,
+       "explain": "undermine = làm suy yếu ↔ enhance = tăng cường."
+      },
+      {
+       "n": 68,
+       "q": "According to paragraph 2, why is digitally stored information less likely to remain in long-term memory?",
+       "options": [
+        "Information online is generally too complicated to remember effectively.",
+        "The brain selectively retains information perceived to be important.",
+        "The young possess inherently weaker memory capabilities.",
+        "Electronic devices permanently weaken neurological functions."
+       ],
+       "answer": 1,
+       "explain": "\"the brain tends to preserve information considered valuable or indispensable\"."
+      },
+      {
+       "n": 69,
+       "q": "The word “it” in paragraph 3 refers to ______.",
+       "options": [
+        "human cognition",
+        "an abstract reasoning",
+        "a replacement",
+        "an intellectual activity"
+       ],
+       "answer": 0,
+       "explain": "\"an augmentation of it\" – it = human cognition."
+      },
+      {
+       "n": 70,
+       "q": "Which of the following best summarizes paragraph 3?",
+       "options": [
+        "Technological advancements consistently made a contribution to intellectual decline.",
+        "Impaired cognitive functions which were perennially caused by technology are irreversible.",
+        "Some scholars believe technology can reduce memory burdens to enhance cognition.",
+        "The introduction of writing systems actually signaled the onset of digital amnesia."
+       ],
+       "answer": 2,
+       "explain": "Đoạn 3: giao việc ghi nhớ cho công nghệ giúp giải phóng nguồn lực cho tư duy cao hơn."
+      },
+      {
+       "n": 71,
+       "q": "Which of the following is TRUE according to the passage?",
+       "options": [
+        "There is an absolute agreement among scholars that technology does harm to cognition.",
+        "Memorization has been considered totally irrelevant to modern education.",
+        "Excessive exposure to notifications may contribute to lapses of concentration.",
+        "Digital amnesia exclusively has negative impacts on young adults."
+       ],
+       "answer": 2,
+       "explain": "\"Constant notifications … diminished attention spans\"."
+      },
+      {
+       "n": 72,
+       "q": "The word “mnemonic” in paragraph 3 is CLOSEST in meaning to ______.",
+       "options": [
+        "intriguing",
+        "daunting",
+        "challenging",
+        "memorizing"
+       ],
+       "answer": 3,
+       "explain": "mnemonic = liên quan đến ghi nhớ."
+      },
+      {
+       "n": 73,
+       "q": "Which of the following can be inferred from the passage?",
+       "options": [
+        "The lack of active mental engagement may lead to the deterioration of cognitive resilience",
+        "Overreliance on technology certainly sustain the need of interpersonal communication.",
+        "The appearance of previous innovations caused a severe decline in intellectual capabilities.",
+        "Experts in educational landscape prioritize active cognitive engagement over technology."
+       ],
+       "answer": 0,
+       "explain": "Các hoạt động trí óc chủ động giúp tăng \"cognitive resilience\" → thiếu chúng có thể làm suy giảm."
+      },
+      {
+       "n": 74,
+       "q": "Which of the following best summarizes the passage?",
+       "options": [
+        "The major threat of technology results from the disappearance of traditional memorization techniques.",
+        "Digital amnesia reflects the complex relationship between technology and human cognition.",
+        "Younger generations are intellectually dependent because of excessive smartphone usage.",
+        "People may have difficulty in memorizing detailed information without necessary digital assistance."
+       ],
+       "answer": 1,
+       "explain": "Bài trình bày cả mặt lợi và hại → mối quan hệ phức tạp giữa công nghệ và nhận thức."
+      }
+     ],
+     "passage": "DIGITAL AMNESIA\n\nDigital amnesia refers to the tendency of individuals to forget information that can be easily retrieved through digital devices. In today’s technology-driven society, smartphones, cloud storage, and search engines have become indispensable tools for storing phone numbers, passwords, appointments, and even personal memories. As a result, people increasingly externalize cognitive responsibilities that were once managed internally by the human brain. Although this dependence greatly improves convenience and efficiency, researchers argue that excessive reliance on technology may undermine the brain’s natural ability to retain and recall information.\n\nThe phenomenon is particularly prevalent among younger generations who have grown up in technologically mediated environments. Rather than memorizing factual knowledge, many individuals simply remember how to access information online. Psychologists suggest that this behavioral adaptation alters cognitive processing patterns. Since the brain tends to preserve information considered valuable or indispensable, data perceived as permanently accessible through technology is less likely to be encoded into long-term memory. Consequently, people may struggle to recollect even basic details without digital assistance, thereby developing a subtle dependency on technological aids.\n\nNevertheless, some scholars argue that concerns surrounding digital amnesia are somewhat exaggerated. Delegating routine mnemonic tasks to technology may liberate cognitive resources for more advanced intellectual activities such as abstract reasoning, creativity, and critical analysis. In this sense, technology should not necessarily be viewed as a replacement for human cognition, but rather as an augmentation of it. Similar anxieties emerged in the past when writing systems and calculators first appeared, yet society eventually adapted to these innovations without severe intellectual decline.\n\nDespite these potential benefits, excessive dependence on digital technology may still engender negative psychological and social consequences. Constant notifications and immediate access to information are associated with diminished attention spans and increasingly superficial engagement with knowledge. Furthermore, excessive screen dependence can weaken interpersonal communication, as face-to-face interactions are often replaced by digitally mediated exchanges. Many educators therefore advocate maintaining a more judicious balance between technological convenience and active cognitive engagement. Activities such as extensive reading, deliberate memorization, and intellectual discussions are believed to strengthen cognitive resilience in the digital age."
+    },
+    {
+     "type": "mcq",
+     "title": "IV. Choose the most suitable sentence (A–G) for each gap. One extra.",
+     "points": 6,
+     "items": [
+      {
+       "n": 75,
+       "q": "",
+       "options": [
+        "Many of us suspect we spend too much time scrolling - a concern underscored by Oxford University Press selecting \"brain rot\" as 2024's word of the year",
+        "Hitting \"pause\" on this social-media-induced dopamine cycle can allow the brain to reset reward pathways, Lembke says, allowing us to stop the kind of compulsive overconsumption that leads to \"brain rot.\"",
+        "Endless scrolling eventually disrupts this balance, prompting the brain to compensate by producing less dopamine or slowing its transmission",
+        "Excessive social media use can mean different things to different people",
+        "Anna Lembke, addiction medicine expert and author of Dopamine Nation: Finding Balance in the Age of Indulgence, explains that people can get addicted to digital media just like they can get addicted to drugs.",
+        "Whether you decide to stop using social media for a few weeks or limit your everyday use for some time, you'll probably find the first few days are the hardest to get through.",
+        "As experts warn of the addictive features of social networks, more people are looking for ways to break free - evidenced by a 60 percent surge in Google searches for \"social media detox\" in recent months"
+       ],
+       "answer": 6,
+       "explain": "G: ngày càng nhiều người tìm cách \"cai\" mạng xã hội → câu sau: \"But does stepping away … make a difference?\""
+      },
+      {
+       "n": 76,
+       "q": "",
+       "options": [
+        "Many of us suspect we spend too much time scrolling - a concern underscored by Oxford University Press selecting \"brain rot\" as 2024's word of the year",
+        "Hitting \"pause\" on this social-media-induced dopamine cycle can allow the brain to reset reward pathways, Lembke says, allowing us to stop the kind of compulsive overconsumption that leads to \"brain rot.\"",
+        "Endless scrolling eventually disrupts this balance, prompting the brain to compensate by producing less dopamine or slowing its transmission",
+        "Excessive social media use can mean different things to different people",
+        "Anna Lembke, addiction medicine expert and author of Dopamine Nation: Finding Balance in the Age of Indulgence, explains that people can get addicted to digital media just like they can get addicted to drugs.",
+        "Whether you decide to stop using social media for a few weeks or limit your everyday use for some time, you'll probably find the first few days are the hardest to get through.",
+        "As experts warn of the addictive features of social networks, more people are looking for ways to break free - evidenced by a 60 percent surge in Google searches for \"social media detox\" in recent months"
+       ],
+       "answer": 0,
+       "explain": "A: nhiều người nghi mình lướt quá nhiều → \"But finding the willpower to cut back is not an easy feat\"."
+      },
+      {
+       "n": 77,
+       "q": "",
+       "options": [
+        "Many of us suspect we spend too much time scrolling - a concern underscored by Oxford University Press selecting \"brain rot\" as 2024's word of the year",
+        "Hitting \"pause\" on this social-media-induced dopamine cycle can allow the brain to reset reward pathways, Lembke says, allowing us to stop the kind of compulsive overconsumption that leads to \"brain rot.\"",
+        "Endless scrolling eventually disrupts this balance, prompting the brain to compensate by producing less dopamine or slowing its transmission",
+        "Excessive social media use can mean different things to different people",
+        "Anna Lembke, addiction medicine expert and author of Dopamine Nation: Finding Balance in the Age of Indulgence, explains that people can get addicted to digital media just like they can get addicted to drugs.",
+        "Whether you decide to stop using social media for a few weeks or limit your everyday use for some time, you'll probably find the first few days are the hardest to get through.",
+        "As experts warn of the addictive features of social networks, more people are looking for ways to break free - evidenced by a 60 percent surge in Google searches for \"social media detox\" in recent months"
+       ],
+       "answer": 4,
+       "explain": "E: Lembke giải thích nghiện mạng như nghiện ma túy → câu sau \"Based on what we know about how drugs … affect the brain\"."
+      },
+      {
+       "n": 78,
+       "q": "",
+       "options": [
+        "Many of us suspect we spend too much time scrolling - a concern underscored by Oxford University Press selecting \"brain rot\" as 2024's word of the year",
+        "Hitting \"pause\" on this social-media-induced dopamine cycle can allow the brain to reset reward pathways, Lembke says, allowing us to stop the kind of compulsive overconsumption that leads to \"brain rot.\"",
+        "Endless scrolling eventually disrupts this balance, prompting the brain to compensate by producing less dopamine or slowing its transmission",
+        "Excessive social media use can mean different things to different people",
+        "Anna Lembke, addiction medicine expert and author of Dopamine Nation: Finding Balance in the Age of Indulgence, explains that people can get addicted to digital media just like they can get addicted to drugs.",
+        "Whether you decide to stop using social media for a few weeks or limit your everyday use for some time, you'll probably find the first few days are the hardest to get through.",
+        "As experts warn of the addictive features of social networks, more people are looking for ways to break free - evidenced by a 60 percent surge in Google searches for \"social media detox\" in recent months"
+       ],
+       "answer": 2,
+       "explain": "C: lướt vô tận phá vỡ \"cân bằng\" dopamine (teeter-totter)."
+      },
+      {
+       "n": 79,
+       "q": "",
+       "options": [
+        "Many of us suspect we spend too much time scrolling - a concern underscored by Oxford University Press selecting \"brain rot\" as 2024's word of the year",
+        "Hitting \"pause\" on this social-media-induced dopamine cycle can allow the brain to reset reward pathways, Lembke says, allowing us to stop the kind of compulsive overconsumption that leads to \"brain rot.\"",
+        "Endless scrolling eventually disrupts this balance, prompting the brain to compensate by producing less dopamine or slowing its transmission",
+        "Excessive social media use can mean different things to different people",
+        "Anna Lembke, addiction medicine expert and author of Dopamine Nation: Finding Balance in the Age of Indulgence, explains that people can get addicted to digital media just like they can get addicted to drugs.",
+        "Whether you decide to stop using social media for a few weeks or limit your everyday use for some time, you'll probably find the first few days are the hardest to get through.",
+        "As experts warn of the addictive features of social networks, more people are looking for ways to break free - evidenced by a 60 percent surge in Google searches for \"social media detox\" in recent months"
+       ],
+       "answer": 1,
+       "explain": "B: tạm dừng giúp não \"reset\" – kết đoạn về giải pháp."
+      },
+      {
+       "n": 80,
+       "q": "",
+       "options": [
+        "Many of us suspect we spend too much time scrolling - a concern underscored by Oxford University Press selecting \"brain rot\" as 2024's word of the year",
+        "Hitting \"pause\" on this social-media-induced dopamine cycle can allow the brain to reset reward pathways, Lembke says, allowing us to stop the kind of compulsive overconsumption that leads to \"brain rot.\"",
+        "Endless scrolling eventually disrupts this balance, prompting the brain to compensate by producing less dopamine or slowing its transmission",
+        "Excessive social media use can mean different things to different people",
+        "Anna Lembke, addiction medicine expert and author of Dopamine Nation: Finding Balance in the Age of Indulgence, explains that people can get addicted to digital media just like they can get addicted to drugs.",
+        "Whether you decide to stop using social media for a few weeks or limit your everyday use for some time, you'll probably find the first few days are the hardest to get through.",
+        "As experts warn of the addictive features of social networks, more people are looking for ways to break free - evidenced by a 60 percent surge in Google searches for \"social media detox\" in recent months"
+       ],
+       "answer": 3,
+       "explain": "D: \"There is no one-size-fits-all\" → mỗi người hiểu \"dùng quá mức\" khác nhau."
+      }
+     ],
+     "passage": "Think you're spending too much time scrolling on your phone? You're not alone. The average American adult logs over two hours a day on social media, while teens double that on platforms like TikTok and Instagram. (75) _____. But does stepping away from your feed really make a difference? Researchers say yes, and the benefits for your brain and well-being might surprise you.\n\n(76) _____. But finding the willpower to cut back is not an easy feat, thanks to how social media taps into our brain's reward system. (77) _____. Based on what we know about how drugs and alcohol affect the brain, we can infer that a similar process takes place when we check social media, with every like, comment, or cute cat video triggering a surge of dopamine, the brain's 'feel-good' chemical. However, our brain is designed to maintain an overall dopamine balance - what Lembke describes as a teeter-totter mechanism. (78) _____. Over time, this can lead us into a state of 'dopamine deficit,' where we need more time online to get back to feeling normal. (79) _____.\n\nThere is no one-size-fits-all solution when it comes to social media detoxing. (80) _____. What's key is to make realistic goals to bring down our usual social media consumption. Some people may want to give it up entirely while others may want to cut down time spent on social media by half.",
+     "shared": true
+    }
+   ]
+  },
+  {
+   "title": "PART E: WRITING",
+   "parts": [
+    {
+     "type": "rewrite",
+     "title": "I. Rewrite each sentence, beginning as shown.",
+     "points": 5,
+     "items": [
+      {
+       "n": 81,
+       "q": "Jack works effectively under the pressure of time.",
+       "word": "",
+       "frame": "The ___",
+       "answers": [
+        "more pressure Jack is under, the more effectively he works",
+        "more time pressure Jack is under, the more effectively he works",
+        "more pressure of time Jack is under, the more effectively he works",
+        "pressure of time makes Jack work effectively",
+        "pressure of time helps Jack work effectively"
+       ],
+       "explain": "The + so sánh hơn …, the + so sánh hơn … (càng … càng …)."
+      },
+      {
+       "n": 82,
+       "q": "It was wrong of me to turn down their job offer.",
+       "word": "",
+       "frame": "I shouldn’t ___",
+       "answers": [
+        "have turned down their job offer",
+        "have turned their job offer down"
+       ],
+       "explain": "shouldn't have + V3: lẽ ra không nên (nhưng đã làm)."
+      },
+      {
+       "n": 83,
+       "q": "Although Mr. Pike loves his daughter, he can’t tolerate her inappropriate behaviour.",
+       "word": "",
+       "frame": "Much ___",
+       "answers": [
+        "as Mr. Pike loves his daughter, he can't tolerate her inappropriate behaviour",
+        "as Mr Pike loves his daughter, he can't tolerate her inappropriate behaviour",
+        "as he loves his daughter, Mr. Pike can't tolerate her inappropriate behaviour"
+       ],
+       "explain": "Much as + mệnh đề = Mặc dù … rất nhiều."
+      },
+      {
+       "n": 84,
+       "q": "“I’m sorry, Angela. I’ve damaged your car”, said Martin.",
+       "word": "",
+       "frame": "Martin ___",
+       "answers": [
+        "apologised to Angela for damaging her car",
+        "apologized to Angela for damaging her car",
+        "apologised to Angela for having damaged her car",
+        "apologized to Angela for having damaged her car"
+       ],
+       "explain": "apologise to sb for (having) V-ing."
+      },
+      {
+       "n": 85,
+       "q": "Perhaps no one will ever know what happened on that fateful night.",
+       "word": "",
+       "frame": "What ___",
+       "answers": [
+        "happened on that fateful night may never be known",
+        "happened on that fateful night might never be known",
+        "happened on that fateful night will perhaps never be known"
+       ],
+       "explain": "Mệnh đề danh từ \"What happened…\" làm chủ ngữ + may never be known (bị động)."
+      }
+     ]
+    },
+    {
+     "type": "rewrite",
+     "title": "II. Rewrite using the given words.",
+     "points": 5,
+     "items": [
+      {
+       "n": 86,
+       "q": "For her, his talent as an actor was astonishing.",
+       "word": "HOW",
+       "frame": "She ___",
+       "answers": [
+        "was astonished at how talented he was as an actor",
+        "was astonished by how talented he was as an actor",
+        "was astonished at how talented an actor he was",
+        "was astonished by how talented an actor he was",
+        "was astonished at how good an actor he was",
+        "was astonished by how good an actor he was"
+       ],
+       "explain": "be astonished at/by how + adj + S + be …"
+      },
+      {
+       "n": 87,
+       "q": "He avoids employing inexperienced staff if there is no alternative.",
+       "word": "RESORT",
+       "frame": "Only as ___",
+       "answers": [
+        "a last resort does he employ inexperienced staff"
+       ],
+       "explain": "Only as a last resort + trợ động từ + S + V (đảo ngữ)."
+      },
+      {
+       "n": 88,
+       "q": "It’s not easy to distinguish between the twins.",
+       "word": "CONFUSE",
+       "frame": "You can easily ___",
+       "answers": [
+        "confuse the twins",
+        "confuse one twin with the other",
+        "confuse the twins with each other",
+        "confuse one of the twins with the other"
+       ],
+       "explain": "confuse A with B = nhầm lẫn A với B."
+      },
+      {
+       "n": 89,
+       "q": "They did not reach their destination until it was almost midday.",
+       "word": "GETTING",
+       "frame": "It ___",
+       "answers": [
+        "was getting on for midday when they reached their destination",
+        "was getting close to midday when they reached their destination",
+        "was getting near midday when they reached their destination",
+        "was getting on for midday before they reached their destination",
+        "was getting towards midday when they reached their destination"
+       ],
+       "explain": "be getting on for + thời điểm = gần đến (giữa trưa)."
+      },
+      {
+       "n": 90,
+       "q": "As the exam approached, the students grew increasingly nervous.",
+       "word": "DREW",
+       "frame": "The ___",
+       "answers": [
+        "closer the exam drew, the more nervous the students grew",
+        "closer the exam drew, the more nervous the students became",
+        "nearer the exam drew, the more nervous the students grew",
+        "nearer the exam drew, the more nervous the students became",
+        "closer the exam drew, the more nervous the students got"
+       ],
+       "explain": "draw near = đến gần; The + so sánh hơn …, the + so sánh hơn …"
+      }
+     ]
+    },
+    {
+     "type": "essay",
+     "title": "III. Essay writing (200–220 words)",
+     "points": 10,
+     "items": [],
+     "graded": false,
+     "prompt": "In modern society, celebrities have positive impacts on the young generation. Do you agree or disagree? Write an essay of 200-220 words to express your own ideas and include any relevant examples to support.",
+     "guide": "Mở bài: nêu quan điểm (VD: đồng ý phần lớn – người nổi tiếng có thể ảnh hưởng tích cực nếu là hình mẫu tốt). Thân bài 1: truyền cảm hứng nỗ lực, theo đuổi đam mê (VD: vận động viên, nghệ sĩ vượt khó); lan tỏa hoạt động thiện nguyện, bảo vệ môi trường. Thân bài 2 (nhượng bộ): một số người nổi tiếng có lối sống xa hoa, hành vi tiêu cực, quảng cáo sai sự thật → giới trẻ dễ bắt chước, thần tượng mù quáng. Kết bài: ảnh hưởng tích cực hay tiêu cực tùy vào cách giới trẻ chọn lọc; cần sự định hướng của gia đình, nhà trường.",
+     "words": 210
+    }
+   ]
+  }
+ ]
+}

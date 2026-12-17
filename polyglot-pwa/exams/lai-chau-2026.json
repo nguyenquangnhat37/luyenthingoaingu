@@ -1,0 +1,1035 @@
+{
+ "id": "lai-chau-2026",
+ "title": "Chuyên Anh Lai Châu 2026–2027",
+ "school": "THPT chuyên Lê Quý Đôn",
+ "province": "Lai Châu",
+ "year": 2026,
+ "date": "26/5/2026",
+ "minutes": 150,
+ "source": "Đề Chuyên Anh Lai Châu 2026.txt",
+ "sections": [
+  {
+   "title": "PART I: PHONETICS",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "I. Choose the word whose underlined part is pronounced differently.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 1,
+       "q": "",
+       "options": [
+        "vis̲its",
+        "des̲troys",
+        "believes̲",
+        "depends̲"
+       ],
+       "answer": 1,
+       "explain": "destroys: s trong cụm \"st\" đọc /s/; visits (s giữa từ), believes, depends đọc /z/."
+      },
+      {
+       "n": 2,
+       "q": "",
+       "options": [
+        "a̲r̲tisan",
+        "esta̲blish",
+        "a̲ttraction",
+        "ha̲ndicraft"
+       ],
+       "answer": 0,
+       "explain": "artisan: \"ar\" đọc /ɑː/; establish, handicraft đọc /æ/. (Lưu ý: attraction – a không nhấn đọc /ə/, nên câu này có thể gây tranh cãi; chọn A theo phần gạch chân \"ar\".)"
+      },
+      {
+       "n": 3,
+       "q": "",
+       "options": [
+        "talke̲d̲",
+        "nake̲d̲",
+        "like̲d̲",
+        "aske̲d̲"
+       ],
+       "answer": 1,
+       "explain": "naked là tính từ, -ed đọc /ɪd/; các từ còn lại đọc /t/."
+      },
+      {
+       "n": 4,
+       "q": "",
+       "options": [
+        "sin̲g̲er",
+        "mon̲ster",
+        "fun̲ction",
+        "mon̲key"
+       ],
+       "answer": 1,
+       "explain": "monster: n đọc /n/; singer, function, monkey: n/ng đọc /ŋ/."
+      },
+      {
+       "n": 5,
+       "q": "",
+       "options": [
+        "quest̲i̲o̲n̲",
+        "collect̲i̲o̲n̲",
+        "direct̲i̲o̲n̲",
+        "attent̲i̲o̲n̲"
+       ],
+       "answer": 0,
+       "explain": "question: -tion đọc /tʃən/; các từ còn lại /ʃən/."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "title": "II. Choose the word whose main stress is different.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 6,
+       "q": "",
+       "options": [
+        "fantastic",
+        "perfection",
+        "computer",
+        "fascinate"
+       ],
+       "answer": 3,
+       "explain": "fascinate nhấn âm 1; còn lại nhấn âm 2."
+      },
+      {
+       "n": 7,
+       "q": "",
+       "options": [
+        "awareness",
+        "difference",
+        "instrument",
+        "character"
+       ],
+       "answer": 0,
+       "explain": "awareness nhấn âm 2; còn lại nhấn âm 1."
+      },
+      {
+       "n": 8,
+       "q": "",
+       "options": [
+        "police",
+        "practice",
+        "surface",
+        "service"
+       ],
+       "answer": 0,
+       "explain": "police nhấn âm 2; còn lại nhấn âm 1."
+      },
+      {
+       "n": 9,
+       "q": "",
+       "options": [
+        "embroider",
+        "determine",
+        "demolish",
+        "compromise"
+       ],
+       "answer": 3,
+       "explain": "compromise nhấn âm 1; còn lại nhấn âm 2."
+      },
+      {
+       "n": 10,
+       "q": "",
+       "options": [
+        "balance",
+        "challenge",
+        "career",
+        "happy"
+       ],
+       "answer": 2,
+       "explain": "career nhấn âm 2; còn lại nhấn âm 1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PART II: VOCABULARY & GRAMMAR",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "III. Choose the word or phrase that best completes each sentence.",
+     "points": 1.8,
+     "items": [
+      {
+       "n": 11,
+       "q": "While I __________ along the road, I saw a friend of mine.",
+       "options": [
+        "was cycling",
+        "have cycled",
+        "cycled",
+        "am cycling"
+       ],
+       "answer": 0,
+       "explain": "While + quá khứ tiếp diễn (hành động đang xảy ra thì hành động khác xen vào)."
+      },
+      {
+       "n": 12,
+       "q": "Ann hoped __________ to join the private club. She could make important business contact here.",
+       "options": [
+        "being invited",
+        "to invite",
+        "to be invited",
+        "inviting"
+       ],
+       "answer": 2,
+       "explain": "hope + to be V3 (bị động): hy vọng được mời."
+      },
+      {
+       "n": 13,
+       "q": "David apologized __________ the last three training sessions. He said he had been in bed with the flu for two of them and visiting sick relatives for the third.",
+       "options": [
+        "that he didn't attend",
+        "not having attended",
+        "that he hadn't attended",
+        "for not attending"
+       ],
+       "answer": 3,
+       "explain": "apologize for (not) + V-ing."
+      },
+      {
+       "n": 14,
+       "q": "Had she worked harder last summer, she __________.",
+       "options": [
+        "wouldn't have been sacked",
+        "wouldn't have sacked",
+        "wouldn't sack",
+        "wouldn't be sacked"
+       ],
+       "answer": 0,
+       "explain": "Đảo ngữ điều kiện loại 3: Had she worked …, she wouldn't have been sacked (bị sa thải – bị động)."
+      },
+      {
+       "n": 15,
+       "q": "The Chief of police, __________ work is very important, takes care of the public safety.",
+       "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+       ],
+       "answer": 2,
+       "explain": "whose + danh từ (công việc của ông ấy)."
+      },
+      {
+       "n": 16,
+       "q": "She __________ for her parents' support during her university education, but she preferred to work part-time and support herself.",
+       "options": [
+        "should have asked",
+        "could have asked",
+        "must have asked",
+        "ought to ask"
+       ],
+       "answer": 1,
+       "explain": "could have + V3: lẽ ra đã có thể (nhưng không làm)."
+      },
+      {
+       "n": 17,
+       "q": "The final exam was far __________ most students had expected, resulting in a surprisingly high failure rate.",
+       "options": [
+        "more challenging than",
+        "as challenging than",
+        "challenging more than",
+        "more challenge than"
+       ],
+       "answer": 0,
+       "explain": "far + so sánh hơn + than."
+      },
+      {
+       "n": 18,
+       "q": "Sue rarely misses a chance to do voluntary work, __________?",
+       "options": [
+        "doesn't she",
+        "does she",
+        "is she",
+        "isn't she"
+       ],
+       "answer": 1,
+       "explain": "rarely mang nghĩa phủ định → câu hỏi đuôi khẳng định: does she?"
+      },
+      {
+       "n": 19,
+       "q": "Park Hang-seo, who is the head coach of __________ Vietnam national football team, is a new idol of many people.",
+       "options": [
+        "Ø",
+        "a",
+        "the",
+        "an"
+       ],
+       "answer": 2,
+       "explain": "the Vietnam national football team (đội tuyển xác định)."
+      },
+      {
+       "n": 20,
+       "q": "Although he is my friend, I find it hard to __________ his selfishness.",
+       "options": [
+        "keep up with",
+        "come down with",
+        "put up with",
+        "catch up with"
+       ],
+       "answer": 2,
+       "explain": "put up with = chịu đựng."
+      },
+      {
+       "n": 21,
+       "q": "Older people rarely approve __________ habits of the younger generation.",
+       "options": [
+        "for",
+        "to",
+        "of",
+        "with"
+       ],
+       "answer": 2,
+       "explain": "approve of = tán thành."
+      },
+      {
+       "n": 22,
+       "q": "__________ the TRUMPET is the smallest brass instrument, it can play the highest notes of all the brass instruments and often plays in marches or fanfares.",
+       "options": [
+        "Because",
+        "Although",
+        "However",
+        "Since"
+       ],
+       "answer": 1,
+       "explain": "Although: tương phản (nhỏ nhất nhưng chơi được nốt cao nhất)."
+      },
+      {
+       "n": 23,
+       "q": "__________ one cigarette when he reached for the packet and took another.",
+       "options": [
+        "Hardly had he finished",
+        "Only he had finished",
+        "Not only he had finished",
+        "He had finished hardly"
+       ],
+       "answer": 0,
+       "explain": "Hardly had S + V3 … when … (vừa mới … thì …)."
+      },
+      {
+       "n": 24,
+       "q": "We regret __________ passengers that all flights have been cancelled due to bad weather.",
+       "options": [
+        "informing",
+        "having informed",
+        "to inform",
+        "to informing"
+       ],
+       "answer": 2,
+       "explain": "regret to inform = lấy làm tiếc phải thông báo."
+      },
+      {
+       "n": 25,
+       "q": "I'm sorry I haven't got any money on me. I wish __________.",
+       "options": [
+        "I have got no money on me",
+        "I have some money on me",
+        "I had some money on me",
+        "I had got no money on me"
+       ],
+       "answer": 2,
+       "explain": "wish + quá khứ đơn (ước trái hiện tại): I had some money on me."
+      },
+      {
+       "n": 26,
+       "q": "The day their first child was born, the new parents were __________ with joy.",
+       "options": [
+        "overpowered",
+        "overtaken",
+        "overcome",
+        "overthrow"
+       ],
+       "answer": 2,
+       "explain": "be overcome with joy = vỡ òa vì vui sướng."
+      },
+      {
+       "n": 27,
+       "q": "Students were like __________ with two tails after hearing their demanding final examinations had been unexpectedly postponed.",
+       "options": [
+        "horses",
+        "ducks",
+        "dogs",
+        "cats"
+       ],
+       "answer": 2,
+       "explain": "like a dog with two tails = vui mừng khôn xiết."
+      },
+      {
+       "n": 28,
+       "q": "If you go on __________ me like this, I will never be able to finish writing my report.",
+       "options": [
+        "disturbing",
+        "afflicting",
+        "concerning",
+        "affecting"
+       ],
+       "answer": 0,
+       "explain": "disturb sb = làm phiền ai."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "title": "IV. Give the correct form of the word in brackets.",
+     "points": 1.0,
+     "items": [
+      {
+       "n": 29,
+       "q": "The government is going to introduce measures aimed at reducing the level of ___ in the country.",
+       "base": "EMPLOY",
+       "answers": [
+        "unemployment"
+       ],
+       "explain": "Giảm mức độ thất nghiệp → unemployment."
+      },
+      {
+       "n": 30,
+       "q": "Yvonne has been working ___ to get the presentation ready for tomorrow.",
+       "base": "TIRE",
+       "answers": [
+        "tirelessly"
+       ],
+       "explain": "working tirelessly = làm việc không mệt mỏi."
+      },
+      {
+       "n": 31,
+       "q": "I don't doubt the ___ of this new gadget, but we simply don't have the money to buy it.",
+       "base": "EFFECT",
+       "answers": [
+        "effectiveness"
+       ],
+       "explain": "the effectiveness of = hiệu quả của."
+      },
+      {
+       "n": 32,
+       "q": "Some designers have ___ the ao dai by printing lines of poetry.",
+       "base": "MODERN",
+       "answers": [
+        "modernised",
+        "modernized"
+       ],
+       "explain": "have + V3: modernised = hiện đại hóa."
+      },
+      {
+       "n": 33,
+       "q": "The teacher warned the children that if they ___ again, they'd be punished.",
+       "base": "BEHAVE",
+       "answers": [
+        "misbehaved"
+       ],
+       "explain": "misbehave = cư xử không đúng mực (câu tường thuật lùi thì → misbehaved)."
+      },
+      {
+       "n": 34,
+       "q": "Things in this shop are ___ cheaper than those in other shops.",
+       "base": "COMPARE",
+       "answers": [
+        "comparatively"
+       ],
+       "explain": "comparatively cheaper = tương đối rẻ hơn."
+      },
+      {
+       "n": 35,
+       "q": "She stood there completely ___, so I had no idea at all what she was thinking.",
+       "base": "EXPRESSION",
+       "answers": [
+        "expressionless"
+       ],
+       "explain": "expressionless = vô cảm, không biểu lộ cảm xúc."
+      },
+      {
+       "n": 36,
+       "q": "The company is being investigated for ___ of funds that appear to have been used inappropriately.",
+       "base": "MANAGE",
+       "answers": [
+        "mismanagement"
+       ],
+       "explain": "mismanagement of funds = quản lý quỹ sai trái."
+      },
+      {
+       "n": 37,
+       "q": "Unfortunately, a lot of nurses are ___ because the hospitals are short-staffed.",
+       "base": "WORK",
+       "answers": [
+        "overworked"
+       ],
+       "explain": "overworked = làm việc quá sức."
+      },
+      {
+       "n": 38,
+       "q": "I think it is very ___ of him to expect us to work overtime every night this week.",
+       "base": "REASON",
+       "answers": [
+        "unreasonable"
+       ],
+       "explain": "unreasonable = vô lý."
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "title": "V. Choose the underlined part that needs correction.",
+     "points": 0.4,
+     "items": [
+      {
+       "n": 39,
+       "q": "Protecting Earth's rainforests are important because they are unique habitats for millions of plant and animal species.",
+       "options": [
+        "are",
+        "for",
+        "and",
+        "species"
+       ],
+       "answer": 0,
+       "explain": "Chủ ngữ là V-ing (Protecting…) → động từ số ít: is."
+      },
+      {
+       "n": 40,
+       "q": "You'll have to make allowances with him because he is new at the job, and everyone needs time to adjust.",
+       "options": [
+        "with",
+        "because",
+        "at the job",
+        "to adjust"
+       ],
+       "answer": 0,
+       "explain": "make allowances for sb = thông cảm, châm chước cho ai."
+      },
+      {
+       "n": 41,
+       "q": "All the judges paid the dancer compliments on their excellent performance in the competition.",
+       "options": [
+        "All",
+        "paid",
+        "their",
+        "in"
+       ],
+       "answer": 2,
+       "explain": "the dancer (một người) → her/his excellent performance."
+      },
+      {
+       "n": 42,
+       "q": "Germany, in companion with France, has now lifted the ban on the export of live animals to Europe.",
+       "options": [
+        "companion",
+        "has",
+        "lifted",
+        "export"
+       ],
+       "answer": 0,
+       "explain": "in company with = cùng với."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PART III: READING",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "VI. Choose the correct option for each blank (43–52).",
+     "points": 1.0,
+     "items": [
+      {
+       "n": 43,
+       "q": "",
+       "options": [
+        "that emphasize risks such as misinformation, online harassment, or exploitation",
+        "about some issues that are misinformed and exploited the online harassment",
+        "that online harassment and exploitation should be emphasized to reduce the risks",
+        "the possibility of being misinformed, facing online harassment, or being exploited"
+       ],
+       "answer": 0,
+       "explain": "warnings that emphasize risks … (mệnh đề quan hệ bổ nghĩa \"warnings\")."
+      },
+      {
+       "n": 44,
+       "q": "",
+       "options": [
+        "focusing solely on negative outcomes overlooks the broader function",
+        "focusing solely on negative outcomes overlook the broader function",
+        "focused solely on negative outcomes overlooks the broader function",
+        "focusing solely at negative outcomes overlooks the broader function"
+       ],
+       "answer": 0,
+       "explain": "Chủ ngữ V-ing \"focusing solely on negative outcomes\" + động từ số ít \"overlooks\"."
+      },
+      {
+       "n": 45,
+       "q": "",
+       "options": [
+        "the type of content depends on how the users choose to engage with the impact of social media.",
+        "the users choose to engage with the type of content which depends on the impact of social media",
+        "their impact depends on how they are used and the type of content users choose to engage with",
+        "the social media engages with the type of content which users depend on and choose to use"
+       ],
+       "answer": 2,
+       "explain": "their impact depends on how they are used … (tác động phụ thuộc cách dùng)."
+      },
+      {
+       "n": 46,
+       "q": "",
+       "options": [
+        "paths of learning about perspectives",
+        "ways of learning about perspectives",
+        "tracks of learning about perspectives",
+        "means of learning about perspectives"
+       ],
+       "answer": 3,
+       "explain": "a primary means of learning = phương tiện chính để tìm hiểu."
+      },
+      {
+       "n": 47,
+       "q": "",
+       "options": [
+        "Therefore, how they perceive the world influences on the content that dominates an individual's online feed.",
+        "However, the influence of the fact that how they perceive the world dominates an individual's online feed.",
+        "Additionally, an individual's online feed dominates the content that influences how they perceive the world.",
+        "As a result, the content that dominates an individual's online feed can influence how they perceive the world."
+       ],
+       "answer": 3,
+       "explain": "As a result: nội dung chiếm ưu thế trên bảng tin ảnh hưởng đến cách nhìn thế giới."
+      },
+      {
+       "n": 48,
+       "q": "",
+       "options": [
+        "encouraging more destructive thinking",
+        "encourage more constructive thinking",
+        "encourages more critical thinking",
+        "encourage more pessimistic thinking"
+       ],
+       "answer": 1,
+       "explain": "can + V nguyên mẫu; đối lập với \"negative perceptions\" → constructive thinking."
+      },
+      {
+       "n": 49,
+       "q": "",
+       "options": [
+        "The design of social media and the user choice are quite important to highlight the platform.",
+        "The social media platforms highlight the further choice of users, which is quite important.",
+        "The design of social media platforms further highlights the importance of user choice.",
+        "The important choice of users further highlights the design of social media platforms."
+       ],
+       "answer": 2,
+       "explain": "Câu sau nói về thuật toán → thiết kế nền tảng càng làm nổi bật tầm quan trọng của lựa chọn người dùng."
+      },
+      {
+       "n": 50,
+       "q": "",
+       "options": [
+        "users can shape a more beneficial online experience",
+        "benefits of online experience can shape users' behavior",
+        "shaping users' online experience can be beneficial",
+        "the online experience shapes the benefits users receive"
+       ],
+       "answer": 0,
+       "explain": "Cụm \"By intentionally following…\" cần chủ ngữ là người làm → users can shape …"
+      },
+      {
+       "n": 51,
+       "q": "",
+       "options": [
+        "Additionally, the issue is not social media itself",
+        "Moreover, the issue is not social media itself",
+        "Consequently, the issue is not social itself media",
+        "Therefore, the issue is not social media itself"
+       ],
+       "answer": 3,
+       "explain": "Therefore: kết luận – vấn đề không nằm ở bản thân mạng xã hội."
+      },
+      {
+       "n": 52,
+       "q": "",
+       "options": [
+        "a productively and supportively tool",
+        "a production and support tool",
+        "a productive and supportive tool",
+        "a productive and supportively tool"
+       ],
+       "answer": 2,
+       "explain": "a productive and supportive tool (hai tính từ bổ nghĩa danh từ)."
+      }
+     ],
+     "passage": "Social media is often described as a harmful influence on individuals and society. This perception is reinforced by frequent warnings (43) __________. While these dangers are real, (44) __________ of social media and the role of user behavior. Social media platforms themselves are not inherently harmful; rather, (45) __________.\n\nIn a world with billions of people and limited opportunities for direct interaction, social media has become a primary (46) __________ beyond one's immediate environment. Similar to how children's books convey lessons through stories, digital content shapes attitudes and beliefs through repeated exposure. (47) __________. Feeds filled with conflict, comparison, or negativity may contribute to negative perceptions, while content focused on learning, creativity, or personal development can (48) __________.\n\n(49) __________. Algorithms prioritize content based on previous interactions, meaning that engagement with certain topics increases their visibility. By intentionally following positive social connections, goal-oriented individuals, inspirational figures, and constructive entertainment sources, (50) __________. When used deliberately, social media can provide access to information, motivation, and opportunities aligned with personal and professional goals. (51) __________, but the way it is consumed and curated. Responsible and mindful use allows social media to function as (52) __________ rather than a negative influence."
+    },
+    {
+     "type": "mcq",
+     "title": "VII. Choose the word that best fits each blank (53–62).",
+     "points": 1.0,
+     "items": [
+      {
+       "n": 53,
+       "q": "",
+       "options": [
+        "However",
+        "Therefore",
+        "Consequently",
+        "Moreover"
+       ],
+       "answer": 0,
+       "explain": "However: tương phản với \"huge difference to our lives\"."
+      },
+      {
+       "n": 54,
+       "q": "",
+       "options": [
+        "always",
+        "rarely",
+        "never",
+        "ever"
+       ],
+       "answer": 3,
+       "explain": "hardly ever = hầu như không bao giờ."
+      },
+      {
+       "n": 55,
+       "q": "",
+       "options": [
+        "staring at",
+        "glancing at",
+        "looking",
+        "watching"
+       ],
+       "answer": 0,
+       "explain": "stare at = nhìn chằm chằm."
+      },
+      {
+       "n": 56,
+       "q": "",
+       "options": [
+        "with",
+        "for",
+        "in",
+        "about"
+       ],
+       "answer": 2,
+       "explain": "absorbed in = mải mê, chìm đắm trong."
+      },
+      {
+       "n": 57,
+       "q": "",
+       "options": [
+        "word",
+        "promise",
+        "vow",
+        "claim"
+       ],
+       "answer": 0,
+       "explain": "give one's word = hứa."
+      },
+      {
+       "n": 58,
+       "q": "",
+       "options": [
+        "get",
+        "keep",
+        "take",
+        "use"
+       ],
+       "answer": 2,
+       "explain": "take (drastic) steps = áp dụng biện pháp."
+      },
+      {
+       "n": 59,
+       "q": "",
+       "options": [
+        "whom",
+        "which",
+        "whose",
+        "who"
+       ],
+       "answer": 3,
+       "explain": "who thay cho \"parents\" (chủ ngữ)."
+      },
+      {
+       "n": 60,
+       "q": "",
+       "options": [
+        "perform",
+        "performer",
+        "performance",
+        "performing"
+       ],
+       "answer": 2,
+       "explain": "a child's performance at school = kết quả học tập."
+      },
+      {
+       "n": 61,
+       "q": "",
+       "options": [
+        "more",
+        "absolutely",
+        "quite",
+        "a lot"
+       ],
+       "answer": 1,
+       "explain": "absolutely crazy (tính từ cực đoan đi với absolutely)."
+      },
+      {
+       "n": 62,
+       "q": "",
+       "options": [
+        "few",
+        "a few",
+        "little",
+        "a little"
+       ],
+       "answer": 1,
+       "explain": "in a few months = vài tháng nữa."
+      }
+     ],
+     "passage": "A POWERFUL INFLUENCE\n\nThere is no doubt at all that the Internet has made a huge difference to our lives. (53) __________, most parents worry that their children spend too much time browsing the Internet or playing computer games, hardly (54) __________ doing anything else in their spare time. Naturally, parents are curious to find out why the Internet is so attractive, and they want to know if it can be harmful for their children. Should parents worry if their children are spending that much time (55) __________ their computers. Obviously, if children are bent over their computers for hours, absorbed (56) __________ some game, instead of doing their homework, then something is wrong. Parents and children could decide how much use the child should make of the Internet, and the child should give his or her (57) __________ that it won't interfere with homework. If the child is not holding to this arrangement, parents can (58) __________ more drastic steps. Dealing with a child's use of the Internet is not much different from negotiating any other sort of bargain about behaviour.\n\nAny parents (59) __________ is seriously alarmed about a child's behaviour should make an appointment to discuss the matter with a teacher. Spending time in front of a computer screen does not necessarily affect a child's (60) __________ at school. Even if a child is (61) __________ crazy about using the Internet, he or she is probably just going through a phase, and in (62) __________ months there will be something else to worry about!"
+    },
+    {
+     "type": "mcq",
+     "title": "VIII. Read the passage and choose the correct answer.",
+     "points": 1.0,
+     "items": [
+      {
+       "n": 63,
+       "q": "The word “disintegrated” in paragraph 1 is closest in meaning to __________.",
+       "options": [
+        "emerged",
+        "failed",
+        "distorted",
+        "thrived"
+       ],
+       "answer": 1,
+       "explain": "disintegrated = tan rã, sụp đổ → failed."
+      },
+      {
+       "n": 64,
+       "q": "What does the passage mainly discuss?",
+       "options": [
+        "the water pumping system",
+        "the fresh water shortage",
+        "the results of water shortages",
+        "the development of water supply"
+       ],
+       "answer": 3,
+       "explain": "Bài trình bày lịch sử phát triển hệ thống cấp nước."
+      },
+      {
+       "n": 65,
+       "q": "According to the passage, which of the following can be inferred about London’s water supply in the middle of the 16th century?",
+       "options": [
+        "It was facilitated since the advent of the force pump.",
+        "It contributed to the River Thames’ flow considerably.",
+        "It was conducted through canals.",
+        "It circulated throughout the buildings."
+       ],
+       "answer": 0,
+       "explain": "Phát minh bơm đẩy giữa thế kỷ 16 → cấp nước London thuận lợi hơn."
+      },
+      {
+       "n": 66,
+       "q": "Which of the following is NOT mentioned as a process of converting seawater to freshwater?",
+       "options": [
+        "purification method",
+        "dissolving chemicals",
+        "water evaporation",
+        "streaming and cooling"
+       ],
+       "answer": 1,
+       "explain": "Các quy trình: chưng cất, điện thẩm tách, thẩm thấu ngược, bay hơi – đông lạnh; không có \"hòa tan hóa chất\"."
+      },
+      {
+       "n": 67,
+       "q": "The word “impound” in paragraph 1 is opposite in meaning to __________.",
+       "options": [
+        "supply",
+        "irrigate",
+        "provide",
+        "release"
+       ],
+       "answer": 3,
+       "explain": "impound = giữ lại (nước) ↔ release = xả ra."
+      },
+      {
+       "n": 68,
+       "q": "Early peoples didn’t need water supply engineering works because __________.",
+       "options": [
+        "they had good ways to irrigate their farms",
+        "their community life had already developed",
+        "there was almost no dry season in prehistoric times",
+        "natural sources of fresh water nearby were always available"
+       ],
+       "answer": 3,
+       "explain": "\"camped near natural sources of fresh water\"."
+      },
+      {
+       "n": 69,
+       "q": "The word “that” in the last paragraph refers to __________.",
+       "options": [
+        "the cost",
+        "treating seawater",
+        "the United State",
+        "this purpose"
+       ],
+       "answer": 0,
+       "explain": "\"the cost of treating seawater is much higher than that (= the cost) for treating fresh water\"."
+      },
+      {
+       "n": 70,
+       "q": "Clean water supply was first taken into consideration by __________.",
+       "options": [
+        "the US people",
+        "the English people",
+        "the ancient Romans",
+        "the Egyptians"
+       ],
+       "answer": 2,
+       "explain": "\"The first people to consider the sanitation of their water supply were the ancient Romans\"."
+      },
+      {
+       "n": 71,
+       "q": "For several centuries after the disintegration of the Roman Empire, the main source of water supply was from __________.",
+       "options": [
+        "springs and wells",
+        "water pipes",
+        "dams and canals",
+        "systems of aqueducts"
+       ],
+       "answer": 0,
+       "explain": "\"local springs and wells formed the main source\"."
+      },
+      {
+       "n": 72,
+       "q": "Which of the following is NOT true about London’s water supply in the middle of the 16th century?",
+       "options": [
+        "Water was conducted through canals.",
+        "Water ran from the reservoir to buildings.",
+        "Water was stored in a reservoir.",
+        "Water was pumped from the River Thames."
+       ],
+       "answer": 0,
+       "explain": "Nước được phân phối bằng ống chì, không qua kênh đào → A sai."
+      }
+     ],
+     "passage": "Early peoples had no need of engineering works to supply their water. Hunters and nomads camped near natural sources of fresh water, and populations were so sparse that pollution of the water supply was not a serious problem. After community life developed and agricultural villages became urban centers, the problem of supplying water became important for inhabitants of a city, as well as for irrigation of the farms surrounding the city. Irrigation works were known in prehistoric times, and before 2000 BC the rulers of Babylonia and Egypt constructed systems of dams and canals to impound the flood waters of the Euphrates and Nile rivers, controlling floods and providing irrigation water throughout the dry season. Such irrigation canals also supplied water for domestic purposes. The first people to consider the sanitation of their water supply were the ancient Romans, who constructed a vast system of aqueducts to bring the clean waters of the Apennine Mountains into the city and built basins and filters along these mains to ensure the clarity of the water. The construction of such extensive water-supply systems declined when the Roman Empire disintegrated, and for several centuries local springs and wells formed the main source of domestic and industrial water.\n\nThe invention of the force pump in England in the middle of the 16th century greatly extended the possibilities of development of water-supply systems. In London, the first pumping waterworks was completed in 1562; it pumped river water to a reservoir about 37 m above the level of the River Thames and from the reservoir the water was distributed by gravity, through lead pipes, to buildings in the vicinity. Increased per-capita demand has coincided with water shortages in many countries. Southeast England, for example, receives only 14 per cent of Britain's rainfall, has 30 per cent of its population, and has experienced declining winter rainfall since the 1980s.\n\nIn recent years a great deal of interest has been shown in the conversion of seawater to fresh water to provide drinking water for very dry areas, such as the Middle East. Several different processes, including distillation, electrodialysis, reverse osmosis, and direct-freeze evaporation, have been developed for this purpose. Some of these processes have been used in large facilities in the United States. Although these processes are successful, the cost of treating seawater is much higher than that for treating fresh water."
+    }
+   ]
+  },
+  {
+   "title": "PART IV: WRITING",
+   "parts": [
+    {
+     "type": "rewrite",
+     "title": "IX. Rewrite the sentences using the words in capitals.",
+     "points": 0.8,
+     "items": [
+      {
+       "n": 73,
+       "q": "The teacher used such difficult words that no one could understand him.",
+       "word": "DID",
+       "frame": "Such ___ that no one could understand him.",
+       "answers": [
+        "difficult words did the teacher use",
+        "difficult words did he use"
+       ],
+       "explain": "Such + adj + N + trợ động từ + S + V + that … (đảo ngữ với such)."
+      },
+      {
+       "n": 74,
+       "q": "Richard only took over the family business because his father decided to retire early.",
+       "word": "RETIREMENT",
+       "frame": "But for ___ the family business.",
+       "answers": [
+        "his father's early retirement, Richard would not have taken over",
+        "his father's early retirement, he would not have taken over",
+        "his father's decision to take early retirement, Richard would not have taken over"
+       ],
+       "explain": "But for + danh từ, S + would not have V3 (điều kiện loại 3)."
+      },
+      {
+       "n": 75,
+       "q": "Everyone started complaining the moment the announcement was made.",
+       "word": "MADE",
+       "frame": "No sooner ___ everyone started complaining.",
+       "answers": [
+        "had the announcement been made than"
+       ],
+       "explain": "No sooner had S + V3 (bị động: been made) + than …"
+      },
+      {
+       "n": 76,
+       "q": "Despite being extremely tired after the journey, he continued working until midnight.",
+       "word": "BEEN",
+       "frame": "Though ___ until midnight.",
+       "answers": [
+        "he had been extremely tired after the journey, he continued working",
+        "he had been extremely tired after the journey, he kept working",
+        "he had been extremely tired after the journey, he went on working",
+        "he had been extremely tired after the journey, he continued to work"
+       ],
+       "explain": "Though + S + had been + adj, S + V."
+      },
+      {
+       "n": 77,
+       "q": "“Why did you leave the office before finishing the report?” the manager asked her.",
+       "word": "LEFT",
+       "frame": "The manager asked ___ the report.",
+       "answers": [
+        "her why she had left the office before finishing",
+        "her why she had left the office before she finished",
+        "her why she had left the office before she had finished",
+        "her why she had left the office before finishing writing"
+       ],
+       "explain": "Câu hỏi tường thuật: asked + O + why + S + had V3."
+      },
+      {
+       "n": 78,
+       "q": "It is known that colourful T-shirts were popular during the 1960s.",
+       "word": "HAVE",
+       "frame": "Colourful T-shirts ___ during the 1960s.",
+       "answers": [
+        "are known to have been popular",
+        "are known to have been very popular"
+       ],
+       "explain": "Bị động kép: S + be known + to have been (sự việc trong quá khứ)."
+      },
+      {
+       "n": 79,
+       "q": "They asked a professional company to repair the damaged bridge last month.",
+       "word": "REPAIRED",
+       "frame": "They ___ last month.",
+       "answers": [
+        "had the damaged bridge repaired by a professional company",
+        "had the damaged bridge repaired"
+       ],
+       "explain": "Thể nhờ bảo: have + sth + V3 (by sb)."
+      },
+      {
+       "n": 80,
+       "q": "I've forgotten that commentator's name but he's very well-known.",
+       "word": "WHOSE",
+       "frame": "That commentator, ___, is very well-known.",
+       "answers": [
+        "whose name I have forgotten",
+        "whose name I forgot"
+       ],
+       "explain": "Mệnh đề quan hệ không xác định với whose + N."
+      }
+     ]
+    },
+    {
+     "type": "essay",
+     "title": "X. Paragraph (about 200 words)",
+     "points": 2.0,
+     "items": [],
+     "graded": false,
+     "prompt": "Do you agree or disagree with the following statement? “Fast food is becoming a part of our daily life. Some people argue that fast food has negative effects on our lifestyle and diet.” Write about 200 words to support your opinion (and do not include your personal information).",
+     "guide": "Câu chủ đề: đồng ý rằng đồ ăn nhanh ảnh hưởng tiêu cực đến lối sống và chế độ ăn. Ý 1: nhiều calo, chất béo, muối, đường → béo phì, bệnh tim, tiểu đường. Ý 2: hình thành thói quen ăn vội, ít nấu ăn, bữa cơm gia đình ít đi; trẻ em dễ nghiện đồ ăn nhanh. Ý 3 (nhượng bộ): tiện lợi, tiết kiệm thời gian cho người bận rộn, nhưng nên ăn có chừng mực. Kết: hạn chế đồ ăn nhanh, ưu tiên bữa ăn cân bằng, tự nấu.",
+     "words": 200
+    }
+   ]
+  }
+ ]
+}

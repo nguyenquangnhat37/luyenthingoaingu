@@ -1,0 +1,1147 @@
+{
+ "id": "ha-tinh-2025",
+ "title": "Chuyên Anh Hà Tĩnh 2025–2026",
+ "school": "THPT chuyên Hà Tĩnh",
+ "province": "Hà Tĩnh",
+ "year": 2025,
+ "date": "",
+ "minutes": 150,
+ "source": "Đề Chuyên Anh Hà Tĩnh 2025.txt",
+ "sections": [
+  {
+   "title": "SECTION I. LISTENING",
+   "parts": [
+    {
+     "type": "listening",
+     "title": "Part 1–4. Listening (25 câu)",
+     "points": 25,
+     "items": [],
+     "graded": false,
+     "range": [
+      1,
+      25
+     ],
+     "note": "Không có file nghe đi kèm đề nên phần này không chấm tự động."
+    }
+   ]
+  },
+  {
+   "title": "SECTION II. GRAMMAR AND LEXICAL ITEMS",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Part 1. Choose the correct answer (câu 26–45 = câu 1–20 trong đề).",
+     "points": 20,
+     "items": [
+      {
+       "n": 26,
+       "q": "Where have you been? You ______ here at 2 p.m, and it’s almost 3 p.m.",
+       "options": [
+        "must have been",
+        "were supposed to be",
+        "were able to be",
+        "are going to be"
+       ],
+       "answer": 1,
+       "explain": "be supposed to be = lẽ ra phải có mặt (nhưng không)."
+      },
+      {
+       "n": 27,
+       "q": "She was furious when she found her younger sister ______ on her clothes.",
+       "options": [
+        "try",
+        "being tried",
+        "to try",
+        "trying"
+       ],
+       "answer": 3,
+       "explain": "find sb V-ing = bắt gặp ai đang làm gì."
+      },
+      {
+       "n": 28,
+       "q": "Senegal, whose main source of foreign income comes from peanuts, relies heavily ______ the world markets.",
+       "options": [
+        "to",
+        "of",
+        "on",
+        "from"
+       ],
+       "answer": 2,
+       "explain": "rely on = dựa vào."
+      },
+      {
+       "n": 29,
+       "q": "We should be able to hire a car on the island, ______ you remember to take your driving licence.",
+       "options": [
+        "or else",
+        "unless",
+        "as if",
+        "provided"
+       ],
+       "answer": 3,
+       "explain": "provided (that) = miễn là."
+      },
+      {
+       "n": 30,
+       "q": "You haven’t heard from Bill since he left for India, ______?",
+       "options": [
+        "did he",
+        "has he",
+        "have you",
+        "did you"
+       ],
+       "answer": 2,
+       "explain": "Câu hỏi đuôi: You haven't … → have you?"
+      },
+      {
+       "n": 31,
+       "q": "My aunt is clearly bathing in the reflected ______ of her son’s outstanding performance and enviable achievements in the National Contest.",
+       "options": [
+        "glow",
+        "glory",
+        "fame",
+        "splendor"
+       ],
+       "answer": 1,
+       "explain": "bask/bathe in the reflected glory of = hưởng vinh quang lây."
+      },
+      {
+       "n": 32,
+       "q": "It’s obvious that she’s lying through her ______.",
+       "options": [
+        "hat",
+        "teeth",
+        "head",
+        "back"
+       ],
+       "answer": 1,
+       "explain": "lie through one's teeth = nói dối trắng trợn."
+      },
+      {
+       "n": 33,
+       "q": "It is desirable that the campaign to raise funds ______ at once.",
+       "options": [
+        "be launched",
+        "is launched",
+        "to be launched",
+        "launched"
+       ],
+       "answer": 0,
+       "explain": "It is desirable that + S + (should) + be V3 (giả định cách)."
+      },
+      {
+       "n": 34,
+       "q": "Never before ______ in an earnest attempt to resolve their differences.",
+       "options": [
+        "have the leaders of these two countries met",
+        "the leaders of these two countries have met",
+        "the leaders of these two countries met",
+        "met the leaders of these two countries"
+       ],
+       "answer": 0,
+       "explain": "Never before + đảo ngữ hiện tại hoàn thành."
+      },
+      {
+       "n": 35,
+       "q": "______ in large quantities in the Middle East, oil became known as black gold because of the large profit it brought.",
+       "options": [
+        "That was discovered",
+        "Discovered",
+        "Discovering",
+        "Which was discovered"
+       ],
+       "answer": 1,
+       "explain": "Rút gọn bị động: (Being) discovered … , oil became …"
+      },
+      {
+       "n": 36,
+       "q": "They escaped from the smoke-filled house just in the ______ of time.",
+       "options": [
+        "nick",
+        "moment",
+        "course",
+        "fullness"
+       ],
+       "answer": 0,
+       "explain": "in the nick of time = vừa kịp lúc."
+      },
+      {
+       "n": 37,
+       "q": "Look, the conservation volunteers ______ cheerfully in the sunshine all morning, unlike yesterday, when they ______ to work in the rain.",
+       "options": [
+        "worked / were refusing",
+        "are working / were refusing",
+        "will be working / refused",
+        "have been working / refused"
+       ],
+       "answer": 3,
+       "explain": "\"all morning\" → hiện tại hoàn thành tiếp diễn; \"yesterday\" → quá khứ đơn."
+      },
+      {
+       "n": 38,
+       "q": "Jane: “Would you rather have coffee or orange juice?” - Susan: “______”",
+       "options": [
+        "I like both.",
+        "Either, please.",
+        "I have either.",
+        "It's kind of you to say so."
+       ],
+       "answer": 1,
+       "explain": "Trả lời câu hỏi lựa chọn: Either, please (cái nào cũng được)."
+      },
+      {
+       "n": 39,
+       "q": "Nga is very modest, always ______ her success.",
+       "options": [
+        "keeping down",
+        "turning around",
+        "playing down",
+        "pushing back"
+       ],
+       "answer": 2,
+       "explain": "play down = giảm nhẹ, xem nhẹ (thành công của mình)."
+      },
+      {
+       "n": 40,
+       "q": "My neighbor is ______. He is always showing that he never cares about his bad behavior.",
+       "options": [
+        "grim-faced",
+        "faceless",
+        "face-saving",
+        "barefaced"
+       ],
+       "answer": 3,
+       "explain": "barefaced = trơ trẽn."
+      },
+      {
+       "n": 41,
+       "q": "The police appeared and ______ the crowd.",
+       "options": [
+        "disrupted",
+        "disturbed",
+        "distracted",
+        "dispersed"
+       ],
+       "answer": 3,
+       "explain": "disperse the crowd = giải tán đám đông."
+      },
+      {
+       "n": 42,
+       "q": "Mary, accompanied by her brothers on the piano, ______ very well received at the talent show yesterday.",
+       "options": [
+        "was",
+        "were",
+        "have been",
+        "has been"
+       ],
+       "answer": 0,
+       "explain": "Chủ ngữ là Mary (accompanied by… là phần chen) → was."
+      },
+      {
+       "n": 43,
+       "q": "Although we argued with him for a long time, he ______ his ground.",
+       "options": [
+        "remained",
+        "stood",
+        "kept",
+        "persisted"
+       ],
+       "answer": 1,
+       "explain": "stand one's ground = giữ vững lập trường."
+      },
+      {
+       "n": 44,
+       "q": "The airline offers travel insurance ______ cancellations.",
+       "options": [
+        "in case of",
+        "on behalf of",
+        "by means of",
+        "in view of"
+       ],
+       "answer": 0,
+       "explain": "in case of cancellations = trong trường hợp hủy chuyến."
+      },
+      {
+       "n": 45,
+       "q": "The situation has become ______worse, and it is now impossible to handle.",
+       "options": [
+        "progressively",
+        "continuously",
+        "frequently",
+        "constantly"
+       ],
+       "answer": 0,
+       "explain": "become progressively worse = ngày càng tệ hơn."
+      }
+     ],
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "gap",
+     "title": "Part 2. Complete the passage with the correct form of the words in capitals (câu 46–55 = câu 21–30).",
+     "points": 10,
+     "items": [
+      {
+       "n": 46,
+       "answers": [
+        "breathtaking",
+        "breath-taking"
+       ],
+       "explain": "breathtaking views = cảnh đẹp ngoạn mục.",
+       "base": "BREATH"
+      },
+      {
+       "n": 47,
+       "answers": [
+        "settlers"
+       ],
+       "explain": "the settlers = những người định cư.",
+       "base": "SETTLE"
+      },
+      {
+       "n": 48,
+       "answers": [
+        "consistent"
+       ],
+       "explain": "consistent and reliable = ổn định, đáng tin cậy.",
+       "base": "CONSIST"
+      },
+      {
+       "n": 49,
+       "answers": [
+        "legendary"
+       ],
+       "explain": "legendary = huyền thoại, nổi tiếng.",
+       "base": "LEGEND"
+      },
+      {
+       "n": 50,
+       "answers": [
+        "additionally"
+       ],
+       "explain": "Additionally = Ngoài ra (trạng từ đầu câu).",
+       "base": "ADD"
+      },
+      {
+       "n": 51,
+       "answers": [
+        "realities",
+        "reality"
+       ],
+       "explain": "turn dreams into realities = biến giấc mơ thành hiện thực.",
+       "base": "REAL"
+      },
+      {
+       "n": 52,
+       "answers": [
+        "picturesque"
+       ],
+       "explain": "picturesque slopes = sườn dốc đẹp như tranh.",
+       "base": "PICTURE"
+      },
+      {
+       "n": 53,
+       "answers": [
+        "unparalleled"
+       ],
+       "explain": "unparalleled = vô song, không gì sánh bằng.",
+       "base": "PARALLEL"
+      },
+      {
+       "n": 54,
+       "answers": [
+        "service",
+        "services"
+       ],
+       "explain": "friendly service = dịch vụ thân thiện.",
+       "base": "SERVE"
+      },
+      {
+       "n": 55,
+       "answers": [
+        "committed"
+       ],
+       "explain": "be committed to V-ing = cam kết.",
+       "base": "COMMIT"
+      }
+     ],
+     "passage": "SKIING HOLIDAYS IN COLORADO\n\nTo ski or snowboard in Colorado is to experience the pinnacle of winter sports. The state of Colorado is known for its spectacular scenery and (46) BREATH ______ views, which inspire today's travelers as much as they spurred on the (47) SETTLE ______ who first arrived in this part of the US over a century ago. And whether you're seeking the outdoor adventure of a lifetime exciting nightlife or a great family getaway, Colorado has everything you need.\n\nNovember through April, snow conditions are (48) CONSIST______ and reliable, featuring Colorado's (49) LEGEND ______ “champagne powder” snow. Extensive snow making and grooming operations always keeps trails in top shape.\n\n(50) ADD ______, the mountain destinations in the Colorado Rockies can turn your wildest ski dreams into thrilling (51) REAL ______. There, you'll find the best skiing and snowboarding resorts on (52) PICTURE ______ slopes, as well as the finest ski schools in the US. Together, they present a(n) (53) PARALLEL ______ winter paradise. And the best part is that you'll enjoy friendly (54) SERVE______ in resorts that are (55) COMMIT ______ to delivering the highest quality amenities.",
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "gap",
+     "title": "Part 3. Use the idioms (A + B) to fill the gaps (câu 56–65 = câu 31–40).",
+     "points": 10,
+     "items": [
+      {
+       "n": 56,
+       "answers": [
+        "face the music"
+       ],
+       "explain": "face the music = chịu trận, chịu hậu quả.",
+       "q": "Mary broke a dining-room window and had to ___ when her father got home."
+      },
+      {
+       "n": 57,
+       "answers": [
+        "make ends meet"
+       ],
+       "explain": "make ends meet = xoay xở đủ sống.",
+       "q": "We have little income and so we are finding it difficult to ___."
+      },
+      {
+       "n": 58,
+       "answers": [
+        "see eye to eye"
+       ],
+       "explain": "see eye to eye with sb = đồng quan điểm.",
+       "q": "I wouldn’t say I never ___ with my employers but sometimes they can make extraordinary demands."
+      },
+      {
+       "n": 59,
+       "answers": [
+        "hit the roof"
+       ],
+       "explain": "hit the roof = nổi trận lôi đình.",
+       "q": "Gordon ___ when he found out how much money he had lost on the unfortunate enterprise."
+      },
+      {
+       "n": 60,
+       "answers": [
+        "burn the midnight oil"
+       ],
+       "explain": "burn the midnight oil = thức khuya học/làm việc.",
+       "q": "It is Jack's last chance to pass the exams, so he is trying to ___."
+      },
+      {
+       "n": 61,
+       "answers": [
+        "read between the lines"
+       ],
+       "explain": "read between the lines = hiểu ý ngầm.",
+       "q": "He didn't put it straight, but I could ___ that he was not satisfied with the fee that he was offered."
+      },
+      {
+       "n": 62,
+       "answers": [
+        "pay through the nose"
+       ],
+       "explain": "pay through the nose = trả giá cắt cổ.",
+       "q": "If you want a good flat in London, you have to ___ for it."
+      },
+      {
+       "n": 63,
+       "answers": [
+        "split the difference"
+       ],
+       "explain": "split the difference = chia đôi phần chênh lệch (100 và 120 → 110).",
+       "q": "I offered to pay $100, and Sean insisted on $120. But finally, we agreed that we would ___, so I paid him $110 for the moped."
+      },
+      {
+       "n": 64,
+       "answers": [
+        "fan the flames of"
+       ],
+       "explain": "fan the flames of = đổ thêm dầu vào lửa.",
+       "q": "You shouldn't mention anything about Steve's failed exam. It will ___ your brother's irritation."
+      },
+      {
+       "n": 65,
+       "answers": [
+        "break the ice"
+       ],
+       "explain": "break the ice = phá vỡ sự ngại ngùng.",
+       "q": "I was so nervous about meeting Sophie’s parents for the first time that her dad had to ___ by asking about my job, and everything went on great after that."
+      }
+     ],
+     "instr": "Cột A: burn, make, face, split, break, read, see, fan, pay, hit. Cột B: eye to eye, between the lines, the ice, ends meet, the difference, the midnight oil, through the nose, the music, the roof, the flames of. Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    }
+   ]
+  },
+  {
+   "title": "SECTION III. READING",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Part 1. Choose the answer that best fits each gap (câu 66–75 = câu 1–10).",
+     "points": 10,
+     "items": [
+      {
+       "n": 66,
+       "q": "",
+       "options": [
+        "from",
+        "back",
+        "on",
+        "out"
+       ],
+       "answer": 1,
+       "explain": "date back to = có niên đại từ."
+      },
+      {
+       "n": 67,
+       "q": "",
+       "options": [
+        "illustrations",
+        "models",
+        "cases",
+        "examples"
+       ],
+       "answer": 3,
+       "explain": "various examples of this art = nhiều ví dụ/tác phẩm."
+      },
+      {
+       "n": 68,
+       "q": "",
+       "options": [
+        "deep",
+        "thick",
+        "long",
+        "dense"
+       ],
+       "answer": 0,
+       "explain": "deep inside = sâu bên trong."
+      },
+      {
+       "n": 69,
+       "q": "",
+       "options": [
+        "by means of",
+        "apart from",
+        "as well as",
+        "such as"
+       ],
+       "answer": 3,
+       "explain": "such as = chẳng hạn như."
+      },
+      {
+       "n": 70,
+       "q": "",
+       "options": [
+        "rival",
+        "compare",
+        "compete",
+        "oppose"
+       ],
+       "answer": 0,
+       "explain": "rival + tân ngữ = sánh ngang với (compare/compete cần giới từ with)."
+      },
+      {
+       "n": 71,
+       "q": "",
+       "options": [
+        "arrive",
+        "reach",
+        "meet",
+        "know"
+       ],
+       "answer": 1,
+       "explain": "reach the paintings = đến được chỗ các bức vẽ."
+      },
+      {
+       "n": 72,
+       "q": "",
+       "options": [
+        "instances",
+        "matters",
+        "details",
+        "issues"
+       ],
+       "answer": 2,
+       "explain": "missed some other important details = bỏ sót chi tiết quan trọng."
+      },
+      {
+       "n": 73,
+       "q": "",
+       "options": [
+        "believed",
+        "regarded",
+        "thought",
+        "agreed"
+       ],
+       "answer": 1,
+       "explain": "be regarded as = được coi là."
+      },
+      {
+       "n": 74,
+       "q": "",
+       "options": [
+        "So",
+        "And",
+        "But",
+        "Or"
+       ],
+       "answer": 2,
+       "explain": "But = Nhưng (đối lập với \"insignificant\")."
+      },
+      {
+       "n": 75,
+       "q": "",
+       "options": [
+        "resulting",
+        "having",
+        "making",
+        "causing"
+       ],
+       "answer": 3,
+       "explain": "cause sb to V = khiến ai làm gì."
+      }
+     ],
+     "passage": "MESSAGES FROM THE STONE AGE\n\nThe incredible pre-historic Chauvet cave art in France is painted in fair colours and dates (66) _______ to a period around thirty thousand years ago when early humans first started to create rock art. Although various (67) _______ of this art have been found in caves in Western Europe, very few people have seen the art at Chauvet because it is located (68) _______ inside an inaccessible underground cave system. Those who have seen it say that it is very impressive, showing animals (69) _______ horses, rhinos and cows, and that the artwork is good enough to (70) _______ modern compositions.\n\nThe first scientists to (71) _______ the Chauvet paintings missed some other important (72) _______ however. The walls of the cave are also marked with a series of lines and symbols, that were initially (73) _______ as insignificant. (74) _______ recent research has suggested that these marks may represent humankind’s first steps towards the development of writing, which is (75) _______ people to rethink their ideas about when written communication first started.",
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "gap",
+     "title": "Part 2. Fill each gap with ONE word (câu 76–85 = câu 11–20).",
+     "points": 10,
+     "items": [
+      {
+       "n": 76,
+       "answers": [
+        "discover",
+        "uncover",
+        "establish",
+        "learn",
+        "find",
+        "determine"
+       ],
+       "explain": "discover/uncover the truth = khám phá sự thật."
+      },
+      {
+       "n": 77,
+       "answers": [
+        "enough"
+       ],
+       "explain": "complex enough to V = đủ phức tạp để."
+      },
+      {
+       "n": 78,
+       "answers": [
+        "have"
+       ],
+       "explain": "new studies have shown = nghiên cứu mới đã cho thấy."
+      },
+      {
+       "n": 79,
+       "answers": [
+        "position",
+        "posture",
+        "place",
+        "pose"
+       ],
+       "explain": "a position for sleeping = tư thế ngủ (VD: nằm xuống)."
+      },
+      {
+       "n": 80,
+       "answers": [
+        "hearing"
+       ],
+       "explain": "when hearing noises or seeing light (song song)."
+      },
+      {
+       "n": 81,
+       "answers": [
+        "in"
+       ],
+       "explain": "in response to = để phản ứng với."
+      },
+      {
+       "n": 82,
+       "answers": [
+        "at",
+        "during"
+       ],
+       "explain": "at night = vào ban đêm."
+      },
+      {
+       "n": 83,
+       "answers": [
+        "these",
+        "such",
+        "those"
+       ],
+       "explain": "At these times = vào những lúc này."
+      },
+      {
+       "n": 84,
+       "answers": [
+        "loud",
+        "louder"
+       ],
+       "explain": "loud noises (đối lập với \"quiet noises\" ở câu trước)."
+      },
+      {
+       "n": 85,
+       "answers": [
+        "own"
+       ],
+       "explain": "their own unique kind of sleep = kiểu ngủ riêng."
+      }
+     ],
+     "passage": "A BUG’S SLEEP\n\nEvery mammal needs sleep, as do birds and reptiles, such as snakes. But what about insects? Do they need sleep? Scientists have been trying to (76) _______ the truth about insect sleep behavior for years. Scientists first thought insects did not need sleep. According to them, the insect brain was not complex (77) _______ to need it. Scientists said that some kinds of brain activity, like dreaming, were sleep behaviors. Insects do not dream, so scientists said that they did not sleep. They believed that insects rested, instead.\n\nHowever, new studies (78) _______ shown that some insects may actually sleep. There are four types of behavior during sleep. First, sleeping people and animals don’t move much. Also, they have a (79) _______ for sleeping; for example, they lie down. Moreover, they don’t wake up easily when (80) _______ noises or seeing light. Lastly, they are able to come out of sleep quickly (81) _______ response to some intense stimulant.\n\nScientists have now seen similar behaviors in fruit flies. For example, fruit flies become still (82) _______ night for about seven hours. At (83) _______ times, they sit in a different way, let their antennae drop, and do not respond to quiet noises. The flies do begin to move around when (84) _______ noises are made. Scientists think that some insects may have their (85) _______ unique kind of sleep.",
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 3. Questions 21–26 (câu 86–91). Choose the correct heading for paragraphs B–G.",
+     "points": 6,
+     "items": [
+      {
+       "n": 86,
+       "q": "Paragraph B",
+       "options": [
+        "From Seed to Sale",
+        "Government Agencies Chase Criminals",
+        "Illegal Use",
+        "Origins",
+        "Modern Production",
+        "Effects",
+        "High Profits Cause Conflicts",
+        "Treating Addiction",
+        "What is it?",
+        "Famous Users"
+       ],
+       "answer": 3,
+       "explain": "B: lịch sử sử dụng thuốc phiện từ thời đồ đá mới, Ai Cập cổ đại… → Origins."
+      },
+      {
+       "n": 87,
+       "q": "Paragraph C",
+       "options": [
+        "From Seed to Sale",
+        "Government Agencies Chase Criminals",
+        "Illegal Use",
+        "Origins",
+        "Modern Production",
+        "Effects",
+        "High Profits Cause Conflicts",
+        "Treating Addiction",
+        "What is it?",
+        "Famous Users"
+       ],
+       "answer": 5,
+       "explain": "C: tác hại ngắn hạn và dài hạn → Effects."
+      },
+      {
+       "n": 88,
+       "q": "Paragraph D",
+       "options": [
+        "From Seed to Sale",
+        "Government Agencies Chase Criminals",
+        "Illegal Use",
+        "Origins",
+        "Modern Production",
+        "Effects",
+        "High Profits Cause Conflicts",
+        "Treating Addiction",
+        "What is it?",
+        "Famous Users"
+       ],
+       "answer": 0,
+       "explain": "D: từ gieo hạt đến bán cho thương lái → From Seed to Sale."
+      },
+      {
+       "n": 89,
+       "q": "Paragraph E",
+       "options": [
+        "From Seed to Sale",
+        "Government Agencies Chase Criminals",
+        "Illegal Use",
+        "Origins",
+        "Modern Production",
+        "Effects",
+        "High Profits Cause Conflicts",
+        "Treating Addiction",
+        "What is it?",
+        "Famous Users"
+       ],
+       "answer": 4,
+       "explain": "E: trồng hợp pháp, phương pháp thu hoạch hiện đại → Modern Production."
+      },
+      {
+       "n": 90,
+       "q": "Paragraph F",
+       "options": [
+        "From Seed to Sale",
+        "Government Agencies Chase Criminals",
+        "Illegal Use",
+        "Origins",
+        "Modern Production",
+        "Effects",
+        "High Profits Cause Conflicts",
+        "Treating Addiction",
+        "What is it?",
+        "Famous Users"
+       ],
+       "answer": 2,
+       "explain": "F: dùng để tiêu khiển, nay bị cấm ở hầu hết các nước → Illegal Use."
+      },
+      {
+       "n": 91,
+       "q": "Paragraph G",
+       "options": [
+        "From Seed to Sale",
+        "Government Agencies Chase Criminals",
+        "Illegal Use",
+        "Origins",
+        "Modern Production",
+        "Effects",
+        "High Profits Cause Conflicts",
+        "Treating Addiction",
+        "What is it?",
+        "Famous Users"
+       ],
+       "answer": 7,
+       "explain": "G: các chương trình điều trị nội trú, ngoại trú → Treating Addiction."
+      }
+     ],
+     "passage": "THE STORY OF OPIUM\n\nA. Opium is a substance that is derived by collecting and later drying the milky juice that comes from the seed pods of the poppy plant. The substance can vary in colour and may be yellow or could range all the way to a very dark brown colour. Opium has a very bitter taste that is comparable to other plants from similar families and a distinct odour that is clearly identifiable. The primary component of opium is twelve per cent morphine, which is an alkaloid that is often processed chemically to produce illegal drugs, such as heroin. Codeine and other nonnarcotic alkaloids are also found in the latex that is derived from the opium poppy plant.\n\nB. The history of opium was as far as the Neolithic and ancient times, when the drug was widely used in anaesthesia, as well as for ritualistic purposes. In ancient Egypt, opium was used as an analgesic and the Indians as well as the Romans both used opium during surgical procedures. Throughout the American Civil War, opium and various derivatives of opium were used. Morphine, opiods and synthetic opiates are all derived or come directly from the opium poppy, even in today’s medical use. While the medical world has evolved greatly and has manipulated opium to meet the needs of patients, the most raw form of opium, morphine, continues to be one of the most widely used analgesic drugs, even today.\n\nC. Opium use has many long- and short-term consequences that can be harmful to the body. Initially, the euphoric state that is caused by the drug can be relaxing and comforting, but long-term use of opium can lead to addiction and physical dependence. Many of the harmful consequences of using opium are related to the damage caused to the lungs from smoking the drug or to the consequences that are caused by derivatives of the drug. For many, the harmful consequences of opium will not present themselves until many years of use. However, for some, the effects of opium use are dangerous almost immediately and an overdose can lead to a risk of death.\n\nD. Today, heroin’s long journey to final use begins with the planting of opium poppy seeds. Opium is grown mainly by impoverished farmers on small plots in remote regions of the world. It flourishes in dry, warm climates and the vast majority of opium poppies are grown in a narrow, 4,500-mile stretch of mountains extending across central Asia from Turkey through Pakistan and Burma. Recently, opium has been grown in Latin America, notably Colombia and Mexico. The farmer takes his crop of opium to the nearest village, where he will sell it to the dealer who offers him the best price.\n\nE. Legal growing of opium for medicinal use currently takes place in India, Turkey, and Australia. Two thousand tons of opium are produced annually and this supplies the world with the raw material needed to make medicinal products. Traditionally, opium was obtained from the latex of the poppy plant by scoring the seed pods by hand and allowing the latex to leak out and dry up. The sticky yellowish/brown residue is then scraped off and harvested for use. Today, modern methods of opium harvest include processing the mature poppy plant by machine in order to get the latex out of the flowering plant. Overall, opium production has changed very little over the years, however, selective breeding of the plant has led to an increase in the content of the phenanthrene alkaloids morphine, codeine and thebaine. Currently, there are three main sources for illegal opium: Burma, Afghanistan, and Colombia. Opium and heroin are ideal trade products: they are in great demand, are very profitable to produce, and the products take up little space. With modern transportation, opium and heroin can be moved from one country to another within days or a few weeks. Both drugs have a long and stable shelf life, allowing the products to be stored for long periods of time.\n\nF. Opium was used for recreational purposes in China during the fifteenth century and on through the seventeenth century. It was nearly 300 years before the Chinese first realised that smoking opium was actually dangerous and could lead to physical dependence. In 1909, the International Opium Commission was formed to help regulate the shipping, sale and use of opium due to the dangers that were now widely known pertaining to the regular use of the drug. At this time, opium was first being purified into morphine and heroin, which are both highly potent drugs that have proved to be very much more dangerous than the raw opium itself. Recreational use of these drugs is now illegal in most countries around the world.\n\nG. In the early days, people did not worry too much about the physical dependence that opium and its derivatives created. Today, the dangers are well recognised and there are a variety of ways to help people who have fallen victim to it. Most of the time, inpatient or residential treatment will be the basis for recovery. These programs will utilise counselling in both individual and group sessions to provide a foundation for success in recovery. Following the counselling in an inpatient treatment facility, those in recovery will continue treatment in an outpatient facility that provides similar counselling and therapy in a less supervised environment.",
+     "instr": "Example: Paragraph A – ix. Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm.",
+     "labels": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii",
+      "ix",
+      "x"
+     ],
+     "shared": true
+    },
+    {
+     "type": "gap",
+     "title": "Part 3. Questions 27–30 (câu 92–95). Complete the sentences with ONE word from the passage.",
+     "points": 4,
+     "items": [
+      {
+       "n": 92,
+       "answers": [
+        "remote"
+       ],
+       "explain": "D: \"grown mainly by impoverished farmers on small plots in remote regions\".",
+       "q": "Poor farmers grow opium on small plots in ___ areas of the world."
+      },
+      {
+       "n": 93,
+       "answers": [
+        "medicinal"
+       ],
+       "explain": "E: \"supplies the world with the raw material needed to make medicinal products\".",
+       "q": "___ products are made from the raw material supplied by the annual production of thousand tons of opium."
+      },
+      {
+       "n": 94,
+       "answers": [
+        "recreational"
+       ],
+       "explain": "F: \"Opium was used for recreational purposes in China during the fifteenth century…\".",
+       "q": "During the fifteenth century and on through the seventeenth century, the Chinese utilised opium for___ purposes."
+      },
+      {
+       "n": 95,
+       "answers": [
+        "derivatives"
+       ],
+       "explain": "G: \"people did not worry too much about the physical dependence that opium and its derivatives created\".",
+       "q": "The physical dependence on opium and its ___ didn’t cause much worry to people in the early days."
+      }
+     ],
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 4. Which cyclist … ? (câu 96–105 = câu 31–40). The cyclists may be chosen more than once.",
+     "points": 10,
+     "items": [
+      {
+       "n": 96,
+       "q": "accepts the need to wear uncomfortable safety equipment?",
+       "options": [
+        "Erin",
+        "Luke",
+        "Claire",
+        "Kieran"
+       ],
+       "answer": 2,
+       "explain": "Claire: mũ bảo hiểm vẫn nóng nhưng \"you can't really do without one\"."
+      },
+      {
+       "n": 97,
+       "q": "advises people to make sure a new bike is comfortable to ride?",
+       "options": [
+        "Erin",
+        "Luke",
+        "Claire",
+        "Kieran"
+       ],
+       "answer": 0,
+       "explain": "Erin: \"make sure the saddle's right before you part with your money\"."
+      },
+      {
+       "n": 98,
+       "q": "believes that false information was given by the seller?",
+       "options": [
+        "Erin",
+        "Luke",
+        "Claire",
+        "Kieran"
+       ],
+       "answer": 3,
+       "explain": "Kieran: người bán nói xe từng của nhà vô địch \"but I think he was making it up\"."
+      },
+      {
+       "n": 99,
+       "q": "disagrees with other people’s opinion of one of the bike’s features?",
+       "options": [
+        "Erin",
+        "Luke",
+        "Claire",
+        "Kieran"
+       ],
+       "answer": 2,
+       "explain": "Claire: bạn bè chê chuông hình bánh burger \"but I don't really go along with that idea\"."
+      },
+      {
+       "n": 100,
+       "q": "hopes not to get caught in bad weather on the bike?",
+       "options": [
+        "Erin",
+        "Luke",
+        "Claire",
+        "Kieran"
+       ],
+       "answer": 1,
+       "explain": "Luke: \"try and dodge the showers\"."
+      },
+      {
+       "n": 101,
+       "q": "feels that cycling is less frustrating than driving?",
+       "options": [
+        "Erin",
+        "Luke",
+        "Claire",
+        "Kieran"
+       ],
+       "answer": 1,
+       "explain": "Luke: không bị kẹt xe \"which can be a pain in a motor vehicle\"."
+      },
+      {
+       "n": 102,
+       "q": "finds some cycle journeys easier than others?",
+       "options": [
+        "Erin",
+        "Luke",
+        "Claire",
+        "Kieran"
+       ],
+       "answer": 2,
+       "explain": "Claire: xuống dốc đi học rất nhanh, leo dốc về mất 35 phút."
+      },
+      {
+       "n": 103,
+       "q": "feels that the bike matches the owner’s character?",
+       "options": [
+        "Erin",
+        "Luke",
+        "Claire",
+        "Kieran"
+       ],
+       "answer": 0,
+       "explain": "Erin: \"the bike was a good reflection of the real me\"."
+      },
+      {
+       "n": 104,
+       "q": "was once the victim of bike crime?",
+       "options": [
+        "Erin",
+        "Luke",
+        "Claire",
+        "Kieran"
+       ],
+       "answer": 3,
+       "explain": "Kieran: \"It did get stolen on one occasion\"."
+      },
+      {
+       "n": 105,
+       "q": "was a professional cyclist for a short time?",
+       "options": [
+        "Erin",
+        "Luke",
+        "Claire",
+        "Kieran"
+       ],
+       "answer": 1,
+       "explain": "Luke: \"I worked briefly as a cycle courier\"."
+      }
+     ],
+     "passage": "I LOVE MY BIKE\n\nA. Erin This old second-hand bike gets me from A to В all right because you don’t need flashy sets of gears or anything like that in a city this size and it makes it less of a target for thieves. But having said that, mine’s a very bright colour - it cheers me up, especially when I have to cycle home in the pouring rain. I’ve always thought that the bike was a good reflection of the real me actually, and I usually wear jeans when I’m cycling. I might need to rethink that though because I’ve just started my own company, and my outlook on life has changed a little. There may be times when I need to turn up looking a bit more elegant! I’d say to anyone thinking of getting a bike, make sure the saddle’s right before you part with your money. If you’re going to use it a lot, you don’t want to get sore.\n\nB. Luke I bought my bike from an Internet auction site and had to have it shipped from Germany in pieces. I then paid to have it assembled here in Dublin - but it was worth it. I use it every day and tend to wear everyday clothes and try and dodge the showers. I cycle all over the city because it’s much quicker than walking and you don’t get snarled up in the traffic, which can be a pain in a motor vehicle. At least on a bike you can keep moving. The only tip I’d give to novice cyclists round here is keep a lookout for drivers turning left, it’s easy for them to miss you because you can see what they’re doing but they can’t necessarily see you. I worked briefly as a cycle courier — delivering letters and stuff. It was fun, but I wouldn’t recommend making a career out of it!\n\nC. Claire My parents picked this bike up for me in New York. It’s a red and black cruiser with a burger-shaped bell — some of my friends think that’s a bit uncool, but I don’t really go along with that idea. I’ve got two helmets, a summer and a winter version but I still get too hot on really sunny days. Still, you can’t really do without one, can you? I cycle down to college in no time at all, but the uphill trek home takes me around thirty-five minutes. I only take the bus if it’s wet. It’s quicker, but on the bike I can make my own mind up about when I travel. I cycle in high heels, which you might think would be tricky, but is actually easier than walking any distance in them. But I wouldn’t really recommend them to other cyclists.\n\nD. Kieran My bike’s an early 1980s racer and I bought it off an old man who sells junk out of his garage. He reckoned it had once belonged to a professional cycling champion, but I think he was making it up. I was looking for old cameras, but when I saw it I couldn’t resist it. It did get stolen on one occasion, but then later that week I saw someone riding it up my street. I grabbed him and gave him his taxi fare home so that I could take it back. My advice to cyclists would be to wear fluorescent armbands, especially at night or in poor weather conditions. They’re less uncomfortable than the waistcoats or jackets in the same material. I’ve just invested in special raingear actually, but I don’t find it very comfortable, to be honest, because as soon as the sun comes out, you feel overdressed.",
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm.",
+     "shared": true
+    }
+   ]
+  },
+  {
+   "title": "SECTION IV. WRITING",
+   "parts": [
+    {
+     "type": "rewrite",
+     "title": "Part 1. Rewrite each sentence using the words given (câu 106–110 = câu 1–5).",
+     "points": 5,
+     "items": [
+      {
+       "n": 106,
+       "q": "My parents let me go abroad alone for the first time last year.",
+       "word": "",
+       "frame": "I was ___",
+       "answers": [
+        "allowed to go abroad alone for the first time last year",
+        "allowed by my parents to go abroad alone for the first time last year",
+        "allowed to go abroad alone for the first time last year by my parents",
+        "permitted to go abroad alone for the first time last year"
+       ],
+       "explain": "Bị động của let: be allowed to V."
+      },
+      {
+       "n": 107,
+       "q": "It wasn’t necessary for them to call for help after all.",
+       "word": "",
+       "frame": "They didn’t ___",
+       "answers": [
+        "need to call for help after all",
+        "have to call for help after all",
+        "need to have called for help after all"
+       ],
+       "explain": "didn't need to V = đã không cần (và không làm)."
+      },
+      {
+       "n": 108,
+       "q": "Our hotel booking hasn’t been confirmed.",
+       "word": "",
+       "frame": "We haven’t received ___",
+       "answers": [
+        "confirmation of our hotel booking",
+        "any confirmation of our hotel booking",
+        "a confirmation of our hotel booking",
+        "confirmation of our hotel booking yet",
+        "any confirmation of our hotel booking yet"
+       ],
+       "explain": "receive confirmation of sth = nhận được xác nhận."
+      },
+      {
+       "n": 109,
+       "q": "There weren’t nearly as many people there as I had expected.",
+       "word": "",
+       "frame": "There were far ___",
+       "answers": [
+        "fewer people there than I had expected",
+        "fewer people there than I expected",
+        "fewer people than I had expected"
+       ],
+       "explain": "far fewer + N đếm được + than …"
+      },
+      {
+       "n": 110,
+       "q": "I only realized what I had missed when they told me about it later.",
+       "word": "",
+       "frame": "Only when ___",
+       "answers": [
+        "they told me about it later did I realize what I had missed",
+        "they told me about it later did I realise what I had missed",
+        "they told me about it later did I realize what I missed"
+       ],
+       "explain": "Only when + mệnh đề + trợ động từ + S + V (đảo ngữ)."
+      }
+     ],
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "rewrite",
+     "title": "Part 2. Use the CAPITAL word (4–7 words) (câu 111–115 = câu 6–10).",
+     "points": 5,
+     "items": [
+      {
+       "n": 111,
+       "q": "My father is going to be really angry when he finds out that I’ve lost the car keys.",
+       "word": "WALL",
+       "frame": "My father’s going to ___ when he finds out that I’ve lost the car keys.",
+       "answers": [
+        "go up the wall",
+        "go right up the wall"
+       ],
+       "explain": "go up the wall = nổi điên."
+      },
+      {
+       "n": 112,
+       "q": "His shop has now stopped trading after making heavy losses.",
+       "word": "BUSINESS",
+       "frame": "His shop has ___ after making heavy losses.",
+       "answers": [
+        "gone out of business",
+        "now gone out of business",
+        "gone out of business now"
+       ],
+       "explain": "go out of business = phá sản, ngừng kinh doanh."
+      },
+      {
+       "n": 113,
+       "q": "I could tell by the tone of his voice how serious the situation was.",
+       "word": "HOME",
+       "frame": "The tone of his voice ___ how serious the situation was.",
+       "answers": [
+        "brought home to me",
+        "brought it home to me",
+        "really brought home to me"
+       ],
+       "explain": "bring home to sb = làm ai nhận thức rõ."
+      },
+      {
+       "n": 114,
+       "q": "This hotel is inaccessible in winter.",
+       "word": "POSSIBLE",
+       "frame": "It’s ___ this hotel in winter.",
+       "answers": [
+        "not possible to get to",
+        "not possible to reach",
+        "not possible to access",
+        "not possible for anyone to reach",
+        "not possible to get into",
+        "not possible to visit"
+       ],
+       "explain": "inaccessible = not possible to get to/reach."
+      },
+      {
+       "n": 115,
+       "q": "Mr Pat was completely shocked on hearing the bad news.",
+       "word": "ARMS",
+       "frame": "Mr Pat ___ the bad news.",
+       "answers": [
+        "was up in arms about",
+        "was up in arms over",
+        "was up in arms at",
+        "threw up his arms in horror at",
+        "threw his arms up in horror at",
+        "threw up his arms in shock at",
+        "threw his arms up in shock at"
+       ],
+       "explain": "Thành ngữ gần nhất với ARMS: throw up one's arms in horror at = kinh hoàng trước; nhiều đáp án tham khảo dùng \"was up in arms about\" (phẫn nộ) – app chấp nhận cả hai."
+      }
+     ],
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "essay",
+     "title": "Part 3. Essay writing (about 250 words)",
+     "points": 15,
+     "items": [],
+     "graded": false,
+     "prompt": "Some people think that hard work and determination are the keys to success in life. Other people, on the other hand, believe that there are other factors behind a successful life. Discuss both views and give your opinion. In about 250 words, write an essay to express your idea. Use specific details and examples to support your composition.",
+     "guide": "Mở bài: giới thiệu hai quan điểm; nêu ý kiến (VD: chăm chỉ và quyết tâm là nền tảng nhưng chưa đủ). Đoạn 1 – chăm chỉ, quyết tâm: rèn kỹ năng, vượt thất bại (VD: vận động viên, nhà khoa học). Đoạn 2 – yếu tố khác: cơ hội, may mắn, hoàn cảnh gia đình, giáo dục, các mối quan hệ, năng khiếu, sức khỏe, làm việc thông minh. Kết bài: thành công = nỗ lực + làm việc đúng hướng + nắm bắt cơ hội.",
+     "words": 250
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,951 @@
+{
+ "id": "thai-nguyen-2026",
+ "title": "Chuyên Anh Thái Nguyên 2026–2027",
+ "school": "THPT chuyên Thái Nguyên",
+ "province": "Thái Nguyên",
+ "year": 2026,
+ "date": "",
+ "minutes": 90,
+ "source": "Đề Chuyên Anh Thái Nguyên 2026.txt",
+ "sections": [
+  {
+   "title": "PREPOSITIONS & PARTICLES",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Choose the correct preposition or adverb particle.",
+     "points": 1.4285714285714284,
+     "items": [
+      {
+       "n": 1,
+       "q": "Don't do this all at once; do it little ______ little.",
+       "options": [
+        "with",
+        "from",
+        "by",
+        "in"
+       ],
+       "answer": 2,
+       "explain": "little by little = từng chút một."
+      },
+      {
+       "n": 2,
+       "q": "Why don't we meet ______ here on 10th when I get back from France?",
+       "options": [
+        "up",
+        "at",
+        "for",
+        "on"
+       ],
+       "answer": 0,
+       "explain": "meet up = gặp gỡ."
+      },
+      {
+       "n": 3,
+       "q": "I ran ______ an old friend while I was going shopping in the city center.",
+       "options": [
+        "out",
+        "away",
+        "into",
+        "off"
+       ],
+       "answer": 2,
+       "explain": "run into sb = tình cờ gặp ai."
+      },
+      {
+       "n": 4,
+       "q": "The concert is only three days away but their preparations are still ______ sixes and sevens.",
+       "options": [
+        "to",
+        "at",
+        "around",
+        "upon"
+       ],
+       "answer": 1,
+       "explain": "at sixes and sevens = lộn xộn, rối tung."
+      },
+      {
+       "n": 5,
+       "q": "He was so tired that he wasn't capable ______ driving home himself.",
+       "options": [
+        "in",
+        "at",
+        "of",
+        "to"
+       ],
+       "answer": 2,
+       "explain": "be capable of + V-ing."
+      },
+      {
+       "n": 6,
+       "q": "We couldn't find our hotel for hours as it was ______ the beaten track.",
+       "options": [
+        "against",
+        "below",
+        "on",
+        "off"
+       ],
+       "answer": 3,
+       "explain": "off the beaten track = hẻo lánh, ít người qua lại."
+      },
+      {
+       "n": 7,
+       "q": "Computer technology has brought ______ a revolution in business administration.",
+       "options": [
+        "up",
+        "over",
+        "across",
+        "about"
+       ],
+       "answer": 3,
+       "explain": "bring about = mang lại, gây ra."
+      },
+      {
+       "n": 8,
+       "q": "Are you for or ______ smoking in public places?",
+       "options": [
+        "off",
+        "down",
+        "against",
+        "out"
+       ],
+       "answer": 2,
+       "explain": "be for or against sth = ủng hộ hay phản đối."
+      },
+      {
+       "n": 9,
+       "q": "After lunch, we all would sit in front of the television ______ expectation of our favourite TV series.",
+       "options": [
+        "in",
+        "for",
+        "with",
+        "on"
+       ],
+       "answer": 0,
+       "explain": "in expectation of = trong sự mong chờ."
+      },
+      {
+       "n": 10,
+       "q": "Walking alone in the desert, the dog was mad ______ water.",
+       "options": [
+        "to",
+        "out",
+        "on",
+        "for"
+       ],
+       "answer": 3,
+       "explain": "be mad for sth = thèm khát, cuồng cái gì."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "READING – CLOZE",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Choose the word that best fits each blank (11–20).",
+     "points": 1.4285714285714284,
+     "items": [
+      {
+       "n": 11,
+       "q": "",
+       "options": [
+        "extraordinary",
+        "overwhelmed",
+        "extraditable",
+        "exultant"
+       ],
+       "answer": 0,
+       "explain": "extraordinary canals = những con kênh phi thường."
+      },
+      {
+       "n": 12,
+       "q": "",
+       "options": [
+        "embezzled",
+        "puzzled",
+        "drizzled",
+        "dazzled"
+       ],
+       "answer": 3,
+       "explain": "be dazzled by = bị choáng ngợp, lóa mắt bởi."
+      },
+      {
+       "n": 13,
+       "q": "",
+       "options": [
+        "put out",
+        "come round",
+        "set off",
+        "get through"
+       ],
+       "answer": 3,
+       "explain": "get through = đi qua được (những con kênh hẹp)."
+      },
+      {
+       "n": 14,
+       "q": "",
+       "options": [
+        "frankly",
+        "truly",
+        "hardly",
+        "barely"
+       ],
+       "answer": 1,
+       "explain": "truly enjoy = thực sự thưởng thức."
+      },
+      {
+       "n": 15,
+       "q": "",
+       "options": [
+        "ability",
+        "dignity",
+        "motivation",
+        "experience"
+       ],
+       "answer": 0,
+       "explain": "with great ability = với tài năng tuyệt vời (câu sau: impressive skills)."
+      },
+      {
+       "n": 16,
+       "q": "",
+       "options": [
+        "recite",
+        "realize",
+        "recall",
+        "reaffirm"
+       ],
+       "answer": 2,
+       "explain": "vividly recall = nhớ lại rõ ràng."
+      },
+      {
+       "n": 17,
+       "q": "",
+       "options": [
+        "several",
+        "many",
+        "much",
+        "few"
+       ],
+       "answer": 2,
+       "explain": "so much traffic (traffic không đếm được)."
+      },
+      {
+       "n": 18,
+       "q": "",
+       "options": [
+        "perish",
+        "demolish",
+        "emerge",
+        "flourish"
+       ],
+       "answer": 0,
+       "explain": "perish = bị hủy diệt, biến mất."
+      },
+      {
+       "n": 19,
+       "q": "",
+       "options": [
+        "rescue",
+        "resurrect",
+        "surrender",
+        "reassure"
+       ],
+       "answer": 3,
+       "explain": "reassure sb that … = trấn an ai rằng."
+      },
+      {
+       "n": 20,
+       "q": "",
+       "options": [
+        "thrive",
+        "conquer",
+        "overcome",
+        "tempt"
+       ],
+       "answer": 0,
+       "explain": "thrive = phát triển thịnh vượng (and do well)."
+      }
+     ],
+     "passage": "Venice: City of Many Boats\n\nVenice, Italy, is made up of 117 small islands that sit in a lagoon. It is an impressive city because of its (11) ______ canals and majestic buildings. Many people visit it each year and are (12) ______ by its amazing places.\n\nPeople get around in Venice with water taxis and special boats called \"gondolas\". The gondolas are suitable for Venice. Because they are long and narrow, they can (13) ______ Venice's many narrow waterways.\n\nWhen I am in Venice, one of my favorite activities is to sit casually in a gondola as it moves slowly along the Grand Canal, and the many smaller canals. Doing this allows me to (14) ______ enjoy the scenery. I love to watch the boatmen, who guide the boats through the canals with great (15) ______. They are given honour and respect because of their impressive skills. Afterwards, I can vividly (16) ______ the sound of the gondoliers singing as they row. The memory of them remains clear in my mind.\n\nThere are many small boats on the canal, as well as gigantic barges. The barges have to be enormous because they carry fruits, vegetables, and other items that merchants sell. Since there is a lot of boat traffic on the canals, the boatmen must have a lot of patience, especially during traffic jams. Usually, they remain calm and don't get upset as they steer Chuyên Tiếng Anh - Trang 1/5 - Mã đề 214 their boats through the waterways. The main reason there is so (17) ______ traffic is that there aren't any cars or other motor vehicles in Venice.\n\nBut Venice has a big problem. It is sinking, and some scientists are afraid it will (18) ______ and disappear into the sea. Scientists from around the world are working together to keep it afloat. People who live in Venice try to (19) ______ each other that the city will always be safe. The Venetians remain hopeful and continue to (20) ______ and do well in their beautiful city."
+    }
+   ]
+  },
+  {
+   "title": "ERROR IDENTIFICATION",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Choose the underlined part that needs correction.",
+     "points": 1.4285714285714284,
+     "items": [
+      {
+       "n": 21,
+       "q": "The team leader demanded from his members a serious attitude towards work, good team spirit, and that they work hard.",
+       "options": [
+        "team leader",
+        "his members",
+        "attitude towards work",
+        "that they work hard"
+       ],
+       "answer": 3,
+       "explain": "Song song: a serious attitude, good team spirit and hard work (danh từ)."
+      },
+      {
+       "n": 22,
+       "q": "A balance between cheap production and high quality have been a major concern in the field of crafts.",
+       "options": [
+        "between",
+        "major concern",
+        "have",
+        "and high"
+       ],
+       "answer": 2,
+       "explain": "Chủ ngữ \"A balance\" số ít → has been."
+      },
+      {
+       "n": 23,
+       "q": "I get quite depressed when I think about the damage we are making to the environment.",
+       "options": [
+        "are making",
+        "the environment",
+        "quite depressed",
+        "think about"
+       ],
+       "answer": 0,
+       "explain": "do damage to sth (không dùng make) → are doing."
+      },
+      {
+       "n": 24,
+       "q": "The test administrator ordered that we not to open our books until he told us to do so.",
+       "options": [
+        "that",
+        "test",
+        "not to open",
+        "to do so"
+       ],
+       "answer": 2,
+       "explain": "order that + S + (should) V → that we not open."
+      },
+      {
+       "n": 25,
+       "q": "Publishing in the UK, the book has won a number of awards in recent regional book fairs.",
+       "options": [
+        "has won",
+        "book fairs",
+        "awards in",
+        "Publishing in"
+       ],
+       "answer": 3,
+       "explain": "Sách được xuất bản → Published in the UK (bị động)."
+      },
+      {
+       "n": 26,
+       "q": "I wish everybody is aware of the protection of our heritage so that the future generations can know better about our nation.",
+       "options": [
+        "heritage",
+        "is aware",
+        "know better",
+        "protection"
+       ],
+       "answer": 1,
+       "explain": "wish + quá khứ (ước ở hiện tại) → were aware."
+      },
+      {
+       "n": 27,
+       "q": "The Mediterranean climate is little suited to stock-breeding; only sheeps and goats can make use of the extensive feeding grounds with meagre rainfall.",
+       "options": [
+        "feeding grounds",
+        "sheeps and goats",
+        "make use of",
+        "The Mediterranean Chuyên Tiếng Anh - Trang 2/5 - Mã đề 214"
+       ],
+       "answer": 1,
+       "explain": "sheep số nhiều không thêm -s → sheep and goats."
+      },
+      {
+       "n": 28,
+       "q": "The little boy's mother bought him a five-speeds racing bicycle for his birthday.",
+       "options": [
+        "him",
+        "five-speeds",
+        "little boy's",
+        "his"
+       ],
+       "answer": 1,
+       "explain": "Tính từ ghép có số: a five-speed bicycle (danh từ không thêm -s)."
+      },
+      {
+       "n": 29,
+       "q": "By whom was the famous song “White Christmas” write?",
+       "options": [
+        "write",
+        "song",
+        "whom",
+        "the"
+       ],
+       "answer": 0,
+       "explain": "Bị động: was … written."
+      },
+      {
+       "n": 30,
+       "q": "While we were waiting in the departure lounge for our flight to announce, we decided which duty-free goods we should buy.",
+       "options": [
+        "lounge for",
+        "waiting in",
+        "to announce",
+        "should buy"
+       ],
+       "answer": 2,
+       "explain": "Chuyến bay được thông báo → to be announced."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PRONUNCIATION",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Choose the word whose underlined part is pronounced differently.",
+     "points": 0.7142857142857142,
+     "items": [
+      {
+       "n": 31,
+       "q": "",
+       "options": [
+        "a̲menity",
+        "a̲stronaut",
+        "ma̲gnificent",
+        "fa̲ttening"
+       ],
+       "answer": 0,
+       "explain": "amenity /əˈmiːnəti/ (a đọc /ə/); các từ còn lại a đọc /æ/."
+      },
+      {
+       "n": 32,
+       "q": "",
+       "options": [
+        "translat̲ion",
+        "pollut̲ion",
+        "correct̲ion",
+        "suggest̲ion"
+       ],
+       "answer": 3,
+       "explain": "suggestion /səˈdʒestʃən/ (t đọc /tʃ/); các từ còn lại /ʃ/."
+      },
+      {
+       "n": 33,
+       "q": "",
+       "options": [
+        "crooke̲d̲",
+        "ragge̲d̲",
+        "picke̲d̲",
+        "plante̲d̲"
+       ],
+       "answer": 2,
+       "explain": "picked đọc /t/; crooked, ragged (tính từ), planted đọc /ɪd/."
+      },
+      {
+       "n": 34,
+       "q": "",
+       "options": [
+        "perh̲aps",
+        "h̲onour",
+        "h̲umane",
+        "enh̲ance"
+       ],
+       "answer": 1,
+       "explain": "honour – h câm; các từ còn lại đọc /h/."
+      },
+      {
+       "n": 35,
+       "q": "",
+       "options": [
+        "aro̲u̲nd",
+        "co̲u̲nsellor",
+        "undergro̲u̲nd",
+        "to̲u̲rist"
+       ],
+       "answer": 3,
+       "explain": "tourist /ʊə/; các từ còn lại ou đọc /aʊ/."
+      }
+     ],
+     "instr": "Bản PDF gốc không còn gạch chân; phần gạch chân ở đây do Claude xác định lại."
+    }
+   ]
+  },
+  {
+   "title": "GRAMMAR & VOCABULARY",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Choose the correct answer.",
+     "points": 2.142857142857143,
+     "items": [
+      {
+       "n": 36,
+       "q": "I ______ met her but I am not sure. I don't remember her name.",
+       "options": [
+        "will have",
+        "might have",
+        "must have",
+        "ought to have"
+       ],
+       "answer": 1,
+       "explain": "might have + V3: có lẽ đã (không chắc chắn)."
+      },
+      {
+       "n": 37,
+       "q": "Thomas has a garden which is ______ mine.",
+       "options": [
+        "double as large",
+        "as two-time as large",
+        "semi-larger than",
+        "twice as large as"
+       ],
+       "answer": 3,
+       "explain": "twice as large as = lớn gấp đôi."
+      },
+      {
+       "n": 38,
+       "q": "I've got such a ______ headache that I can't concentrate on the lecture.",
+       "options": [
+        "drumming",
+        "hammering",
+        "throbbing",
+        "beating"
+       ],
+       "answer": 2,
+       "explain": "a throbbing headache = đau đầu như búa bổ (đau giật từng cơn)."
+      },
+      {
+       "n": 39,
+       "q": "The job of a firefighter is ______. You may need to work through the night occasionally.",
+       "options": [
+        "demanding",
+        "repetitive",
+        "simple",
+        "regular"
+       ],
+       "answer": 0,
+       "explain": "demanding = đòi hỏi cao, vất vả (phải làm xuyên đêm)."
+      },
+      {
+       "n": 40,
+       "q": "Hardly ______ the captain of the team when he had to face the problems.",
+       "options": [
+        "had he been appointed",
+        "did he appoint",
+        "was he appointing",
+        "was he being appointed"
+       ],
+       "answer": 0,
+       "explain": "Hardly + had + S + V3 … when … (bị động: had he been appointed)."
+      },
+      {
+       "n": 41,
+       "q": "In a recent report, the scientists recommend that the building of the bridge ______.",
+       "options": [
+        "be stopped",
+        "is stopped",
+        "was stopped",
+        "will be stopped"
+       ],
+       "answer": 0,
+       "explain": "recommend that + S + (should) be V3 (giả định cách)."
+      },
+      {
+       "n": 42,
+       "q": "They were very ______ when they chose the members of the team.",
+       "options": [
+        "selective",
+        "selected",
+        "selection",
+        "selectively"
+       ],
+       "answer": 0,
+       "explain": "be + tính từ: selective = kỹ lưỡng khi chọn."
+      },
+      {
+       "n": 43,
+       "q": "We cannot afford that house because it costs an arm and a ______.",
+       "options": [
+        "hand",
+        "foot",
+        "leg",
+        "finger"
+       ],
+       "answer": 2,
+       "explain": "cost an arm and a leg = đắt cắt cổ."
+      },
+      {
+       "n": 44,
+       "q": "There were a lot of people at my brother's wedding party, only a few of ______ I had met before.",
+       "options": [
+        "whose",
+        "which",
+        "whom",
+        "who"
+       ],
+       "answer": 2,
+       "explain": "Giới từ \"of\" + whom (chỉ người, tân ngữ)."
+      },
+      {
+       "n": 45,
+       "q": "Look at those people! We would now be queuing with them if I ______ father to book the seats in advance.",
+       "options": [
+        "wouldn’t have asked",
+        "didn’t ask",
+        "hadn’t asked",
+        "wouldn’t ask"
+       ],
+       "answer": 2,
+       "explain": "Điều kiện hỗn hợp: If + had V3 (quá khứ), S + would V (hiện tại)."
+      },
+      {
+       "n": 46,
+       "q": "She loves volleyball and can watch it till the ______ come home.",
+       "options": [
+        "ants",
+        "cows",
+        "bees",
+        "horses Chuyên Tiếng Anh - Trang 3/5 - Mã đề 214"
+       ],
+       "answer": 1,
+       "explain": "till the cows come home = mãi mãi, rất lâu."
+      },
+      {
+       "n": 47,
+       "q": "If she gets the scholarship, her parents will walk on ______.",
+       "options": [
+        "moon",
+        "cloud",
+        "air",
+        "sun"
+       ],
+       "answer": 2,
+       "explain": "walk on air = vui sướng như lên mây."
+      },
+      {
+       "n": 48,
+       "q": "Joe seemed to be in a good mood, ______ he snapped at me angrily when I asked him to join us.",
+       "options": [
+        "yet",
+        "and",
+        "so",
+        "for"
+       ],
+       "answer": 0,
+       "explain": "yet = nhưng (trái ngược)."
+      },
+      {
+       "n": 49,
+       "q": "______ our kids may be, we cannot have a picnic in this weather.",
+       "options": [
+        "Though exciting",
+        "Excitement as",
+        "Though excited",
+        "Excited as"
+       ],
+       "answer": 3,
+       "explain": "Adj + as + S + be, … = Dù … đến đâu (nhượng bộ); kids cảm thấy hào hứng → excited."
+      },
+      {
+       "n": 50,
+       "q": "Everybody was surprised because he went to the party without ______.",
+       "options": [
+        "inviting",
+        "being invited",
+        "to invite",
+        "invited"
+       ],
+       "answer": 1,
+       "explain": "without being invited = không được mời (bị động)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "STRESS",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Choose the word whose primary stress differs.",
+     "points": 0.7142857142857142,
+     "items": [
+      {
+       "n": 51,
+       "q": "",
+       "options": [
+        "defeat",
+        "believe",
+        "intrude",
+        "happen"
+       ],
+       "answer": 3,
+       "explain": "happen nhấn âm 1; defeat, believe, intrude nhấn âm 2."
+      },
+      {
+       "n": 52,
+       "q": "",
+       "options": [
+        "lavish",
+        "catchy",
+        "exist",
+        "vessel"
+       ],
+       "answer": 2,
+       "explain": "exist nhấn âm 2; lavish, catchy, vessel nhấn âm 1."
+      },
+      {
+       "n": 53,
+       "q": "",
+       "options": [
+        "investigate",
+        "electronic",
+        "sustainable",
+        "vocational"
+       ],
+       "answer": 1,
+       "explain": "electronic nhấn âm 3; investigate, sustainable, vocational nhấn âm 2."
+      },
+      {
+       "n": 54,
+       "q": "",
+       "options": [
+        "paralyse",
+        "deposit",
+        "salary",
+        "operate"
+       ],
+       "answer": 1,
+       "explain": "deposit nhấn âm 2; paralyse, salary, operate nhấn âm 1."
+      },
+      {
+       "n": 55,
+       "q": "",
+       "options": [
+        "insomnia",
+        "maintenance",
+        "colonist",
+        "pesticide"
+       ],
+       "answer": 0,
+       "explain": "insomnia nhấn âm 2; maintenance, colonist, pesticide nhấn âm 1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "READING COMPREHENSION",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Read the passage and choose the correct answer.",
+     "points": 1.0,
+     "items": [
+      {
+       "n": 56,
+       "q": "The word it in paragraph 1 refers to ______.",
+       "options": [
+        "atom",
+        "light bulb",
+        "energy",
+        "molecule"
+       ],
+       "answer": 2,
+       "explain": "\"holding onto excess energy has been stimulated to emit it as light\" → it = energy."
+      },
+      {
+       "n": 57,
+       "q": "Which of the following best describes a maser?",
+       "options": [
+        "An atom in its very high-energy state",
+        "An instrument for measuring light waves",
+        "A technique for destroying atoms or molecules completely",
+        "A device for stimulating atoms and molecules to emit light"
+       ],
+       "answer": 3,
+       "explain": "Maser = thiết bị dùng sự phát xạ kích thích để khuếch đại (vi sóng) → kích thích nguyên tử/phân tử phát xạ."
+      },
+      {
+       "n": 58,
+       "q": "Why was Townes' early work with stimulated emission done with microwaves?",
+       "options": [
+        "He was not conversant with light amplification.",
+        "It was easier to work with longer wavelengths.",
+        "Schawlow had already begun work on the lasers.",
+        "The maser had been developed long before that."
+       ],
+       "answer": 1,
+       "explain": "Vi sóng có bước sóng dài hơn → dễ làm hơn (sau đó mới tìm cách với bước sóng ngắn hơn)."
+      },
+      {
+       "n": 59,
+       "q": "In his research at Columbia University, Charles Townes worked with all of the following EXCEPT ______.",
+       "options": [
+        "a maser",
+        "stimulated emission",
+        "microwaves",
+        "light amplification"
+       ],
+       "answer": 3,
+       "explain": "Townes làm với vi sóng, không phải khuếch đại ánh sáng ở Columbia."
+      },
+      {
+       "n": 60,
+       "q": "In approximately which year was the first maser built ______.",
+       "options": [
+        "1951",
+        "1953",
+        "1917",
+        "1957"
+       ],
+       "answer": 1,
+       "explain": "Ý tưởng năm 1951, maser hoàn thành \"a couple of years later\" → khoảng 1953."
+      },
+      {
+       "n": 61,
+       "q": "The word outlining in paragraph 4 is CLOSEST in meaning to ______.",
+       "options": [
+        "assigning",
+        "summarizing",
+        "checking",
+        "studying"
+       ],
+       "answer": 1,
+       "explain": "outline = phác thảo, tóm lược → summarizing."
+      },
+      {
+       "n": 62,
+       "q": "Which paragraph mentions different people writing similar ideas at about the same time?",
+       "options": [
+        "Paragraph 3",
+        "Paragraph 4",
+        "Paragraph 2",
+        "Paragraph 1"
+       ],
+       "answer": 1,
+       "explain": "Đoạn 4: Townes & Schawlow và Gould cùng có ý tưởng tương tự gần như cùng lúc."
+      }
+     ],
+     "passage": "The word \"laser\" was coined as an acronym for Light Amplification by the Stimulated Emission of Radiation. Ordinary light, from the sun or a light bulb, is emitted spontaneously, when atoms or molecules get rid of excess energy by themselves, without any outside intervention. Stimulated emission is different because it occurs when an atom or molecule holding onto excess energy has been stimulated to emit it as light.\n\nAlbert Einstein was the first to suggest the existence of stimulated emission in a paper published in 1917. However, for many years, physicists thought that atoms and molecules always were much more likely to emit light spontaneously; and that stimulated emission, thus, always would be much weaker. It was not until after the Second World War that physicists began trying to make stimulated emission dominate. They sought ways by which one atom or molecule could stimulate many others to emit light, amplifying it to much higher powers.\n\nThe first to succeed was Charles H. Townes, then at Columbia University in New York. Instead of working with light, however, he worked with microwaves, which have a much longer wavelength, and built a device he called a \"maser\", for Microwave Amplification by the Stimulated Emission of Radiation. Although he thought of the key idea in 1951, the first maser was not completed until a couple of years later. Before long, many other physicists were building masers and trying to discover how to produce stimulated emission at even shorter wavelengths.\n\nThe key concepts emerged in about 1957. Townes and Arthur Schawlow, then at Bell Telephone Laboratories, wrote a long paper outlining the conditions needed to amplify stimulated emission of visible light waves. At about the same time, similar ideas crystallized in the mind of Gordon Gould, then a 37-year-old graduate student at Columbia, who wrote them down in a series of notebooks. Townes and Schawlow published their ideas in a scientific journal, Physical Review Letters, but Gould filed a patent application. Many years later, people still argued about who deserved the credit for the concepts."
+    }
+   ]
+  },
+  {
+   "title": "PHRASAL VERBS",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Choose the correct phrasal verb.",
+     "points": 1.1428571428571428,
+     "items": [
+      {
+       "n": 63,
+       "q": "The show is so popular that it's ______ for weeks ahead.",
+       "options": [
+        "shut down",
+        "put out",
+        "checked in",
+        "booked up"
+       ],
+       "answer": 3,
+       "explain": "be booked up = đã kín chỗ."
+      },
+      {
+       "n": 64,
+       "q": "As soon as she got home, she knew her house had been ______.",
+       "options": [
+        "broken out",
+        "broken into",
+        "broken up",
+        "broken away"
+       ],
+       "answer": 1,
+       "explain": "break into = đột nhập."
+      },
+      {
+       "n": 65,
+       "q": "I see a lot of young people with this new hairstyle. It seems to be ______.",
+       "options": [
+        "bringing off",
+        "catching on",
+        "pilling up",
+        "coming off"
+       ],
+       "answer": 1,
+       "explain": "catch on = trở nên thịnh hành."
+      },
+      {
+       "n": 66,
+       "q": "In my village, the old artisans ______ to the younger ones the techniques to make beautiful baskets.",
+       "options": [
+        "pass down",
+        "hand on",
+        "turn down",
+        "take up"
+       ],
+       "answer": 0,
+       "explain": "pass down = truyền lại (cho thế hệ sau)."
+      },
+      {
+       "n": 67,
+       "q": "Before I travel to a new place, I always ______ about its history.",
+       "options": [
+        "find out",
+        "take after",
+        "come back",
+        "pick up"
+       ],
+       "answer": 0,
+       "explain": "find out = tìm hiểu."
+      },
+      {
+       "n": 68,
+       "q": "On the first day of Tet, children ______ their new clothes and visit their relatives.",
+       "options": [
+        "run on",
+        "get on",
+        "take on",
+        "put on"
+       ],
+       "answer": 3,
+       "explain": "put on = mặc vào."
+      },
+      {
+       "n": 69,
+       "q": "Emily ______ a bad cold just before the holiday.",
+       "options": [
+        "went down with",
+        "went in for",
+        "went over",
+        "went away"
+       ],
+       "answer": 0,
+       "explain": "go down with = bị ốm."
+      },
+      {
+       "n": 70,
+       "q": "When we went to Sydney, we only had a couple of hours to ______ the city.",
+       "options": [
+        "look out",
+        "look around",
+        "look after",
+        "look down"
+       ],
+       "answer": 1,
+       "explain": "look around = đi tham quan một vòng."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

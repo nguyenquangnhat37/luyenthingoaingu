@@ -1,0 +1,893 @@
+{
+ "id": "phu-tho-2026",
+ "title": "Chuyên Anh Phú Thọ 2026–2027",
+ "school": "THPT chuyên Hùng Vương",
+ "province": "Phú Thọ",
+ "year": 2026,
+ "date": "",
+ "minutes": 150,
+ "source": "Đề Chuyên Anh Phú Thọ 2026.txt",
+ "sections": [
+  {
+   "title": "I. LISTENING",
+   "parts": [
+    {
+     "type": "listening",
+     "title": "Part 1–3. Listening (Q1–20)",
+     "points": 2.0,
+     "items": [],
+     "graded": false,
+     "range": [
+      1,
+      20
+     ],
+     "note": "Không có file nghe đi kèm đề nên phần này không chấm tự động."
+    }
+   ]
+  },
+  {
+   "title": "II. LEXICO-GRAMMAR",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Part 1. Choose the word or phrase that best completes each sentence.",
+     "points": 1.5,
+     "items": [
+      {
+       "n": 21,
+       "q": "They didn’t recognize the celebrity with his sunglasses on, ______?",
+       "options": [
+        "didn’t they",
+        "did they",
+        "didn’t he",
+        "did he"
+       ],
+       "answer": 1,
+       "explain": "Chủ ngữ They, mệnh đề phủ định → câu hỏi đuôi khẳng định: did they?"
+      },
+      {
+       "n": 22,
+       "q": "I would rather ______ my holiday in Egypt. I really like the food there.",
+       "options": [
+        "taking",
+        "took",
+        "to take",
+        "take"
+       ],
+       "answer": 3,
+       "explain": "would rather + V nguyên mẫu (sở thích hiện tại)."
+      },
+      {
+       "n": 23,
+       "q": "Australia has its own cultural identity, which is very different ______ that of Britain.",
+       "options": [
+        "of",
+        "with",
+        "from",
+        "on"
+       ],
+       "answer": 2,
+       "explain": "different from = khác với."
+      },
+      {
+       "n": 24,
+       "q": "Larry drove all night to get here for his sister’s wedding. He ______ exhausted by the time he arrived.",
+       "options": [
+        "must have been",
+        "ought to have been",
+        "should have been",
+        "could have been"
+       ],
+       "answer": 0,
+       "explain": "must have + V3: chắc hẳn đã (suy luận chắc chắn về quá khứ)."
+      },
+      {
+       "n": 25,
+       "q": "______ successfully last year, the satellite has transmitted useful information back to earth.",
+       "options": [
+        "Launching",
+        "To launch",
+        "Launched",
+        "Having launched"
+       ],
+       "answer": 2,
+       "explain": "Vệ tinh \"được phóng\" → phân từ bị động: Launched."
+      },
+      {
+       "n": 26,
+       "q": "Rising inflation forced many families to cut back on travel last summer; ______, local tourism boards reported a massive spike in “staycations” closer to home.",
+       "options": [
+        "moreover",
+        "therefore",
+        "otherwise",
+        "meanwhile"
+       ],
+       "answer": 3,
+       "explain": "meanwhile = trong khi đó (hai việc diễn ra song song, tương phản)."
+      },
+      {
+       "n": 27,
+       "q": "As the discussion became increasingly heated, the chairperson tried to ______ the tension by changing the subject.",
+       "options": [
+        "calm down",
+        "ease off",
+        "break up",
+        "put through"
+       ],
+       "answer": 1,
+       "explain": "ease off (the tension) = làm dịu, giảm bớt căng thẳng."
+      },
+      {
+       "n": 28,
+       "q": "Designed by Frederic Auguste Bartholdi, ______.",
+       "options": [
+        "the Statue of Liberty was given to the United States by the people of France",
+        "the United States was given the Statue of Liberty by the people of France",
+        "the people of France gave the Statue of Liberty to the United States",
+        "the French people presented the United States with a gift, the Statue of Liberty"
+       ],
+       "answer": 0,
+       "explain": "Cụm phân từ \"Designed by…\" phải bổ nghĩa cho chủ ngữ the Statue of Liberty."
+      },
+      {
+       "n": 29,
+       "q": "______ so remarkable is that these young students successfully developed an AI model with limited resources.",
+       "options": [
+        "That makes the project",
+        "What makes the project",
+        "The project of the students is",
+        "The project of the students, which is"
+       ],
+       "answer": 1,
+       "explain": "What makes the project so remarkable is that … (mệnh đề danh từ làm chủ ngữ)."
+      },
+      {
+       "n": 30,
+       "q": "Ever since the inheritance was disputed, the two siblings have found themselves completely ______ over who has the right to the family home.",
+       "options": [
+        "at loggerheads",
+        "on the house",
+        "at daggers drawn",
+        "under their breath"
+       ],
+       "answer": 0,
+       "explain": "be at loggerheads (over sth) = bất đồng gay gắt."
+      },
+      {
+       "n": 31,
+       "q": "We ______ reject any claim suggesting that we have ever manipulated or illegally altered a match ball in professional play.",
+       "options": [
+        "allegedly",
+        "distinctly",
+        "categorically",
+        "narrowly"
+       ],
+       "answer": 2,
+       "explain": "categorically reject = bác bỏ thẳng thừng."
+      },
+      {
+       "n": 32,
+       "q": "Vera only started writing in her 60s, yet she became one of the most ______ writers of her generation.",
+       "options": [
+        "fertile",
+        "fruitful",
+        "profligate",
+        "prolific"
+       ],
+       "answer": 3,
+       "explain": "a prolific writer = nhà văn sáng tác nhiều."
+      },
+      {
+       "n": 33,
+       "q": "We should work on the ______ that this plan will be successful.",
+       "options": [
+        "premise",
+        "base",
+        "ground",
+        "law"
+       ],
+       "answer": 0,
+       "explain": "work on the premise that … = làm việc dựa trên giả định rằng."
+      },
+      {
+       "n": 34,
+       "q": "Many parents tend to ______ how much pressure social media places on teenagers until serious problems begin to appear.",
+       "options": [
+        "persuade",
+        "underestimate",
+        "convince",
+        "discourage"
+       ],
+       "answer": 1,
+       "explain": "underestimate = đánh giá thấp."
+      },
+      {
+       "n": 35,
+       "q": "Mike and Joe are talking about transport in the future. - Mike: “Do you think there will be pilotless planes?” - Joe: “______”",
+       "options": [
+        "I’m afraid I can’t.",
+        "What for? I don’t believe you.",
+        "I’m glad you like it.",
+        "Certainly! There have been cars without drivers."
+       ],
+       "answer": 3,
+       "explain": "Trả lời câu hỏi dự đoán: Certainly! (đã có xe không người lái)."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "title": "Part 2. Supply the correct form of the words in brackets.",
+     "points": 1.0,
+     "items": [
+      {
+       "n": 36,
+       "answers": [
+        "scientists"
+       ],
+       "explain": "modern scientists = các nhà khoa học hiện đại (chủ ngữ của \"possessed\").",
+       "base": "SCIENCE"
+      },
+      {
+       "n": 37,
+       "answers": [
+        "enabled"
+       ],
+       "explain": "enable sb to V; quá khứ → enabled.",
+       "base": "ABLE"
+      },
+      {
+       "n": 38,
+       "answers": [
+        "admiration"
+       ],
+       "explain": "fear and admiration = sợ hãi và ngưỡng mộ.",
+       "base": "ADMIRE"
+      },
+      {
+       "n": 39,
+       "answers": [
+        "powerful"
+       ],
+       "explain": "more powerful telescopes = kính thiên văn mạnh hơn.",
+       "base": "POWER"
+      },
+      {
+       "n": 40,
+       "answers": [
+        "unchanging",
+        "changeless"
+       ],
+       "explain": "small and unchanging = nhỏ bé và bất biến (trái với \"dynamic\").",
+       "base": "CHANGE"
+      },
+      {
+       "n": 41,
+       "answers": [
+        "complicated"
+       ],
+       "explain": "more complicated = phức tạp hơn.",
+       "base": "COMPLICATE"
+      },
+      {
+       "n": 42,
+       "answers": [
+        "beliefs"
+       ],
+       "explain": "traditional beliefs = những niềm tin truyền thống.",
+       "base": "BELIEVE"
+      },
+      {
+       "n": 43,
+       "answers": [
+        "numerous"
+       ],
+       "explain": "numerous difficulties = vô số khó khăn.",
+       "base": "NUMBER"
+      },
+      {
+       "n": 44,
+       "answers": [
+        "increasingly"
+       ],
+       "explain": "increasingly reliable = ngày càng đáng tin cậy.",
+       "base": "INCREASE"
+      },
+      {
+       "n": 45,
+       "answers": [
+        "unknown"
+       ],
+       "explain": "the unknown = điều chưa biết.",
+       "base": "KNOW"
+      }
+     ],
+     "passage": "Long before modern (36. SCIENCE) ______ possessed the technology to explore the furthest reaches of space, ancient astronomers devoted themselves to observing the night sky with extraordinary patience and dedication. Although their equipment was extremely primitive by today’s standards, their careful observations (37. ABLE) ______ them to make surprisingly accurate predictions about the movement of the planets and stars. In many civilizations, the heavens were regarded with a mixture of fear and (38. ADMIRE) ______, as people believed that celestial events carried profound religious or political significance. The invention of more (39. POWER) ______ telescopes brought about a dramatic transformation in humanity’s understanding of the universe. Objects that had once appeared small and (40. CHANGE) ______ were revealed to be dynamic systems governed by complex physical laws. Astronomers gradually realized that the universe was far larger and more (41. COMPLICATE) ______ than previously imagined. These discoveries challenged many traditional (42. BELIEVE) ______ and occasionally provoked strong resistance from those unwilling to abandon long-established ideas. Despite (43. NUMBER) ______ difficulties, scientific progress continued at an astonishing pace. Improved instruments allowed researchers to gather (44. INCREASE) ______ reliable information about distant galaxies and mysterious cosmic phenomena. Today, space exploration remains one of humanity’s greatest scientific achievements, inspiring both scientists and ordinary people with a sense of wonder and curiosity about the (45. KNOW) ______."
+    },
+    {
+     "type": "errors",
+     "title": "Part 3. Identify 5 mistakes and correct them.",
+     "points": 0.5,
+     "items": [],
+     "first": 46,
+     "count": 5,
+     "unit": "Dòng",
+     "fixed": false,
+     "lines": [
+      {
+       "no": 1,
+       "text": "It is widely believed that modern technology have changed the way people communicate with"
+      },
+      {
+       "no": 2,
+       "text": "each other. In recent years, social networking sites have become increasingly popular among"
+      },
+      {
+       "no": 3,
+       "text": "teenagers as well as adults. Many people now spend a great number of time communicating"
+      },
+      {
+       "no": 4,
+       "text": "online instead of meeting their friends face to face. Scientists are trying to discover whether this"
+      },
+      {
+       "no": 5,
+       "text": "development has affected people’s social skills by a positive or negative way. Although"
+      },
+      {
+       "no": 6,
+       "text": "technology allows individuals to staying connected more easily, some experts believe that it may"
+      },
+      {
+       "no": 7,
+       "text": "also create several serious problems. Many a student nowadays prefers sending messages online"
+      },
+      {
+       "no": 8,
+       "text": "to making phone calls or writing letters. However, fewer young people can express themselves"
+      },
+      {
+       "no": 9,
+       "text": "clearly in formal situations. In addition, many parents are worried that their children have"
+      },
+      {
+       "no": 10,
+       "text": "become too dependent on electronic device for entertainment and communication. In conclusion,"
+      },
+      {
+       "no": 11,
+       "text": "it is advisable that youngsters should make good use of modern technology in a modern world."
+      }
+     ],
+     "key": [
+      {
+       "line": 3,
+       "wrong": "number",
+       "right": "amount"
+      },
+      {
+       "line": 5,
+       "wrong": "by",
+       "right": "in"
+      },
+      {
+       "line": 6,
+       "wrong": "staying",
+       "right": "stay"
+      },
+      {
+       "line": 8,
+       "wrong": "However",
+       "right": "As a result"
+      },
+      {
+       "line": 10,
+       "wrong": "device",
+       "right": "devices"
+      },
+      {
+       "line": 8,
+       "wrong": "However",
+       "right": "Consequently"
+      }
+     ],
+     "explain": {
+      "amount": "a great amount of + danh từ không đếm được (time).",
+      "in": "in a positive or negative way = theo hướng tích cực hay tiêu cực.",
+      "stay": "allow sb to + V nguyên mẫu.",
+      "As a result": "Câu sau là hệ quả của việc thích nhắn tin → As a result/Consequently thay cho However.",
+      "devices": "electronic devices (danh từ đếm được, số nhiều).",
+      "Consequently": "Cũng chấp nhận Consequently."
+     },
+     "instr": "Ví dụ: Line 1: have → has"
+    }
+   ]
+  },
+  {
+   "title": "III. READING",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Part 1. Choose the answer that best fits each blank.",
+     "points": 1.0,
+     "items": [
+      {
+       "n": 51,
+       "q": "",
+       "options": [
+        "sitting",
+        "to sitting",
+        "to sit",
+        "sit"
+       ],
+       "answer": 2,
+       "explain": "small enough + to V (đủ nhỏ để đặt trên bậu cửa sổ)."
+      },
+      {
+       "n": 52,
+       "q": "",
+       "options": [
+        "obtain",
+        "expect",
+        "command",
+        "charge"
+       ],
+       "answer": 2,
+       "explain": "command a high price = được trả giá cao."
+      },
+      {
+       "n": 53,
+       "q": "",
+       "options": [
+        "intention",
+        "attention",
+        "petition",
+        "location"
+       ],
+       "answer": 1,
+       "explain": "attract the attention of = thu hút sự chú ý của."
+      },
+      {
+       "n": 54,
+       "q": "",
+       "options": [
+        "at",
+        "on",
+        "in",
+        "of"
+       ],
+       "answer": 0,
+       "explain": "at good prices = với giá tốt."
+      },
+      {
+       "n": 55,
+       "q": "",
+       "options": [
+        "Being lost",
+        "To have lost",
+        "Lost",
+        "Having lost"
+       ],
+       "answer": 3,
+       "explain": "Having lost …: hành động mất cây xảy ra trước hành động quyết định."
+      },
+      {
+       "n": 56,
+       "q": "",
+       "options": [
+        "look into",
+        "set about",
+        "try out",
+        "go after"
+       ],
+       "answer": 0,
+       "explain": "look into = tìm hiểu, xem xét."
+      },
+      {
+       "n": 57,
+       "q": "",
+       "options": [
+        "crumb",
+        "speck",
+        "bean",
+        "grain"
+       ],
+       "answer": 3,
+       "explain": "a grain of rice = một hạt gạo."
+      },
+      {
+       "n": 58,
+       "q": "",
+       "options": [
+        "where",
+        "when",
+        "who",
+        "which"
+       ],
+       "answer": 3,
+       "explain": "which thay cho \"information\"."
+      },
+      {
+       "n": 59,
+       "q": "",
+       "options": [
+        "prevent",
+        "avoid",
+        "decide",
+        "combine"
+       ],
+       "answer": 0,
+       "explain": "prevent sb from V-ing = ngăn ai làm gì."
+      },
+      {
+       "n": 60,
+       "q": "",
+       "options": [
+        "However",
+        "Therefore",
+        "Moreover",
+        "Likewise"
+       ],
+       "answer": 1,
+       "explain": "Therefore: vì gắn chip không ngăn được trộm nên ông lắp thêm hệ thống báo động."
+      }
+     ],
+     "passage": "Getting to the root of Bonsai crime\n\nBonsai trees have always been a source of great fascination to people. They are perfect miniatures, grown in pots small enough (51) ______ on a windowsill. You have to keep reminding yourself that these trees are actually real and identical to their larger cousins in all respects except their size. Rather like other small and perfectly-formed artifacts, bonsai trees (52) ______ quite a high price in the marketplace and so it doesn’t come as a great surprise to find that they also attract the (53) ______ of thieves. It seems that quite a flourishing business has evolved, in which they are stolen from the homes of growers and collectors, then repotted and trimmed by unscrupulous dealers, to be sold on, (54) ______ good prices, to unsuspecting buyers.\n\nOne of Britain’s top collectors of bonsai trees, Paul Waddington, believes that he has found a solution, however. (55) ______ his life’s work, valued at £250,000, when burglars broke into his home one night, Paul decided to (56) ______ the possibilities of electronically tagging the trees he bought as a replacement. This involves injecting a microchip the size of a (57) ______ of rice into the trunk of each tree. Each chip is laser-etched with information (58) ______ is stored in a central register held by the police. Paul is quite aware that this kind of data-tagging doesn’t (59) ______ thieves from stealing the trees in the first place, although it may increase the chances of getting them back. (60) ______, he’s also installing a security alarm system, complete with infra-red detectors, in his home."
+    },
+    {
+     "type": "gap",
+     "title": "Part 2. Fill each blank with ONE suitable word.",
+     "points": 1.0,
+     "items": [
+      {
+       "n": 61,
+       "answers": [
+        "one"
+       ],
+       "explain": "one of the world's youngest populations."
+      },
+      {
+       "n": 62,
+       "answers": [
+        "meet"
+       ],
+       "explain": "meet demands = đáp ứng nhu cầu."
+      },
+      {
+       "n": 63,
+       "answers": [
+        "from"
+       ],
+       "explain": "suffer from = chịu, mắc phải."
+      },
+      {
+       "n": 64,
+       "answers": [
+        "gaps"
+       ],
+       "explain": "bridge the gaps = thu hẹp khoảng cách (kỹ năng mềm)."
+      },
+      {
+       "n": 65,
+       "answers": [
+        "and"
+       ],
+       "explain": "communication, collaboration, and adaptability (liệt kê)."
+      },
+      {
+       "n": 66,
+       "answers": [
+        "Moreover",
+        "Furthermore",
+        "Additionally",
+        "Importantly",
+        "Crucially"
+       ],
+       "explain": "Moreover/Furthermore: bổ sung thêm ưu điểm."
+      },
+      {
+       "n": 67,
+       "answers": [
+        "scale",
+        "level"
+       ],
+       "explain": "on a regional scale = ở quy mô khu vực."
+      },
+      {
+       "n": 68,
+       "answers": [
+        "horse"
+       ],
+       "explain": "put the cart before the horse = làm ngược trình tự."
+      },
+      {
+       "n": 69,
+       "answers": [
+        "long"
+       ],
+       "explain": "in the long run = về lâu dài."
+      },
+      {
+       "n": 70,
+       "answers": [
+        "that",
+        "which"
+       ],
+       "explain": "pipelines that link … (đại từ quan hệ)."
+      }
+     ],
+     "passage": "With automation and technological disruption accelerating globally, East Africa now finds itself at a critical crossroads. Having (61) ______ of the world’s youngest populations, the region has an incredible opportunity to harness the potential of its youth to (62) ______ shifting labor market demands. Traditional and institutional training models frequently suffer (63) ______ content mismatches and weak employer linkages, leaving graduates ill-prepared. To address this, field pilots across Uganda, Tanzania, and Rwanda demonstrate that youth-designed, peer-led training networks effectively bridge such critical soft-skill (64) ______. By deploying near-peer mentors to run small-group labs, these innovative programs make abstract competencies like communication, collaboration, (65) ______ adaptability entirely possible through practical, real-world simulations.\n\n(66) ______, this operational model actively uses performance as verifiable portfolios and credits that local hiring managers genuinely trust. On a regional (67) ______, civic hubs, donors, and employers must combine resources to embed these modular projects into university career centers and startup incubators. Believing that traditional educational institutions can solve this employment mismatch without modernizing is a textbook case of putting the cart before the (68) ______. Expanding these low-cost, flexible frameworks through public incentives and employer co-investment is the key to widespread economic integration in the (69) ______ run. By empowering youth to lead both curriculum design and instruction, East African nations can successfully convert promising local experiments into durable pipelines (70) ______ securely link modern learning to sustainable livelihoods."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 3. Choose the correct answer to each question.",
+     "points": 1.0,
+     "items": [
+      {
+       "n": 71,
+       "q": "What is the main topic of the passage?",
+       "options": [
+        "The decline of genuine human conversation in the digital age",
+        "The harmful effects of social media on young people’s mental health",
+        "The increasing popularity of artificial intelligence in daily life",
+        "The reasons why modern technology improves communication"
+       ],
+       "answer": 0,
+       "explain": "Bài bàn về sự suy giảm trò chuyện thực sự trong thời đại số."
+      },
+      {
+       "n": 72,
+       "q": "The writer believes the main reason for the decreasing use of mobile phones is ______.",
+       "options": [
+        "the realisation that it is bad manners to use them in public places",
+        "an overall reduction in the use of electronic devices for communication",
+        "the fact that people are increasingly reluctant to speak to one another",
+        "a general feeling that they are rapidly becoming obsolete technology"
+       ],
+       "answer": 2,
+       "explain": "\"even talk is considered too intimate a contact\" → người ta ngại nói chuyện với nhau."
+      },
+      {
+       "n": 73,
+       "q": "According to Sherry Turkle, certain people nowadays are ______.",
+       "options": [
+        "incapable of forming true friendships except through social media",
+        "more skillful at communicating with others via music than in words",
+        "determined to return to a more traditional form of social structure",
+        "electronically connected but isolated from genuine human interaction"
+       ],
+       "answer": 3,
+       "explain": "\"alone together … a tribe of one\" → kết nối điện tử nhưng cô lập."
+      },
+      {
+       "n": 74,
+       "q": "The word their in paragraph 4 refers to ______.",
+       "options": [
+        "coffee bars",
+        "the audience",
+        "lit machines",
+        "theaters"
+       ],
+       "answer": 1,
+       "explain": "\"The audience … with lit machines in their laps\" → their = the audience."
+      },
+      {
+       "n": 75,
+       "q": "The word growing in paragraph 5 is closest in meaning to ______.",
+       "options": [
+        "increasing",
+        "declining",
+        "changing",
+        "caring"
+       ],
+       "answer": 0,
+       "explain": "growing = increasing."
+      },
+      {
+       "n": 76,
+       "q": "According to paragraph 6, which of the following statements is NOT TRUE?",
+       "options": [
+        "Public discourse is dominated by ill-tempered disagreement.",
+        "People are not willing to listen to others’ points of view.",
+        "There are no violent conflicts among American politicians.",
+        "Anger and lack of restraint are commonly seen in public debate."
+       ],
+       "answer": 2,
+       "explain": "Bài nói các chính trị gia ngày càng phân cực, thù ghét nhau – không nói \"không có xung đột\"."
+      },
+      {
+       "n": 77,
+       "q": "The writer mentions the book in paragraph 7 as ______.",
+       "options": [
+        "the basis of the theory that people would soon stop talking to each other",
+        "an example of something else that people wrongly predicted would disappear",
+        "a way of introducing the works of famous writers from earlier centuries",
+        "the source of information about the current state of political debate in the USA"
+       ],
+       "answer": 1,
+       "explain": "Cái chết của trò chuyện được tuyên bố nhiều như của sách → ví dụ về dự đoán sai."
+      },
+      {
+       "n": 78,
+       "q": "The word remarkable in paragraph 8 is OPPOSITE in meaning to ______.",
+       "options": [
+        "great",
+        "fresh",
+        "full",
+        "minor"
+       ],
+       "answer": 3,
+       "explain": "remarkable = đáng chú ý ↔ minor = nhỏ, không đáng kể."
+      },
+      {
+       "n": 79,
+       "q": "What point does the writer make in the last paragraph?",
+       "options": [
+        "Everybody needs human contact whether they realise it or not.",
+        "Some traditional human values are eventually bound to disappear.",
+        "Nobody can escape the negative effects of the digital revolution.",
+        "Only those who remain polite and courteous will have friends."
+       ],
+       "answer": 0,
+       "explain": "\"deep down they, too, still want someone to talk to\"."
+      },
+      {
+       "n": 80,
+       "q": "Which of the following can be inferred from the passage?",
+       "options": [
+        "The writer believes that technology will completely destroy human relationships in the future.",
+        "People who frequently use digital devices are less intelligent than previous generations.",
+        "Most psychologists agree that social media should completely be banned in public places.",
+        "Despite the growth of digital communication, many people still desire real human interaction."
+       ],
+       "answer": 3,
+       "explain": "Hiện tượng \"post-digital\": mọi người vẫn khao khát gặp gỡ thật."
+      }
+     ],
+     "passage": "NOW EVERYONE IS CONNECTED, IS THIS THE DEATH OF CONVERSATION?\n\nI first noticed it in a restaurant. The place was oddly quiet, and at one table a group sat with their heads bowed, their eyes hooded and their hands in their laps. I then realised that every one, whatever their age group, was gazing at a handheld phone or tablet. People strolled in the street outside likewise, with arms at right angles, necks bent and heads in awkward postures. Mothers with babies were doing it. Students in groups were doing it. The scene resembled something from an old science fiction film. There was no conversation.\n\nEvery visit to California convinces me that the digital revolution is over, by which I mean it is won. Everyone is connected. The New York Times last week declared the death of conversation. While mobile phones may at last be falling victim to considerate behaviour, this is largely because even talk is considered too intimate a contact. No such bar applies to emailing, texting, messaging, posting and tweeting. It is ubiquitous, the ultimate connectivity, the brain wired full-time to infinity.\n\nThe MIT professor and psychologist Sherry Turkle claims that her students are close to mastering the art of maintaining eye contact with a person while texting someone else. It is like an organist playing different tunes with hands and feet. To Turkle, these people are “alone together... a tribe of one”. Anyone with 3,000 Facebook friends has none.\n\nThe audience in many theatres now sit, row on row, with lit machines in their laps, looking to the stage occasionally but mostly scrolling and tapping away. The same happens at meetings and lectures, in coffee bars and on jogging tracks. Psychologists have identified this as “fear of conversation”, and have come up with the term “conversational avoidance devices” for headphones.\n\nIn consequence, there is now a growing demand for online “conversation” with robots and artificial voices. Mobiles come loaded with customized “boyfriends” or “girlfriends”. People sign up with computerised dating advisors, even claim to fall in love with their on-board GPS guides. A robot seal can be picked up in online stores to sit and listen to elderly individuals talk, tilting its head and blinking in sympathy.\n\nIn his Conversation: A History of a Declining Art, Stephen Miller notes that public discourse is now dominated by ill-tempered disagreement, by “intersecting monologues”. Anger and lack of restraint are treated as assets in public debate, in place of a willingness to listen and adjust one’s point of view. Politics thus becomes a platform of rival angers. American politicians are ever more polarised, reduced to conveying a genuine hatred for each other.\n\nAll that said, the death of conversation has been announced as often as that of the book. As far back as the 18th century, the literary figure Samuel Johnson worried that the decline of political conversation would lead to violent civil disorder. Writing 70 years ago, George Orwell concluded that “the trend of the age was away from creative communal amusements and toward solitary mechanical ones”. The philosopher Michael Oakeshott professed himself desperate to \"rescue the art of conversation\". Somehow we have muddled through.\n\nThe “post-digital” phenomenon, the craving for live experience, is showing a remarkable turnaround. The US is a place of ever greater congregation and migration, to parks, beaches and restaurants for concerts, rock festivals, ball games. Common interest groups, springing up across the country, desperately seek escape from the digital dictatorship, using Facebook and Twitter not as destinations but as route maps to meet up with real people.\n\nSomewhere in this cultural mix, I am convinced the desire for friendship will preserve the qualities essential for a civilised life, qualities of politeness, listening and courtesy. Those obsessed with fashionable connectivity and personal avoidance are not escaping reality. They may be unaware of it but deep down they, too, still want someone to talk to."
+    }
+   ]
+  },
+  {
+   "title": "IV. WRITING",
+   "parts": [
+    {
+     "type": "rewrite",
+     "title": "Part 1 (81–85). Finish each sentence so that it means the same.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 81,
+       "q": "Jane would never agree to such an unreasonable demand.",
+       "word": "",
+       "frame": "Never ___",
+       "answers": [
+        "would Jane agree to such an unreasonable demand"
+       ],
+       "explain": "Never + trợ động từ + S + V (đảo ngữ)."
+      },
+      {
+       "n": 82,
+       "q": "There was such a rapid expansion of the company that it opened many new offices abroad.",
+       "word": "",
+       "frame": "The company expanded ___",
+       "answers": [
+        "so rapidly that it opened many new offices abroad",
+        "so quickly that it opened many new offices abroad",
+        "so fast that it opened many new offices abroad"
+       ],
+       "explain": "such a + adj + N + that = S + V + so + adv + that."
+      },
+      {
+       "n": 83,
+       "q": "In spite of having very little experience, Anna managed to solve the problem effectively.",
+       "word": "",
+       "frame": "Although Anna ___",
+       "answers": [
+        "had very little experience, she managed to solve the problem effectively",
+        "had very little experience, she still managed to solve the problem effectively",
+        "had little experience, she managed to solve the problem effectively"
+       ],
+       "explain": "In spite of + V-ing → Although + mệnh đề."
+      },
+      {
+       "n": 84,
+       "q": "Tony only accepted the job because of the high salary.",
+       "word": "",
+       "frame": "If it had ___",
+       "answers": [
+        "not been for the high salary, Tony would not have accepted the job",
+        "not been for the high salary, he would not have accepted the job"
+       ],
+       "explain": "If it had not been for + N, S + would not have V3 (điều kiện loại 3)."
+      },
+      {
+       "n": 85,
+       "q": "Alternative medicine is a complete mystery to some people.",
+       "word": "",
+       "frame": "Some people are ___",
+       "answers": [
+        "completely mystified by alternative medicine",
+        "completely baffled by alternative medicine",
+        "totally mystified by alternative medicine",
+        "completely puzzled by alternative medicine",
+        "completely in the dark about alternative medicine"
+       ],
+       "explain": "be a mystery to sb = sb be mystified/baffled by sth."
+      }
+     ]
+    },
+    {
+     "type": "rewrite",
+     "title": "Part 1 (86–90). Use the words given (2–6 words).",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 86,
+       "q": "Linda feels that she doesn’t fit in with her colleagues in the new office.",
+       "word": "FISH",
+       "frame": "Linda feels like ___ in the new office.",
+       "answers": [
+        "a fish out of water"
+       ],
+       "explain": "feel like a fish out of water = thấy lạc lõng."
+      },
+      {
+       "n": 87,
+       "q": "Don’t tell me the answer - it’s coming to me!",
+       "word": "TONGUE",
+       "frame": "The answer is ___ - don’t tell me!",
+       "answers": [
+        "on the tip of my tongue"
+       ],
+       "explain": "on the tip of one's tongue = sắp nhớ ra."
+      },
+      {
+       "n": 88,
+       "q": "My teacher always knows what to say in every situation.",
+       "word": "LOSS",
+       "frame": "My teacher is never ___ in every situation.",
+       "answers": [
+        "at a loss for words",
+        "at a loss for what to say"
+       ],
+       "explain": "be at a loss for words = không biết nói gì."
+      },
+      {
+       "n": 89,
+       "q": "Only after having tried all methods did she call her sister for some advice.",
+       "word": "RESORT",
+       "frame": "She only called her sister for some advice ___",
+       "answers": [
+        "as a last resort",
+        "as a last resort after having tried all methods"
+       ],
+       "explain": "as a last resort = như phương án cuối cùng."
+      },
+      {
+       "n": 90,
+       "q": "When I criticised my daughter for not finishing her homework, she suddenly dissolved into tears.",
+       "word": "WATERWORKS",
+       "frame": "My daughter ___ when I criticised her for not finishing her homework.",
+       "answers": [
+        "turned on the waterworks",
+        "switched on the waterworks"
+       ],
+       "explain": "turn on the waterworks = òa khóc."
+      }
+     ]
+    },
+    {
+     "type": "essay",
+     "title": "Part 2. Paragraph writing (140–160 words)",
+     "points": 1.0,
+     "items": [],
+     "graded": false,
+     "prompt": "In the digital era, students should know how to use AI tools effectively for self-study. Write a paragraph of about 140-160 words expressing your opinion on this view.",
+     "guide": "Câu chủ đề: đồng ý – học sinh cần biết dùng AI hiệu quả để tự học. Lợi ích: giải thích kiến thức theo tốc độ riêng, phản hồi tức thì (chấm bài viết, phát âm), tạo bài luyện tập cá nhân hóa. Điều kiện \"hiệu quả\": đặt câu hỏi đúng, kiểm chứng thông tin, dùng AI để hiểu chứ không chép đáp án, tránh phụ thuộc. Câu kết: AI là trợ thủ đắc lực nếu dùng có trách nhiệm.",
+     "words": 150
+    }
+   ]
+  }
+ ]
+}

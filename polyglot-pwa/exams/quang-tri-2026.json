@@ -1,0 +1,878 @@
+{
+ "id": "quang-tri-2026",
+ "title": "Chuyên Anh Quảng Trị 2026–2027",
+ "school": "THPT chuyên Lê Quý Đôn",
+ "province": "Quảng Trị",
+ "year": 2026,
+ "date": "25/5/2026",
+ "minutes": 150,
+ "source": "Đề Chuyên Anh Quảng Trị 2026.txt",
+ "sections": [
+  {
+   "title": "SECTION ONE: LISTENING",
+   "parts": [
+    {
+     "type": "listening",
+     "title": "Part 1–4. Listening (Q1–25)",
+     "points": 2.5,
+     "items": [],
+     "graded": false,
+     "range": [
+      1,
+      25
+     ],
+     "note": "Không có file nghe đi kèm đề nên phần này không chấm tự động."
+    }
+   ]
+  },
+  {
+   "title": "SECTION TWO: LEXICO-GRAMMAR",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Part 1. Choose the word or phrase which best completes each sentence.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 26,
+       "q": "Phineas and Lora are talking about where to have lunch: Phineas: \"What’s the best place to have lunch?\" Lora: \"__________\"",
+       "options": [
+        "I’ll have a soup, please",
+        "There’s a great restaurant at the street corner",
+        "I usually eat lunch at twelve there",
+        "Twelve would be convenient for us"
+       ],
+       "answer": 1,
+       "explain": "Hỏi \"chỗ nào ăn trưa ngon nhất\" → giới thiệu một nhà hàng."
+      },
+      {
+       "n": 27,
+       "q": "The Korean boy ______ at the front door is my lover.",
+       "options": [
+        "who stand",
+        "who standing",
+        "standing",
+        "to stand"
+       ],
+       "answer": 2,
+       "explain": "Rút gọn mệnh đề quan hệ chủ động: who is standing → standing."
+      },
+      {
+       "n": 28,
+       "q": "We bought some ______ glasses.",
+       "options": [
+        "German lovely old",
+        "German old lovely",
+        "lovely old German",
+        "old lovely German"
+       ],
+       "answer": 2,
+       "explain": "Trật tự tính từ: ý kiến (lovely) – tuổi (old) – nguồn gốc (German)."
+      },
+      {
+       "n": 29,
+       "q": "Such approaches should be supported and mainstreamed in health interventions in order to ______ positive behavior change.",
+       "options": [
+        "put off",
+        "set off",
+        "bring about",
+        "hold up"
+       ],
+       "answer": 2,
+       "explain": "bring about = mang lại, tạo ra (sự thay đổi)."
+      },
+      {
+       "n": 30,
+       "q": "He got a chip on his ______ as he was not allowed to go out with his friends.",
+       "options": [
+        "back",
+        "shoulder",
+        "face",
+        "forehead"
+       ],
+       "answer": 1,
+       "explain": "have a chip on one's shoulder = mang tâm trạng ấm ức, hằn học."
+      },
+      {
+       "n": 31,
+       "q": "The toll makes using the Panama Canal too costly for some ______ vessels.",
+       "options": [
+        "commerce",
+        "profiteer",
+        "business",
+        "merchant"
+       ],
+       "answer": 3,
+       "explain": "merchant vessels = tàu buôn."
+      },
+      {
+       "n": 32,
+       "q": "I hope there won’t be a repetition of these ______ unfortunate events.",
+       "options": [
+        "bitterly",
+        "sincerely",
+        "unfailingly",
+        "completely"
+       ],
+       "answer": 0,
+       "explain": "bitterly + tính từ cảm xúc tiêu cực (bitterly disappointing / unfortunate) = cay đắng, vô cùng."
+      },
+      {
+       "n": 33,
+       "q": "I was very excited about living on my own but my brother ______ me by telling me difficulties of such a life.",
+       "options": [
+        "reckoned",
+        "deterred",
+        "persuaded",
+        "threatened"
+       ],
+       "answer": 1,
+       "explain": "deter sb = làm ai nản lòng."
+      },
+      {
+       "n": 34,
+       "q": "I asked him what to do but his instructions were so ______ that I still didn’t understand.",
+       "options": [
+        "muddled",
+        "illegible",
+        "inexplicable",
+        "garbled"
+       ],
+       "answer": 0,
+       "explain": "muddled instructions = hướng dẫn lộn xộn, rối rắm."
+      },
+      {
+       "n": 35,
+       "q": "I try to strike ______ when I’m on holiday, spending half my time doing things and the other half just relaxing.",
+       "options": [
+        "a double bind",
+        "a leading light",
+        "the common touch",
+        "the happy medium"
+       ],
+       "answer": 3,
+       "explain": "strike the happy medium = tìm được điểm cân bằng."
+      }
+     ]
+    },
+    {
+     "type": "errors",
+     "title": "Part 2. Each sentence contains ONE mistake. Find and correct it.",
+     "points": 0.5,
+     "items": [],
+     "first": 36,
+     "count": 5,
+     "unit": "Câu",
+     "fixed": true,
+     "lines": [
+      {
+       "no": 36,
+       "text": "There were too many books on the shelves that I didn’t know which one to choose."
+      },
+      {
+       "no": 37,
+       "text": "An octopus has three hearts to pump blood throughout their body."
+      },
+      {
+       "no": 38,
+       "text": "Although ostriches and penguins cannot fly, they had other abilities like swimming and running."
+      },
+      {
+       "no": 39,
+       "text": "After the social science lecture, all students were invited to take part in a discussion on the issues which were risen in the talk."
+      },
+      {
+       "no": 40,
+       "text": "Management has promised to facsimile an easy transition to the new ownership structure."
+      }
+     ],
+     "key": [
+      {
+       "line": 36,
+       "wrong": "too",
+       "right": "so"
+      },
+      {
+       "line": 37,
+       "wrong": "their",
+       "right": "its"
+      },
+      {
+       "line": 38,
+       "wrong": "had",
+       "right": "have"
+      },
+      {
+       "line": 39,
+       "wrong": "risen",
+       "right": "raised"
+      },
+      {
+       "line": 40,
+       "wrong": "facsimile",
+       "right": "facilitate"
+      }
+     ],
+     "explain": {
+      "so": "so many + N + that … (quá … đến nỗi); \"too\" không đi với \"that\".",
+      "its": "An octopus số ít → its body.",
+      "have": "Sự thật hiển nhiên → hiện tại đơn: have.",
+      "raised": "raise (ngoại động từ) – issues raised = vấn đề được nêu ra; rise là nội động từ.",
+      "facilitate": "facilitate a transition = tạo điều kiện thuận lợi; facsimile = bản fax (sai nghĩa)."
+     }
+    },
+    {
+     "type": "gap",
+     "title": "Part 3. Give the correct form of the words given.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 41,
+       "q": "The athletes take part in the Olympic Games in the true spirit of ___.",
+       "base": "SPORT",
+       "answers": [
+        "sportsmanship"
+       ],
+       "explain": "the spirit of sportsmanship = tinh thần thể thao cao thượng."
+      },
+      {
+       "n": 42,
+       "q": "The thief replaced the diamond with a ___ stone.",
+       "base": "WORTH",
+       "answers": [
+        "worthless"
+       ],
+       "explain": "Đá giả, không có giá trị → worthless."
+      },
+      {
+       "n": 43,
+       "q": "The sun and the moon are often ___ in poetry.",
+       "base": "PERSON",
+       "answers": [
+        "personified"
+       ],
+       "explain": "be personified = được nhân cách hóa (bị động)."
+      },
+      {
+       "n": 44,
+       "q": "My son was very ___ accused of cheating at school. I will help to prove his innocence.",
+       "base": "REASON",
+       "answers": [
+        "unreasonably"
+       ],
+       "explain": "Bị buộc tội vô lý → unreasonably (trạng từ bổ nghĩa cho \"accused\")."
+      },
+      {
+       "n": 45,
+       "q": "I’ve made some ___ decisions this year, but all in all, I’ve done well.",
+       "base": "QUESTION",
+       "answers": [
+        "questionable"
+       ],
+       "explain": "questionable decisions = những quyết định đáng ngờ, chưa hợp lý."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "SECTION THREE: READING COMPREHENSION",
+   "parts": [
+    {
+     "type": "gap",
+     "title": "Part 1. Fill in each numbered space with ONE appropriate word.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 46,
+       "answers": [
+        "But",
+        "Yet"
+       ],
+       "explain": "But = Nhưng (đặt câu hỏi ngược lại với lời quảng cáo)."
+      },
+      {
+       "n": 47,
+       "answers": [
+        "the",
+        "basically",
+        "essentially"
+       ],
+       "explain": "Greenwashing is the practice of … = là việc …"
+      },
+      {
+       "n": 48,
+       "answers": [
+        "reality",
+        "practice",
+        "fact"
+       ],
+       "explain": "in reality = trên thực tế."
+      },
+      {
+       "n": 49,
+       "answers": [
+        "keep",
+        "continue",
+        "try",
+        "start",
+        "begin"
+       ],
+       "explain": "keep using = liên tục dùng (những từ mơ hồ)."
+      },
+      {
+       "n": 50,
+       "answers": [
+        "in"
+       ],
+       "explain": "in fact = thực ra."
+      },
+      {
+       "n": 51,
+       "answers": [
+        "to"
+       ],
+       "explain": "be committed to sth = cam kết với."
+      },
+      {
+       "n": 52,
+       "answers": [
+        "compete"
+       ],
+       "explain": "compete with = cạnh tranh với."
+      },
+      {
+       "n": 53,
+       "answers": [
+        "if",
+        "when"
+       ],
+       "explain": "if/when they are caught = nếu bị phát hiện."
+      },
+      {
+       "n": 54,
+       "answers": [
+        "that"
+       ],
+       "explain": "the problem is that + mệnh đề."
+      },
+      {
+       "n": 55,
+       "answers": [
+        "look",
+        "search"
+       ],
+       "explain": "look for = tìm kiếm."
+      }
+     ],
+     "passage": "It seems that every company nowadays is touting their 'green' credentials, with promises to save the planet, reduce carbon footprints and protect the environment. (46) __________ are these companies really that green, or is it all just a marketing ploy to make more sales?\n\nGreenwashing is (47) __________ in practice of making outlandish or exaggerated claims about a company's environmental practices or products. However, in (48) __________ these claims are often misleading or false. Many companies (49) __________ using vague or undefined terms such as 'sustainable' or 'eco-friendly' to create the illusion of environmentally friendly products, when (50) __________ fact they are anything but.\n\nIn contrast, companies that are genuinely committed (51) __________ sustainability have crystal-clear messages about their environmental practices. Often, these companies are smaller and may struggle to (52) __________ with larger companies’ advertising budgets.\n\nCompanies may encounter legal problems (53) __________ they are caught making misleading claims about their products’ environmental impact. However, the most significant problem with greenwashing is (54) __________ it undermines real efforts to reduce the environmental impact of businesses.\n\nDon’t be fooled by vague claims about 'green' practices or products. Instead, (55) __________ for companies with clear and specific sustainability targets, and support them. The planet depends on it."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 2. Choose the word or phrase that best fits each blank.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 56,
+       "q": "",
+       "options": [
+        "do",
+        "cope",
+        "fight",
+        "stay"
+       ],
+       "answer": 1,
+       "explain": "cope with = đối phó với."
+      },
+      {
+       "n": 57,
+       "q": "",
+       "options": [
+        "who",
+        "that",
+        "whether",
+        "what"
+       ],
+       "answer": 1,
+       "explain": "demands that + S + (should) V: đòi hỏi rằng."
+      },
+      {
+       "n": 58,
+       "q": "",
+       "options": [
+        "base",
+        "basis",
+        "basic",
+        "basics"
+       ],
+       "answer": 2,
+       "explain": "basic skills = kỹ năng cơ bản (tính từ trước danh từ)."
+      },
+      {
+       "n": 59,
+       "q": "",
+       "options": [
+        "addressing",
+        "delivering",
+        "distributing",
+        "discharging"
+       ],
+       "answer": 0,
+       "explain": "address a problem = giải quyết vấn đề."
+      },
+      {
+       "n": 60,
+       "q": "",
+       "options": [
+        "as",
+        "from",
+        "with",
+        "like"
+       ],
+       "answer": 0,
+       "explain": "English as a second language = tiếng Anh như ngôn ngữ thứ hai."
+      },
+      {
+       "n": 61,
+       "q": "",
+       "options": [
+        "another",
+        "others",
+        "the others",
+        "other"
+       ],
+       "answer": 3,
+       "explain": "other + danh từ số nhiều (other cultures)."
+      },
+      {
+       "n": 62,
+       "q": "",
+       "options": [
+        "slightly",
+        "mostly",
+        "fairly",
+        "nearly"
+       ],
+       "answer": 3,
+       "explain": "nearly 40 percent = gần 40%."
+      },
+      {
+       "n": 63,
+       "q": "",
+       "options": [
+        "minds",
+        "directions",
+        "words",
+        "ways"
+       ],
+       "answer": 2,
+       "explain": "In the words of … = theo lời của …"
+      },
+      {
+       "n": 64,
+       "q": "",
+       "options": [
+        "take",
+        "make",
+        "get",
+        "bring"
+       ],
+       "answer": 1,
+       "explain": "make a start = khởi đầu."
+      },
+      {
+       "n": 65,
+       "q": "",
+       "options": [
+        "success",
+        "decision",
+        "challenge",
+        "influence"
+       ],
+       "answer": 0,
+       "explain": "the success of our business = sự thành công của doanh nghiệp."
+      }
+     ],
+     "passage": "In addition to the challenge to be excellent, American schools have been facing novel problems. They must (56) ______ with an influx of immigrant children, many of whom speak little or no English. They must respond to demands (57) ______ the curriculum reflect the various cultures of all children. Schools must make sure that students develop (58) ______ skills for the job market, and they must consider the needs of nontraditional students, such as teenage mothers.\n\nSchools are (59) ______ these problems in ways that reflect the diversity of the US educational system. They are hiring or training large numbers of teachers of English (60) ______ a second language and, in some communities, setting up bilingual schools. They are opening up the traditional European-centered curriculum to embrace material from African, Asian, and (61) ______ cultures.\n\nSchools are also teaching cognitive skills to the (62) ______ 40 percent of American students who do not go on to higher education. In the (63) ______ of a recent report by the Commission on Achieving Necessary Skills, “A strong back, the willingness to work, and a high school diploma were once all that was necessary to (64) ______ a start in America. They are no longer. A well-developed mind, a continued willingness to learn and the ability to put knowledge to work are the new keys to the future of our young people, the (65) ______ of our business, and the economic well-being of the nation.”"
+    },
+    {
+     "type": "mcq",
+     "title": "Part 3. Read the passage and choose the correct answer.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 66,
+       "q": "What is the author's purpose in the passage?",
+       "options": [
+        "To provide factual information about tropical rainforests for readers.",
+        "To prove that rainforests are indispensable in our lives.",
+        "To explain why people have destroyed a large area of tropical rainforests.",
+        "To prevent people from damaging tropical rainforests."
+       ],
+       "answer": 0,
+       "explain": "Bài cung cấp thông tin (vị trí, diện tích, lợi ích, nạn phá rừng) về rừng mưa nhiệt đới."
+      },
+      {
+       "n": 67,
+       "q": "Why don’t people know it’s raining in the rainforests?",
+       "options": [
+        "Because the trees grow very tall there.",
+        "Because they are the habitats of millions of flora and fauna.",
+        "Because the branches are too dense for the rain to touch the ground.",
+        "Because it hardly rains in the rainforests."
+       ],
+       "answer": 2,
+       "explain": "\"The trees grow so closely together that rain doesn't always reach the ground.\""
+      },
+      {
+       "n": 68,
+       "q": "The word “humid” in the first paragraph is closest in meaning to ______.",
+       "options": [
+        "dry",
+        "moist",
+        "cloudy",
+        "arid"
+       ],
+       "answer": 1,
+       "explain": "humid = ẩm ướt = moist."
+      },
+      {
+       "n": 69,
+       "q": "The following are the facts about rainforests, EXCEPT ______.",
+       "options": [
+        "The only places to see rainforests are in tropical zones.",
+        "The rainforest in Western Africa ranks second after the Amazon in South America in the covered area.",
+        "Rainforests account for about one sixth of the Earth’s surface.",
+        "There’s a considerable variety of plants and animals in the rainforests."
+       ],
+       "answer": 2,
+       "explain": "Rừng mưa chỉ chiếm khoảng 6% bề mặt Trái Đất, không phải 1/6 → C sai."
+      },
+      {
+       "n": 70,
+       "q": "What can be inferred from the last passage?",
+       "options": [
+        "People are fully aware of the significance of the rainforests.",
+        "The consequences of deforestation are less than what people can imagine.",
+        "The more rainforests are destroyed, the harder people’s life will become.",
+        "People’s economic benefits are more important than environmental problems."
+       ],
+       "answer": 2,
+       "explain": "Phá rừng gây ô nhiễm, ít mưa, ít oxy → rừng càng mất, cuộc sống càng khó khăn."
+      }
+     ],
+     "passage": "Have you ever entered a tropical rainforest? It’s a special, dark place completely different from anywhere else. A rainforest is a place where the trees grow very tall. Millions of kinds of animals, insects, and plants live in the rainforest. It is hot and humid in a rainforest. It rains a lot in the rainforest, but sometimes you don’t know it’s raining. The trees grow so closely together that rain doesn’t always reach the ground.\n\nRainforests make up only a small part of the Earth’s surface, about six percent. They are found in tropical parts of the world. The largest rainforest in the world is the Amazon in South America. The Amazon covers 1.2 billion acres, or almost five million square kilometers. The second largest rainforest is in Western Africa. There are also rainforests in Central America, Southeast Asia, Northeastern Australia, and the Pacific Islands.\n\nRainforests provide us with many things. In fact, the Amazon Rainforest is called the “lungs of our planet” because it produces twenty percent of the world’s oxygen. One fifth of the world’s fresh water is also found in the Amazon Rainforest. Furthermore, one half of the world’s species of animals, plants, and insects live in the Earth’s rainforests. Eighty percent of the food we eat first grew in the rainforest. For example, pineapples, bananas, tomatoes, corn, potatoes, chocolate, coffee, and sugar all came from rainforests. Twenty-five percent of the drugs we take when we are sick are made of plants that grow only in rainforests. Some of these drugs are even used to fight and cure cancer. With all the good things we get from rainforests, it’s surprising to find that we are destroying our rainforests. In fact, 1.5 acres, 6,000 square meters, of rainforest disappear every second. The forests are being cut down to make fields for cows, to harvest the plants, and to clear land for farms. Along with losing countless valuable species, the destruction of rainforests creates many problems worldwide. Destruction of rainforests results in more pollution, less rain, and less oxygen for the world."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 4. In which section (A–D) does the writer mention …",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 71,
+       "q": "how a child’s background can affect behaviour?",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 3,
+       "explain": "D: gia đình ổn định, ít con → tự chủ tốt hơn; nhà đông con → phải \"chộp\" ngay."
+      },
+      {
+       "n": 72,
+       "q": "that the results of Mischel’s long-term research were surprising?",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 1,
+       "explain": "B: \"His findings were extraordinary.\""
+      },
+      {
+       "n": 73,
+       "q": "reasons for questioning the results of the original experiment?",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 3,
+       "explain": "D: các nhà phê bình chỉ ra mẫu nghiên cứu không mang tính đại diện."
+      },
+      {
+       "n": 74,
+       "q": "claims that training young children to resist temptation will have long-term benefits?",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 2,
+       "explain": "C: \"Teach children self-control early and you can improve their prospects.\""
+      },
+      {
+       "n": 75,
+       "q": "the proportion of very young children who were able to resist temptation?",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 0,
+       "explain": "A: \"About a third of the children … managed to wait.\""
+      },
+      {
+       "n": 76,
+       "q": "an everyday example of the need for self-control?",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 3,
+       "explain": "D: khó chờ đợi khi xếp hàng ở ngân hàng."
+      },
+      {
+       "n": 77,
+       "q": "that Mischel may have oversimplified the route to success in life?",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 3,
+       "explain": "D: \"no single characteristic … can explain success or failure.\""
+      },
+      {
+       "n": 78,
+       "q": "that Mischel’s own life experience has influenced his work?",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 2,
+       "explain": "C: chuyển từ trung lưu sang nghèo khó đã định hình quan điểm của ông."
+      },
+      {
+       "n": 79,
+       "q": "strategies employed by participants during the test procedure?",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 0,
+       "explain": "A: che mắt, hát, ngọ nguậy… để cưỡng lại cám dỗ."
+      },
+      {
+       "n": 80,
+       "q": "two major factors which affect everyone’s ability to resist temptation?",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 3,
+       "explain": "D: môi trường và di truyền."
+      }
+     ],
+     "passage": "The Marshmallow Test A psychology experiment carried out with a group of pre-school children in California in 1968 led to the development of ideas that are still relevant today.\n\nA. In 1968, Walter Mischel set a challenge for a group of children aged three to five at the nursery school his daughters attended in California. A researcher offered each of them a marshmallow and then left them alone in the room. If they could resist eating the colourful sweet until the researcher returned up to 15 minutes later, they would be given a second sweet. Some children ate the marshmallow straight away, but most would engage in unintentionally comic attempts to resist temptation. They looked all around the room to avoid seeing the sweet, covered their eyes, wiggled around in their seats or sang to themselves. They pulled funny faces, played with their hair, picked up the marshmallow and just pretended to take a bite. They sniffed it, pushed it away from them or covered it up. If two children were doing the experiment together, they engaged in a conversation about how they could work together to reach the goal of doubling their pleasure. About a third of the children, the researchers reported, managed to wait long enough to get the second treat.\n\nB. What Mischel, a clinical psychologist, wanted was to understand how children learned to deal with temptation. Over the following years, the group of children remained friends. When Mischel chatted to his daughters about their former classmates, he began to notice an interesting pattern: the children who had exhibited the most restraint in the “marshmallow test” were doing better in life than their peers. He decided to investigate further. For more than 40 years, Mischel followed the lives of the nursery students. His findings were extraordinary. It turns out that being able to resist a treat at the age of five is a strong predictor of success in life: you are more likely to perform well at school and develop self-confidence and less likely to become obese, develop addictions or get divorced.\n\nC. Mischel still teaches psychology at Columbia University and has just written The Marshmallow Test, a book summing up half a century of research. When Mischel was young, his family was forced to move from a comfortable life in Austria to the US. They settled in Brooklyn, where they opened a bargain shopping store. Business was never good and Mischel believes that moving from “upper middle class to extreme poverty” shaped his outlook. He is concerned with trying to reduce the impact of deprivation on an individual’s life chances. The conclusion he draws from his marshmallow research is positive: some people may be naturally disciplined but the ability to resist temptation is a skill that can also be taught. Teach children self-control early and you can improve their prospects.\n\nD. However, no single characteristic - such as self-control - can explain success or failure. Some critics have pointed out that Mischel’s original subjects were themselves children of university professors and graduate students - not exactly a representative sample. Other scientists noted that variations in home environment could account for differences: stable homes and one-child families encourage self-control, whereas in less stable homes and those with many children, if you don’t grab a marshmallow now there won’t be any left in 15 minutes. Mischel answers these critics by noting that studies in a wide variety of schools found similar results. He acknowledges that the environment shapes our ability to resist temptation and observes that genetics plays a role too. But he still believes that the ability to resist temptation can be learnt and encouraged. I asked Mischel whether self-control comes easily to him. “Not at all,” he said. “I have great difficulties in waiting. It’s still difficult for me to wait in a queue in the bank.”",
+     "shared": true
+    },
+    {
+     "type": "mcq",
+     "title": "Part 5. Choose the correct heading for each paragraph (i–vii).",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 81,
+       "q": "Paragraph A",
+       "options": [
+        "An increasing divergence of attitudes towards AI",
+        "Reasons why we have more faith in human judgement than in AI",
+        "The superiority of AI projections over those made by humans",
+        "The process by which AI can help us make good decision",
+        "The advantages of involving users in AI processes",
+        "Widespread distrust of an AI innovation",
+        "Encouraging openness about how AI functions"
+       ],
+       "answer": 2,
+       "explain": "A: AI dự báo giỏi hơn con người (crime, heart attack…) – \"AI is almost always better at forecasting than we are\"."
+      },
+      {
+       "n": 82,
+       "q": "Paragraph B",
+       "options": [
+        "An increasing divergence of attitudes towards AI",
+        "Reasons why we have more faith in human judgement than in AI",
+        "The superiority of AI projections over those made by humans",
+        "The process by which AI can help us make good decision",
+        "The advantages of involving users in AI processes",
+        "Widespread distrust of an AI innovation",
+        "Encouraging openness about how AI functions"
+       ],
+       "answer": 5,
+       "explain": "B: Watson for Oncology bị các bác sĩ nghi ngờ, bỏ qua."
+      },
+      {
+       "n": 83,
+       "q": "Paragraph C",
+       "options": [
+        "An increasing divergence of attitudes towards AI",
+        "Reasons why we have more faith in human judgement than in AI",
+        "The superiority of AI projections over those made by humans",
+        "The process by which AI can help us make good decision",
+        "The advantages of involving users in AI processes",
+        "Widespread distrust of an AI innovation",
+        "Encouraging openness about how AI functions"
+       ],
+       "answer": 1,
+       "explain": "C: ta tin người vì hiểu cách họ nghĩ; AI khó hiểu, thất bại được truyền thông phóng đại."
+      },
+      {
+       "n": 84,
+       "q": "Paragraph D",
+       "options": [
+        "An increasing divergence of attitudes towards AI",
+        "Reasons why we have more faith in human judgement than in AI",
+        "The superiority of AI projections over those made by humans",
+        "The process by which AI can help us make good decision",
+        "The advantages of involving users in AI processes",
+        "Widespread distrust of an AI innovation",
+        "Encouraging openness about how AI functions"
+       ],
+       "answer": 0,
+       "explain": "D: xem phim về AI làm thái độ phân cực hơn (optimists vs sceptics)."
+      },
+      {
+       "n": 85,
+       "q": "Paragraph E",
+       "options": [
+        "An increasing divergence of attitudes towards AI",
+        "Reasons why we have more faith in human judgement than in AI",
+        "The superiority of AI projections over those made by humans",
+        "The process by which AI can help us make good decision",
+        "The advantages of involving users in AI processes",
+        "Widespread distrust of an AI innovation",
+        "Encouraging openness about how AI functions"
+       ],
+       "answer": 6,
+       "explain": "E: công bố thuật toán, báo cáo minh bạch → khuyến khích sự cởi mở."
+      }
+     ],
+     "passage": "Attitudes towards AI\n\nA. Artificial intelligence (AI) can already predict the future. Police forces are using it to map when and where crime is likely to occur. Doctors can use it to predict when a patient is most likely to have a heart attack or stroke. Researchers are even trying to give AI imagination so it can plan for unexpected consequences. Many decisions in our lives require a good forecast, and AI is almost always better at forecasting than we are. Yet for all these technological advances, we still seem to deeply lack confidence in AI predictions. Recent cases show that people don’t like relying on AI and prefer to trust human experts, even if these experts are wrong. If we want AI to really benefit people, we need to find a way to get people to trust it. To do that, we need to understand why people are so reluctant to trust AI in the first place.\n\nB. Take the case of Watson for Oncology, one of the technology giant IBM’s supercomputer programs. Their attempt to promote this program to cancer doctors was a PR disaster. The AI promised to deliver top-quality recommendations on the treatment of 12 cancers that accounted for 80% of the world’s cases. But when doctors first interacted with Watson, they found themselves in a rather difficult situation. On the one hand, if Watson provided guidance about a treatment that coincided with their own opinions, physicians did not see much point in Watson’s recommendations. The supercomputer was simply telling them what they already knew, and these recommendations did not change the actual treatment. On the other hand, if Watson generated a recommendation that contradicted the experts’ opinion, doctors would typically conclude that Watson wasn’t competent. And the machine wouldn’t be able to explain why its treatment was plausible because its machine-learning algorithms were simply too complex to be fully understood by humans. Consequently, this has caused even more suspicion and disbelief, leading many doctors to ignore the seemingly outlandish AI recommendations and stick to their own expertise.\n\nC. This is just one example of people’s lack of confidence in AI and their reluctance to accept what AI has to offer. Trust in other people is often based on our understanding of how others think and having experience of their reliability. This helps create a psychological feeling of safety. AI, on the other hand, is still fairly new and unfamiliar to most people. Even if it can be technically explained (and that’s not always the case), AI’s decision-making process is usually too difficult for most people to comprehend. And interacting with something we don’t understand can cause anxiety and give us a sense that we’re losing control. Many people are also simply not familiar with many instances of AI actually working, because it often happens in the background. Instead, they are acutely aware of instances where AI goes wrong. Embarrassing AI failures receive a disproportionate amount of media attention, emphasising the message that we cannot rely on technology. Machine learning is not foolproof, in part because the humans who design it aren’t.\n\nD. Feelings about AI run deep. In a recent experiment, people from a range of backgrounds were given various sci-fi films about AI to watch and then asked questions about automation in everyday life. It was found that, regardless of whether the film they watched depicted AI in a positive or negative light, simply watching a cinematic vision of our technological future polarised the participants’ attitudes. Optimists became more extreme in their enthusiasm for AI and sceptics became even more guarded. This suggests people use relevant evidence about AI in a biased manner to support their existing attitudes, a deep-rooted human tendency known as “confirmation bias”. As AI is represented more and more in media and entertainment, it could lead to a society split between those who benefit from AI and those who reject it. More pertinently, refusing to accept the advantages offered by AI could place a large group of people at a serious disadvantage.\n\nE. Fortunately, we already have some ideas about how to improve trust in AI. Simply having previous experience with AI can significantly improve people’s opinions about the technology, as was found in the study mentioned above. Evidence also suggests the more you use other technologies such as the internet, the more you trust them. Another solution may be to reveal more about the algorithms which AI uses and the purposes they serve. Several high-profile social media companies and online marketplaces already release transparency reports about government requests and surveillance disclosures. A similar practice for AI could help people have a better understanding of the way algorithmic decisions are made.",
+     "labels": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii"
+     ],
+     "shared": true
+    }
+   ]
+  },
+  {
+   "title": "SECTION FOUR: WRITING",
+   "parts": [
+    {
+     "type": "rewrite",
+     "title": "Part 1. Complete the second sentence using the word given (max. 6 words).",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 86,
+       "q": "The demand for tickets was so great that people queued day and night.",
+       "word": "SUCH",
+       "frame": "It was ___ for tickets that people queued day and night.",
+       "answers": [
+        "such a great demand",
+        "such great demand",
+        "such a high demand",
+        "such high demand",
+        "such a big demand"
+       ],
+       "explain": "such + (a) + adj + N + that … (quá … đến nỗi)."
+      },
+      {
+       "n": 87,
+       "q": "Martin had difficulty in accepting the loss of his money.",
+       "word": "HARD",
+       "frame": "Martin ___ the loss of his money.",
+       "answers": [
+        "found it hard to accept",
+        "found it hard to come to terms with",
+        "found it hard to get over",
+        "found it hard to deal with"
+       ],
+       "explain": "find it hard to + V = thấy khó làm gì."
+      },
+      {
+       "n": 88,
+       "q": "Remember to consider all the options before making a decision.",
+       "word": "TAKE",
+       "frame": "Before making ___ into account.",
+       "answers": [
+        "a decision, take all the options",
+        "a decision, take all options",
+        "any decision, take all the options",
+        "a decision, take every option"
+       ],
+       "explain": "take sth into account = cân nhắc, tính đến."
+      },
+      {
+       "n": 89,
+       "q": "The bad weather caused the postponement of the concert.",
+       "word": "BECAUSE",
+       "frame": "The concert ___ the bad weather.",
+       "answers": [
+        "was postponed because of",
+        "had to be postponed because of",
+        "was put off because of",
+        "was delayed because of"
+       ],
+       "explain": "Bị động + because of + N."
+      },
+      {
+       "n": 90,
+       "q": "He is becoming quite famous as an interviewer.",
+       "word": "NAME",
+       "frame": "He is ___ as an interviewer.",
+       "answers": [
+        "making a name for himself",
+        "making quite a name for himself",
+        "making himself a name"
+       ],
+       "explain": "make a name for oneself = tạo dựng tên tuổi."
+      }
+     ]
+    },
+    {
+     "type": "essay",
+     "title": "Part 2. Essay (about 250 words)",
+     "points": 2.0,
+     "items": [],
+     "graded": false,
+     "prompt": "Some people think that children should begin studying a foreign language as soon as they start school. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+     "guide": "Nêu rõ mức độ đồng ý (VD: đồng ý phần lớn). Lý do ủng hộ: trẻ nhỏ tiếp thu ngôn ngữ tự nhiên, phát âm chuẩn hơn; tiếp xúc sớm giúp tự tin, mở mang hiểu biết văn hóa; lợi thế học tập & nghề nghiệp sau này. Hạn chế cần lưu ý: có thể quá tải, ảnh hưởng tiếng mẹ đẻ nếu dạy sai cách; thiếu giáo viên giỏi ở vùng khó khăn. Giải pháp/điều kiện: học qua trò chơi, bài hát; thời lượng hợp lý; giáo viên đạt chuẩn. Ví dụ: chương trình tiếng Anh từ lớp 1 ở Việt Nam. Kết luận: nên bắt đầu sớm nếu phương pháp phù hợp.",
+     "words": 250
+    }
+   ]
+  }
+ ]
+}

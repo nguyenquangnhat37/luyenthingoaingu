@@ -1,0 +1,1184 @@
+{
+ "id": "bac-ninh-2026",
+ "title": "Chuyên Anh Bắc Ninh 2026–2027",
+ "school": "THPT chuyên Bắc Ninh",
+ "province": "Bắc Ninh",
+ "year": 2026,
+ "date": "",
+ "minutes": 150,
+ "source": "Đề Chuyên Anh Bắc Ninh 2026-2027.txt",
+ "sections": [
+  {
+   "title": "PART ONE: LISTENING",
+   "parts": [
+    {
+     "type": "listening",
+     "title": "I–III. Listening (20 câu)",
+     "points": 20,
+     "items": [],
+     "graded": false,
+     "range": [
+      1,
+      20
+     ],
+     "note": "Không có file nghe đi kèm đề nên phần này không chấm tự động."
+    }
+   ]
+  },
+  {
+   "title": "PART TWO: LEXICO-GRAMMAR",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "I. Choose the correct answer (câu 21–40 = câu 1–20 trong đề).",
+     "points": 10,
+     "items": [
+      {
+       "n": 21,
+       "q": "The car is suffering engine failure. It is imperative that its engine _______.",
+       "options": [
+        "is completely checked",
+        "were completely checked",
+        "be completely checked",
+        "had been completely checked"
+       ],
+       "answer": 2,
+       "explain": "It is imperative that + S + (should) + V nguyên thể (bị động: be checked)."
+      },
+      {
+       "n": 22,
+       "q": "The property encompassed about eighty thousand acres, _______.",
+       "options": [
+        "is seven times the area of Manhattan Island",
+        "seven times the area of Manhattan Island",
+        "the area of Manhattan Island seven times",
+        "the area of seven times Manhattan Island"
+       ],
+       "answer": 1,
+       "explain": "Cụm danh từ đồng vị: …acres, seven times the area of Manhattan Island."
+      },
+      {
+       "n": 23,
+       "q": "Having been degraded by years of industrial pollution, _______.",
+       "options": [
+        "an environmental restoration program now focuses on the coastal wetlands",
+        "focus by environmental restoration program now remains on the coastal wetlands",
+        "the coastal wetlands are now the focus of an environmental restoration program",
+        "the coastal wetlands are now being focused on an environmental restoration program"
+       ],
+       "answer": 2,
+       "explain": "Chủ ngữ của mệnh đề chính phải là đối tượng \"bị suy thoái\" → the coastal wetlands."
+      },
+      {
+       "n": 24,
+       "q": "Changes in temperature and precipitation can negatively affect breeding habits, alter migration routes, and _______ the delicate balance between predators and preys.",
+       "options": [
+        "manage",
+        "disturb",
+        "sustain",
+        "redress"
+       ],
+       "answer": 1,
+       "explain": "disturb the delicate balance = phá vỡ thế cân bằng mong manh."
+      },
+      {
+       "n": 25,
+       "q": "For mountain-climbing, a really good sleeping-bag is _______.",
+       "options": [
+        "attainable",
+        "verifiable",
+        "undeniable",
+        "indispensable"
+       ],
+       "answer": 3,
+       "explain": "indispensable = không thể thiếu."
+      },
+      {
+       "n": 26,
+       "q": "The house _______ a commanding position at the top of the valley.",
+       "options": [
+        "indicates",
+        "occupies",
+        "illustrates",
+        "determines"
+       ],
+       "answer": 1,
+       "explain": "occupy a commanding position = chiếm vị trí đắc địa."
+      },
+      {
+       "n": 27,
+       "q": "_______, such as a company car or stock options, I would have considered applying for the position.",
+       "options": [
+        "Should the company provide fringe benefits",
+        "But for the company's fringe benefits",
+        "If the company didn't provide fringe benefits",
+        "Had the company provided fringe benefits"
+       ],
+       "answer": 3,
+       "explain": "Đảo ngữ điều kiện loại 3: Had the company provided … , I would have considered …"
+      },
+      {
+       "n": 28,
+       "q": "_______ has forced many schools to change their cafeteria menu.",
+       "options": [
+        "That most students prefer buying sugary snacks instead of healthy meals",
+        "What most students prefer buying sugary snacks instead of healthy meals",
+        "Fact of most students prefer buying sugary snacks instead of healthy meals",
+        "Most students prefer buying sugary snacks instead of healthy meals"
+       ],
+       "answer": 0,
+       "explain": "Mệnh đề danh từ That + S + V làm chủ ngữ."
+      },
+      {
+       "n": 29,
+       "q": "There was a power failure, _______ the whole computer system to shut down.",
+       "options": [
+        "caused",
+        "to cause",
+        "causing",
+        "causes"
+       ],
+       "answer": 2,
+       "explain": "Rút gọn mệnh đề kết quả: …, causing … (gây ra)."
+      },
+      {
+       "n": 30,
+       "q": "The use of robots has _______ boring low-paid factory jobs.",
+       "options": [
+        "done away with",
+        "put down for",
+        "passed on to",
+        "made up for"
+       ],
+       "answer": 0,
+       "explain": "do away with = loại bỏ."
+      },
+      {
+       "n": 31,
+       "q": "It is claimed that the economy is improving, but this survey suggests _______.",
+       "options": [
+        "certainly",
+        "seriously",
+        "otherwise",
+        "nonetheless"
+       ],
+       "answer": 2,
+       "explain": "suggest otherwise = cho thấy điều ngược lại."
+      },
+      {
+       "n": 32,
+       "q": "It is common knowledge that exams are done under strict time _______.",
+       "options": [
+        "processes",
+        "boundaries",
+        "signals",
+        "constraints"
+       ],
+       "answer": 3,
+       "explain": "time constraints = giới hạn thời gian."
+      },
+      {
+       "n": 33,
+       "q": "When treating any health problem, it's always important to consider the _______ causes.",
+       "options": [
+        "underlying",
+        "deserving",
+        "worthwhile",
+        "sufficient"
+       ],
+       "answer": 0,
+       "explain": "underlying causes = nguyên nhân gốc rễ."
+      },
+      {
+       "n": 34,
+       "q": "The arguments about who should be _______ to vote brought registration to a halt.",
+       "options": [
+        "respectable",
+        "eligible",
+        "admissible",
+        "reasonable"
+       ],
+       "answer": 1,
+       "explain": "eligible to vote = đủ tư cách bầu cử."
+      },
+      {
+       "n": 35,
+       "q": "The medical equipment of the hospital is a bit _______. This reduces the quality of disease diagnosis and treatment.",
+       "options": [
+        "ahead of its time",
+        "high and low",
+        "behind the times",
+        "like nothing on earth"
+       ],
+       "answer": 2,
+       "explain": "behind the times = lạc hậu."
+      },
+      {
+       "n": 36,
+       "q": "By definition, hyperactive children _______ to keep still or be quiet for very long.",
+       "options": [
+        "find it difficult",
+        "find it to be difficult",
+        "find them difficult",
+        "find difficult"
+       ],
+       "answer": 0,
+       "explain": "find it difficult to V."
+      },
+      {
+       "n": 37,
+       "q": "The government has _______ plans for new legislation to protect disadvantaged children.",
+       "options": [
+        "addressed",
+        "disrupted",
+        "reflected",
+        "unveiled"
+       ],
+       "answer": 3,
+       "explain": "unveil plans = công bố kế hoạch."
+      },
+      {
+       "n": 38,
+       "q": "Since our research so far has not produced any answers to this problem, we need to adopt a different _______ to it.",
+       "options": [
+        "approach",
+        "criterion",
+        "mannerism",
+        "procedure"
+       ],
+       "answer": 0,
+       "explain": "adopt a different approach to sth."
+      },
+      {
+       "n": 39,
+       "q": "Two friends are talking about food production. Freda: I feel that the term 'organic production' is being abused. Mandy: _______. Many manufacturers still use harmful chemicals in the production of the so-called 'organic food'.",
+       "options": [
+        "I don't think so",
+        "I couldn't agree more",
+        "Feel free to ask",
+        "I'm not with you"
+       ],
+       "answer": 1,
+       "explain": "Mandy đồng ý và bổ sung lý do → I couldn't agree more."
+      },
+      {
+       "n": 40,
+       "q": "Kayla has helped Julian a lot in his medical research. Julian: Thank you very much for your help. Kayla: _______. It's a pleasure.",
+       "options": [
+        "Not at all",
+        "Come what may",
+        "Be my guest",
+        "That figures"
+       ],
+       "answer": 0,
+       "explain": "Đáp lời cảm ơn: Not at all. It's a pleasure."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "title": "II. Give the correct form of the given word (câu 41–50 = câu 1–10 trong đề).",
+     "points": 5,
+     "items": [
+      {
+       "n": 41,
+       "q": "Larry, with ___ generosity, invited everyone back to his house.",
+       "base": "CHARACTER",
+       "answers": [
+        "characteristic"
+       ],
+       "explain": "with characteristic generosity = với sự hào phóng vốn có."
+      },
+      {
+       "n": 42,
+       "q": "We appreciate your ___ to our administration and your help at a time when needed.",
+       "base": "DEDICATE",
+       "answers": [
+        "dedication"
+       ],
+       "explain": "your dedication to … = sự tận tụy."
+      },
+      {
+       "n": 43,
+       "q": "The firefighters wore respirators to help them ___ in the smoke-filled house.",
+       "base": "BREATH",
+       "answers": [
+        "breathe"
+       ],
+       "explain": "help them + V nguyên thể → breathe."
+      },
+      {
+       "n": 44,
+       "q": "The universities could coordinate ___ learning packages for their graduates in various hospitals.",
+       "base": "DISTANT",
+       "answers": [
+        "distance"
+       ],
+       "explain": "distance learning = học từ xa."
+      },
+      {
+       "n": 45,
+       "q": "All outstanding bills will be paid by the previous ___.",
+       "base": "OCCUPY",
+       "answers": [
+        "occupant",
+        "occupants",
+        "occupier",
+        "occupiers"
+       ],
+       "explain": "the previous occupant = người thuê/ở trước."
+      },
+      {
+       "n": 46,
+       "q": "'You've only got yourself to blame,' she said ___.",
+       "base": "SYMPATHY",
+       "answers": [
+        "unsympathetically"
+       ],
+       "explain": "Câu nói trách móc → nói một cách không thông cảm: unsympathetically."
+      },
+      {
+       "n": 47,
+       "q": "He didn't drink because he was the ___ driver who drove the others home safely.",
+       "base": "DESIGNATE",
+       "answers": [
+        "designated"
+       ],
+       "explain": "designated driver = người được chỉ định lái xe (không uống rượu)."
+      },
+      {
+       "n": 48,
+       "q": "Medical ___ are seen as having the required expert knowledge permitting them legally to prescribe drugs and treatment to which patients would not, otherwise, have access.",
+       "base": "PRACTISE",
+       "answers": [
+        "practitioners"
+       ],
+       "explain": "medical practitioners = người hành nghề y."
+      },
+      {
+       "n": 49,
+       "q": "Perhaps, in a science as complex as ___, computer models are imperfect.",
+       "base": "CLIMATE",
+       "answers": [
+        "climatology"
+       ],
+       "explain": "climatology = khí hậu học (một ngành khoa học)."
+      },
+      {
+       "n": 50,
+       "q": "Constant correction by a teacher is often ___, as the student may become afraid to speak at all.",
+       "base": "PRODUCE",
+       "answers": [
+        "counterproductive",
+        "counter-productive",
+        "unproductive"
+       ],
+       "explain": "counterproductive = phản tác dụng."
+      }
+     ]
+    },
+    {
+     "type": "errors",
+     "title": "III. There are FIVE mistakes in the text (câu 51–55).",
+     "points": 5,
+     "items": [],
+     "first": 51,
+     "count": 5,
+     "unit": "Dòng",
+     "fixed": false,
+     "lines": [
+      {
+       "no": 1,
+       "text": "We often worry about lying wake in the middle of the night - but it can be good for you."
+      },
+      {
+       "no": 2,
+       "text": "Indications from both science and history suggest that the eight-hours sleep may not be"
+      },
+      {
+       "no": 3,
+       "text": "natural or inborn for humans. In the early 1990s, psychiatrist Thomas Wehr conducted a"
+      },
+      {
+       "no": 4,
+       "text": "research in which Wehr kept a group of people in a darkened room for 14 hours a day for a"
+      },
+      {
+       "no": 5,
+       "text": "month. It took some time for their sleep regulate, but by the fourth week the subjects had"
+      },
+      {
+       "no": 6,
+       "text": "settled into a very distinct sleep pattern. Firstly, they slept four hours, then woke for one or"
+      },
+      {
+       "no": 7,
+       "text": "two hours before falling into a third four-hour sleep. Sleep scientists were impressed by the"
+      },
+      {
+       "no": 8,
+       "text": "implications of the study."
+      },
+      {
+       "no": 9,
+       "text": "Sleep psychologist, Gregg Jacobs, says that the idea that we must sleep for an extended"
+      },
+      {
+       "no": 10,
+       "text": "period of time can change. “It makes people who wake up in the night anxiousl, as this"
+      },
+      {
+       "no": 11,
+       "text": "anxiety can itself discourage sleep and is likely to affect waking life, too,” Jacobs says."
+      },
+      {
+       "no": 12,
+       "text": "Russell Foster, a professor of circadian (body clock) neuroscience at Oxford University in"
+      },
+      {
+       "no": 13,
+       "text": "the UK, shares this point of view. 'Over 30% of the medical problems that doctors face with"
+      },
+      {
+       "no": 14,
+       "text": "stem directly or indirectly from sleep,' Foster says."
+      }
+     ],
+     "key": [
+      {
+       "line": 1,
+       "wrong": "wake",
+       "right": "awake"
+      },
+      {
+       "line": 5,
+       "wrong": "regulate",
+       "right": "to regulate"
+      },
+      {
+       "line": 7,
+       "wrong": "third",
+       "right": "second"
+      },
+      {
+       "line": 13,
+       "wrong": "face",
+       "right": "are faced"
+      },
+      {
+       "line": 13,
+       "wrong": "face with",
+       "right": "face"
+      },
+      {
+       "line": 4,
+       "wrong": "research",
+       "right": "study"
+      },
+      {
+       "line": 4,
+       "wrong": "research",
+       "right": "experiment"
+      },
+      {
+       "line": 3,
+       "wrong": "a",
+       "right": "an"
+      }
+     ],
+     "explain": {
+      "awake": "lie awake = nằm thao thức (awake là tính từ).",
+      "to regulate": "It took some time for sth to V.",
+      "second": "Ngủ 4 tiếng, thức 1–2 tiếng rồi ngủ giấc 4 tiếng thứ HAI (không phải thứ ba).",
+      "are faced": "be faced with = phải đối mặt với (hoặc bỏ \"with\": problems that doctors face).",
+      "face": "Bỏ \"with\": the problems that doctors face.",
+      "study": "research không đếm được → không dùng \"a research\"; đổi thành a study.",
+      "experiment": "Bản gốc Cambridge IELTS 9: \"conducted an experiment\".",
+      "an": "a research → an experiment."
+     },
+     "instr": "Example: Line 2: eight-hours → eight-hour. Lỗi ở dòng 3–4 (\"conducted a research\") có thể sửa thành \"a study\"/\"an experiment\" (research là danh từ không đếm được)."
+    }
+   ]
+  },
+  {
+   "title": "PART THREE: READING",
+   "parts": [
+    {
+     "type": "gap",
+     "title": "I. Fill in each gap with ONE suitable word (câu 56–60).",
+     "points": 5,
+     "items": [
+      {
+       "n": 56,
+       "answers": [
+        "was",
+        "were"
+       ],
+       "explain": "The sight … was common in the 1950s (chủ ngữ số ít, quá khứ)."
+      },
+      {
+       "n": 57,
+       "answers": [
+        "once",
+        "traditionally",
+        "always",
+        "previously",
+        "formerly"
+       ],
+       "explain": "Poor neighbourhoods once had strong kinship = từng có tình làng nghĩa xóm."
+      },
+      {
+       "n": 58,
+       "answers": [
+        "social",
+        "community",
+        "neighbourly",
+        "neighborly",
+        "communal"
+       ],
+       "explain": "social activity = hoạt động giao tiếp xã hội."
+      },
+      {
+       "n": 59,
+       "answers": [
+        "that",
+        "because"
+       ],
+       "explain": "complaints that … = những lời phàn nàn rằng …"
+      },
+      {
+       "n": 60,
+       "answers": [
+        "prevention",
+        "prevent",
+        "reduction"
+       ],
+       "explain": "crime prevention schemes = chương trình phòng chống tội phạm."
+      }
+     ],
+     "passage": "Recent research has revealed that a third of people in Britain have not met their next-door neighbors, and those who know each other barely speak. 'The sight of neighbors gossiping over garden fences and in the street (56) _______ common in the 1950s', said Dr. Carl Chinn, an expert on local communities. Now, however, longer hours spent working at the office, together with the Internet and satellite television, are eroding neighborhood ties. 'Poor neighborhoods (57) _______ had strong kinship, but now prosperity buys privacy,' said Dr. Carl.\n\nProfessor John Locke, a social scientist at Cambridge University, has analyzed a large number of surveys. He found that in America and Britain, the amount of time spent in (58) _______ activity is decreasing. A third of people said they never spoke to their neighbors at all. Andrew Mayer, a strategy consultant, rents a large apartment in West London, with two flatmates. 'We have a family of teachers upstairs and lawyers below, but our contact comes via letters relating to the communal facilities or complaints (59) _______ we've not put out our bin bags properly,' said Mayer.\n\nThe breakdown of communities can have serious effects. Concerned at the rise in burglaries and acts of vandalism, the police have relaunched crime (60) _______ schemes such as Neighborhood Watch, calling on people who live in the same neighborhood to keep an eye on each other's houses and report everything they see which is unusual."
+    },
+    {
+     "type": "mcq",
+     "title": "II. Choose the option that best fits each blank (câu 61–70).",
+     "points": 10,
+     "items": [
+      {
+       "n": 61,
+       "q": "",
+       "options": [
+        "unreliable",
+        "predominant",
+        "contributory",
+        "irrelevant"
+       ],
+       "answer": 1,
+       "explain": "the predominant indicator = chỉ số chủ đạo."
+      },
+      {
+       "n": 62,
+       "q": "",
+       "options": [
+        "measurable",
+        "inevitable",
+        "statistical",
+        "unintended"
+       ],
+       "answer": 0,
+       "explain": "measurable outcomes (đối lập với \"less visible\" dimensions)."
+      },
+      {
+       "n": 63,
+       "q": "",
+       "options": [
+        "behind",
+        "within",
+        "from",
+        "under"
+       ],
+       "answer": 3,
+       "explain": "the conditions under which … = điều kiện mà trong đó …"
+      },
+      {
+       "n": 64,
+       "q": "",
+       "options": [
+        "confusion",
+        "attitude",
+        "perspective",
+        "attention"
+       ],
+       "answer": 3,
+       "explain": "attention has shifted toward … = sự chú ý đã chuyển sang …"
+      },
+      {
+       "n": 65,
+       "q": "",
+       "options": [
+        "serious",
+        "daunting",
+        "apparent",
+        "continuous"
+       ],
+       "answer": 2,
+       "explain": "less apparent challenges = những thách thức ít lộ rõ (stress, mất hứng thú)."
+      },
+      {
+       "n": 66,
+       "q": "",
+       "options": [
+        "consistent",
+        "individual",
+        "increasing",
+        "diminishing"
+       ],
+       "answer": 3,
+       "explain": "diminishing motivation over time = động lực giảm dần."
+      },
+      {
+       "n": 67,
+       "q": "",
+       "options": [
+        "intended",
+        "intending",
+        "intend",
+        "to intend"
+       ],
+       "answer": 0,
+       "explain": "interventions intended to mitigate … = biện pháp nhằm giảm thiểu."
+      },
+      {
+       "n": 68,
+       "q": "",
+       "options": [
+        "worsening",
+        "governing",
+        "fostering",
+        "requiring"
+       ],
+       "answer": 2,
+       "explain": "aimed at fostering social integration = thúc đẩy hòa nhập."
+      },
+      {
+       "n": 69,
+       "q": "",
+       "options": [
+        "therefore",
+        "however",
+        "thereby",
+        "although"
+       ],
+       "answer": 1,
+       "explain": "their effectiveness is, however, not uniform = tuy nhiên."
+      },
+      {
+       "n": 70,
+       "q": "",
+       "options": [
+        "attributed",
+        "contributed",
+        "allocated",
+        "adjusted"
+       ],
+       "answer": 0,
+       "explain": "be attributed to = được quy cho."
+      }
+     ],
+     "passage": "Academic success is frequently considered as the combination of academic performance, persistence, and satisfaction. Of these, performance is often treated as the (61) _______ indicator, primarily due to its obvious objectivity and gaining of quantification through grades and standardized assessments. However, such reliance may risk privileging (62) _______ outcomes over less visible, yet equally consequential, dimensions. While performance can signal attainment, it does not necessarily capture the conditions (63) _______ which that attainment is produced. Increasingly, (64) _______ has shifted toward the underlying factors that shape academic achievements.\n\nAlthough strong performance may appear to reflect competence or effective learning strategies, it can also coexist with less (65) _______ challenges, including chronic stress or disengagement. These factors, while not immediately observable, may exert a delayed influence on persistence and satisfaction. For instance, students who initially achieve high results may nonetheless experience (66) _______ motivation over time, suggesting that performance alone is an insufficient substitute for long-term academic stability. Importantly, the absence of visible difficulty should not be interpreted as the absence of strain.\n\nIn response, institutions have implemented a range of interventions (67) _______ to mitigate the adverse effects associated with these hidden pressures. Such measures often include psychological support services, structured academic guidance, and initiatives aimed at (68) _______ social integration. Evidence suggests that these strategies can enhance student engagement, their effectiveness is, (69) _______, not uniform across contexts. In some cases, improvements in retention are evident, yet the extent to which these gains can be (70) _______ solely to institutional support remains open to interpretation. This raises questions about whether such interventions address root causes or merely alleviate symptoms."
+    },
+    {
+     "type": "mcq",
+     "title": "III. Read the passage and choose the correct answer (câu 71–80).",
+     "points": 10,
+     "items": [
+      {
+       "n": 71,
+       "q": "Which of the following can serve as the title of the passage?",
+       "options": [
+        "Drawbacks of Traditional Schooling",
+        "A Detailed Analysis of E-learning",
+        "Educational Platforms in the Pandemic",
+        "Benefits and Potential of E-learning"
+       ],
+       "answer": 3,
+       "explain": "Bài nói về lợi ích (cá nhân hóa, linh hoạt, dân chủ hóa) và tiềm năng tương lai của e-learning."
+      },
+      {
+       "n": 72,
+       "q": "Where in the passage does the following sentence best fit? While this shift was initially viewed as a temporary emergency measure, it has fundamentally reshaped the way people teach and learn.",
+       "options": [
+        "[I]",
+        "[II]",
+        "[III]",
+        "[IV]"
+       ],
+       "answer": 3,
+       "explain": "\"this shift\" nối tiếp \"this transition\" ở câu [III] và khép lại đoạn mở bài trước khi chuyển sang lợi ích."
+      },
+      {
+       "n": 73,
+       "q": "The word marginalized in paragraph 2 is closest in meaning to _______.",
+       "options": [
+        "indifferent",
+        "insignificant",
+        "indecisive",
+        "competent"
+       ],
+       "answer": 1,
+       "explain": "marginalized = bị gạt ra lề, không được coi trọng ≈ insignificant."
+      },
+      {
+       "n": 74,
+       "q": "The word it in the last paragraph refers to _______.",
+       "options": [
+        "the future of e-learning",
+        "face-to-face interaction",
+        "emotional intelligence",
+        "human element of teaching"
+       ],
+       "answer": 3,
+       "explain": "\"not to replace the human element of teaching, but to augment it\"."
+      },
+      {
+       "n": 75,
+       "q": "Why does the writer mention the situation of introverted students in paragraph 2?",
+       "options": [
+        "To criticize the setting of traditional schools",
+        "To highlight a benefit of e-learning",
+        "To prove the need for teachers' intervention",
+        "To voice objection to online discussion forums"
+       ],
+       "answer": 1,
+       "explain": "Học sinh hướng nội tự tin hơn trên diễn đàn → minh họa lợi ích của e-learning."
+      },
+      {
+       "n": 76,
+       "q": "E-learning seems to be the optimal choice for adult learners because _______.",
+       "options": [
+        "they can attend as many lectures as possible",
+        "they can choose suitable learning platforms",
+        "they are provided with safer learning settings",
+        "they are able to learn at their convenience"
+       ],
+       "answer": 3,
+       "explain": "\"the ability to study at one's own pace is indispensable\"."
+      },
+      {
+       "n": 77,
+       "q": "According to paragraph 3, e-learning _______.",
+       "options": [
+        "offers an obvious alternative to home schooling",
+        "fosters learners' independence of digital devices",
+        "offers equal access to prestigious institutions",
+        "is for those with information retention problems"
+       ],
+       "answer": 2,
+       "explain": "MOOCs \"democratized elite education\" – tiếp cận chứng chỉ từ các tổ chức danh tiếng."
+      },
+      {
+       "n": 78,
+       "q": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+       "options": [
+        "There are still concerns about the application of e-learning in the future.",
+        "Not a single person is skeptical about the sustainable development of e-learning.",
+        "The negative effects e-learning can have on education are inevitable.",
+        "It is more and more challenging for educational institutions to apply e-learning."
+       ],
+       "answer": 0,
+       "explain": "\"not without its skeptics\" = vẫn còn những người hoài nghi."
+      },
+      {
+       "n": 79,
+       "q": "Which of the following can be inferred from paragraph 4?",
+       "options": [
+        "With its potential, technology will eventually replace human teachers in the future.",
+        "Technology should not be a replacement but a facilitator to human teachers.",
+        "Human interaction is the only thing that matters in a high-quality education.",
+        "Teachers need to work harder to outperform new technology in the long run."
+       ],
+       "answer": 1,
+       "explain": "\"augment it through technology\" → công nghệ hỗ trợ chứ không thay thế giáo viên."
+      },
+      {
+       "n": 80,
+       "q": "Which of the following is NOT TRUE according to the passage?",
+       "options": [
+        "Adult learners often find the flexibility of e-learning beneficial for their careers.",
+        "Critics are concerned that online learning might hinder social skill development.",
+        "Educators can tailor their lessons to the needs of their students.",
+        "Educational institutions were willing to adopt online platforms during the pandemic."
+       ],
+       "answer": 3,
+       "explain": "Các trường \"were compelled\" (buộc phải) chuyển sang trực tuyến, không phải \"willing\"."
+      }
+     ],
+     "passage": "[I] The global pandemic of 2020 served as an unprecedented catalyst for the education sector, forcing an abrupt transition from traditional brick-and-mortar classrooms to virtual learning environments. [II] Educators and institutions were compelled to proceed with curricula despite the absence of physical proximity, leading to the rapid development of e-learning platforms. [III] Although the suddenness of this transition presented significant logistical obstacles, it also highlighted the limitations of conventional schooling and the vast potential of digital integration in the 21st century. [IV]\n\nOne of the primary advantages of e-learning lies in its unparalleled efficiency and personalization. Unlike the \"one-size-fits-all\" approach often found in traditional settings, digital platforms allow for a more student-centered experience. Through Learning Management Systems (LMS), educators can integrate diverse media such as podcasts, interactive simulations, and real-time debates to cater to various learning styles. Furthermore, the availability of precise LMS metrics enables teachers to monitor students performance with surgical accuracy, allowing for timely interventions. For instance, introverted students, who might feel marginalized in a loud classroom, often find their voice in online discussion forums, where the pressure of immediate verbal response is mitigated.\n\nAccessibility and flexibility further solidify e-learning's position as a viable alternative to higher education. For adult learners who want to balance professional responsibilities with academic pursuits, the ability to study at one's own pace is indispensable. Research indicates that this autonomy can lead to a 25% to 60% increase in information retention rates, as students can revisit complex lectures until mastery is achieved. Moreover, the rise of Massive Open Online Courses (MOOCs), such as Coursera, has democratized elite education. These platforms provide a bridge for students in developing regions to access certifications from world-renowned corporations like Google, effectively narrowing the global skill gap. This democratization allows a student in a rural village to learn the same concepts as one in a major metropolis.\n\nDespite its clear benefits, the future of e-learning is not without its skeptics. Critics argue that the lack of face-to-face interaction may diminish the development of essential social skills and collaborative emotional intelligence. However, the consensus among experts suggests that digital learning is no longer a secondary tool but a core component of modern instruction. Rather than resisting this evolution, society must focus on perfecting these tools to ensure they are equitable and inclusive. The goal is not to replace the human element of teaching, but to augment it through technology, creating a future where high-quality education is a universal right rather than a geographic privilege."
+    },
+    {
+     "type": "mcq",
+     "title": "IV. Questions 1–4 (câu 81–84). Match paragraphs A–D with the headings.",
+     "points": 4,
+     "items": [
+      {
+       "n": 81,
+       "q": "Paragraph A",
+       "options": [
+        "The positive correlation between choice and satisfaction",
+        "How to determine the optimal number of choices",
+        "The benefits of the abundance of choice",
+        "The paradox of choice at first glance",
+        "Negative emotions after making decisions",
+        "Uninformed decisions due to excessive choice"
+       ],
+       "answer": 3,
+       "explain": "A: lựa chọn nhiều được coi là tiến bộ, nhưng thực ra phức tạp hơn vẻ ngoài → nghịch lý lựa chọn thoạt nhìn."
+      },
+      {
+       "n": 82,
+       "q": "Paragraph B",
+       "options": [
+        "The positive correlation between choice and satisfaction",
+        "How to determine the optimal number of choices",
+        "The benefits of the abundance of choice",
+        "The paradox of choice at first glance",
+        "Negative emotions after making decisions",
+        "Uninformed decisions due to excessive choice"
+       ],
+       "answer": 5,
+       "explain": "B: \"decision fatigue\" → chất lượng quyết định giảm, dựa vào lối tắt, kết quả không tối ưu."
+      },
+      {
+       "n": 83,
+       "q": "Paragraph C",
+       "options": [
+        "The positive correlation between choice and satisfaction",
+        "How to determine the optimal number of choices",
+        "The benefits of the abundance of choice",
+        "The paradox of choice at first glance",
+        "Negative emotions after making decisions",
+        "Uninformed decisions due to excessive choice"
+       ],
+       "answer": 4,
+       "explain": "C: hối tiếc, nghi ngờ bản thân sau khi chọn (counterfactual thinking)."
+      },
+      {
+       "n": 84,
+       "q": "Paragraph D",
+       "options": [
+        "The positive correlation between choice and satisfaction",
+        "How to determine the optimal number of choices",
+        "The benefits of the abundance of choice",
+        "The paradox of choice at first glance",
+        "Negative emotions after making decisions",
+        "Uninformed decisions due to excessive choice"
+       ],
+       "answer": 1,
+       "explain": "D: có một ngưỡng tối ưu, ngưỡng này phụ thuộc kinh nghiệm, năng lực… của mỗi người."
+      }
+     ],
+     "passage": "The Paradox of Choice in Modern Consumer Societies\n\nA. In contemporary consumer societies, the expansion of choice is frequently regarded as an unquestionable indicator of progress. Supermarkets now stock hundreds of variations of similar products, while digital platforms allow consumers to browse an almost limitless range of goods and services from across the globe. This abundance is often assumed to enhance personal freedom, enabling individuals to select options that best align with their preferences and values. It is also commonly associated with increased competition and innovation, as producers attempt to differentiate their offerings in increasingly saturated markets. However, an increasing body of psychological and economic research suggests that the relationship between choice and satisfaction is far more complex than it initially appears, and in some cases may even produce unintended negative consequences for consumers.\n\nB. One explanation for this paradox lies in the cognitive demands associated with evaluating numerous alternatives. Each additional option introduces new variables that must be processed, compared, and prioritized. While a small set of choices can be handled with relative ease, a larger assortment may overwhelm an individual's decision-making capacity. As a result, people often experience what researchers describe as \"decision fatigue,\" a condition in which the quality of decisions declines after extended periods of deliberation. This phenomenon is particularly evident in situations requiring repeated judgments over time, such as financial planning, online shopping, or selecting among complex service options. In such contexts, individuals may begin to rely on shortcuts or heuristics, which do not always lead to optimal outcomes.\n\nC. Beyond the immediate difficulty of making a decision, excessive choice can also influence how individuals feel after a selection has been made. When only a limited number of options are available, people tend to feel more confident that they have made a satisfactory choice. In contrast, when faced with a wide array of alternatives, individuals are more likely to reflect on the possibilities they rejected. This process, commonly referred to as \"counterfactual thinking,\" involves imagining how different choices might have produced better outcomes, thereby reducing satisfaction with the chosen option and increasing feelings of regret, uncertainty, and self-doubt. Over time, such patterns may even discourage individuals from engaging fully in future decision-making situations.\n\nD. Importantly, the relationship between choice and satisfaction does not follow a simple linear pattern. Increasing the number of options from very few to a moderate level can enhance feelings of autonomy and control. However, once this optimal threshold is exceeded, additional choices begin to have diminishing and eventually negative effects. This inverted relationship highlights the existence of a balance point, beyond which the psychological costs of decision-making outweigh the perceived benefits of having more options. Determining this threshold, however, may vary across individuals depending on factors such as experience, expertise, and cognitive capacity, as well as the perceived importance of the decision itself.\n\nE. The implications of excessive choice extend beyond individual experiences to influence broader patterns of behaviour in modern economies. In markets characterised by intense competition, companies often assume that expanding product lines will attract more consumers and increase overall engagement. Yet empirical studies suggest that an overabundance of options can lead to decision avoidance, where individuals postpone making a choice or abandon the process entirely. This effect has been observed in contexts such as retirement planning, insurance selection, and healthcare decisions, where the complexity of available options can discourage active engagement and informed participation. In some cases, individuals may even delegate decisions to others simply to avoid the cognitive burden involved.\n\nF. Recognising these challenges, some organisations have begun to adopt strategies aimed at simplifying consumer decision-making. Rather than offering an overwhelming number of options, they curate selections that are easier to navigate and compare. In addition, they may provide recommendations, default choices, or structured decision pathways that guide individuals toward suitable outcomes. These approaches reflect an understanding that freedom of choice is most beneficial when it is accompanied by clarity and support, rather than excessive complexity that may discourage engagement or lead to suboptimal decisions. Increasingly, such strategies are being integrated into digital interfaces and service design.\n\nG. Ultimately, the paradox of choice reveals a fundamental tension within modern economic systems. While technological advancement has made it possible to expand the range of available options, human cognitive capacity remains inherently limited. As a result, the challenge lies not in increasing choice indefinitely, but in designing environments that enable individuals to make effective decisions without becoming overwhelmed. By acknowledging the limits of human cognition, it is possible to create systems that preserve the advantages of choice while minimising its unintended negative consequences, both for individuals and for society as a whole. This perspective suggests that progress should be measured not only by the quantity of choice, but also by the quality of decision-making it enables.",
+     "labels": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi"
+     ],
+     "shared": true
+    },
+    {
+     "type": "mcq",
+     "title": "IV. Questions 5–8 (câu 85–88). True / False / Not Given",
+     "points": 4,
+     "items": [
+      {
+       "n": 85,
+       "q": "A significant amount of identical goods are on display at supermarkets to attract customers.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "Bài nói \"hundreds of variations of similar products\" – không phải hàng giống hệt nhau; mục đích \"thu hút khách\" cũng không được nêu → chọn False (có thể tranh luận NG)."
+      },
+      {
+       "n": 86,
+       "q": "One may experience “decision fatigue” as he fails to handle a wide variety of choices.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 0,
+       "explain": "\"a larger assortment may overwhelm an individual's decision-making capacity. As a result, people often experience decision fatigue\"."
+      },
+      {
+       "n": 87,
+       "q": "The final choice is often the least favored of the decision-maker.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 2,
+       "explain": "C chỉ nói sự hài lòng với lựa chọn giảm đi, không nói đó là lựa chọn kém ưa thích nhất."
+      },
+      {
+       "n": 88,
+       "q": "That the number of choices remains stable at all times offers people positive feelings.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 2,
+       "explain": "Bài không đề cập số lựa chọn giữ ổn định."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "title": "IV. Questions 9–10 (câu 89–90). Complete the summary (NO MORE THAN THREE WORDS).",
+     "points": 2,
+     "items": [
+      {
+       "n": 89,
+       "answers": [
+        "cognitive burden"
+       ],
+       "explain": "E: \"delegate decisions to others simply to avoid the cognitive burden involved\"."
+      },
+      {
+       "n": 90,
+       "answers": [
+        "navigate and compare",
+        "navigate",
+        "compare"
+       ],
+       "explain": "F: \"curate selections that are easier to navigate and compare\"."
+      }
+     ],
+     "passage": "Excessive choice has a profound effect on personal experiences as well as patterns of behaviors in different fields. Some individuals tend to delay their decision making, or eliminate this process entirely. Some assign it to others as they do not want to bear the (89) _______. To solve this problem, businesses offer options that customers can (90) _______ at ease."
+    }
+   ]
+  },
+  {
+   "title": "PART FOUR: WRITING",
+   "parts": [
+    {
+     "type": "rewrite",
+     "title": "I. Complete the second sentence, beginning as shown (câu 91–98).",
+     "points": 8,
+     "items": [
+      {
+       "n": 91,
+       "q": "When he returned, there was a letter waiting for him.",
+       "word": "",
+       "frame": "On his ___",
+       "answers": [
+        "return, there was a letter waiting for him",
+        "return, he found a letter waiting for him",
+        "return, a letter was waiting for him",
+        "returning, there was a letter waiting for him",
+        "returning, he found a letter waiting for him"
+       ],
+       "explain": "On his return = khi anh ấy trở về."
+      },
+      {
+       "n": 92,
+       "q": "You should try harder in your construction project.",
+       "word": "",
+       "frame": "You should put ___",
+       "answers": [
+        "more effort into your construction project",
+        "in more effort on your construction project",
+        "more effort into the construction project",
+        "your back into your construction project"
+       ],
+       "explain": "put effort into sth = dồn công sức vào."
+      },
+      {
+       "n": 93,
+       "q": "They are employing drastic measures to prevent violent crime.",
+       "word": "",
+       "frame": "With a view ___",
+       "answers": [
+        "to preventing violent crime, they are employing drastic measures",
+        "to preventing violent crime, drastic measures are being employed",
+        "to preventing violent crime, they are taking drastic measures"
+       ],
+       "explain": "With a view to + V-ing = nhằm mục đích."
+      },
+      {
+       "n": 94,
+       "q": "There is no chance that he will win against such an experienced player.",
+       "word": "",
+       "frame": "He doesn't stand ___",
+       "answers": [
+        "a chance of winning against such an experienced player",
+        "any chance of winning against such an experienced player",
+        "a chance of beating such an experienced player",
+        "a chance against such an experienced player"
+       ],
+       "explain": "not stand a chance of V-ing = không có cơ hội."
+      },
+      {
+       "n": 95,
+       "q": "We haven't decided what action to take to minimize pollution from cars.",
+       "word": "",
+       "frame": "We have yet ___",
+       "answers": [
+        "to decide what action to take to minimize pollution from cars",
+        "to decide what action to take to minimise pollution from cars",
+        "to decide on what action to take to minimize pollution from cars",
+        "to decide on what action to take to minimise pollution from cars"
+       ],
+       "explain": "have yet to V = vẫn chưa."
+      },
+      {
+       "n": 96,
+       "q": "He tried his best but he couldn't get the incident out of his mind.",
+       "word": "",
+       "frame": "Try ___",
+       "answers": [
+        "as he might, he couldn't get the incident out of his mind",
+        "as he would, he couldn't get the incident out of his mind",
+        "as he might, he could not get the incident out of his mind"
+       ],
+       "explain": "Try as he might, … = dù cố gắng thế nào."
+      },
+      {
+       "n": 97,
+       "q": "You shouldn't approach the man, in any circumstances.",
+       "word": "",
+       "frame": "Under ___",
+       "answers": [
+        "no circumstances should you approach the man",
+        "no circumstances must you approach the man"
+       ],
+       "explain": "Under no circumstances + trợ động từ + S + V (đảo ngữ)."
+      },
+      {
+       "n": 98,
+       "q": "Perhaps the search for the missing men was conducted in poor weather conditions.",
+       "word": "",
+       "frame": "The search for the missing men ___",
+       "answers": [
+        "may have been conducted in poor weather conditions",
+        "might have been conducted in poor weather conditions",
+        "could have been conducted in poor weather conditions"
+       ],
+       "explain": "Phỏng đoán quá khứ: may have been + V3."
+      }
+     ]
+    },
+    {
+     "type": "rewrite",
+     "title": "II. Complete the second sentence using the word in capital (≤ 7 words) (câu 99–105).",
+     "points": 7,
+     "items": [
+      {
+       "n": 99,
+       "q": "The fee they are offering has nothing to do with the amount of work involved.",
+       "word": "RELATION",
+       "frame": "The fee ___ the amount of work involved.",
+       "answers": [
+        "bears no relation to",
+        "bears no relation whatsoever to",
+        "has no relation to",
+        "is in no relation to"
+       ],
+       "explain": "bear no relation to = không liên quan gì đến."
+      },
+      {
+       "n": 100,
+       "q": "The company had huge debts and was about to collapse.",
+       "word": "BRINK",
+       "frame": "The company had huge debts and ___",
+       "answers": [
+        "was on the brink of collapse",
+        "was on the brink of collapsing",
+        "was on the brink of going bankrupt"
+       ],
+       "explain": "be on the brink of + N/V-ing = bên bờ vực."
+      },
+      {
+       "n": 101,
+       "q": "Her lawyers have advised her not to say anything to the newspapers.",
+       "word": "AGAINST",
+       "frame": "Her lawyers ___ anything to the newspapers.",
+       "answers": [
+        "have advised her against saying",
+        "advised her against saying",
+        "have advised her against telling"
+       ],
+       "explain": "advise sb against V-ing = khuyên ai không nên làm gì."
+      },
+      {
+       "n": 102,
+       "q": "The hotel offers free breakfast and evening cocktails.",
+       "word": "HOUSE",
+       "frame": "The hotel offers ___",
+       "answers": [
+        "free breakfast and evening cocktails on the house",
+        "breakfast and evening cocktails on the house"
+       ],
+       "explain": "on the house = miễn phí (do nhà hàng/khách sạn đãi)."
+      },
+      {
+       "n": 103,
+       "q": "The school would have faced closure but for money from local businesses.",
+       "word": "SAVED",
+       "frame": "Money ___ closure.",
+       "answers": [
+        "from local businesses saved the school from",
+        "from local businesses saved the school from facing",
+        "from local businesses has saved the school from"
+       ],
+       "explain": "save sb/sth from N = cứu ai khỏi …"
+      },
+      {
+       "n": 104,
+       "q": "Because there remain several questions still to be answered, a meeting has been scheduled for next Monday.",
+       "word": "REMAINING",
+       "frame": "There ___, a meeting has been scheduled for next Monday.",
+       "answers": [
+        "are several questions remaining to be answered",
+        "are several remaining questions to be answered",
+        "are several questions remaining",
+        "are several remaining questions",
+        "being several questions remaining to be answered",
+        "being several remaining questions"
+       ],
+       "explain": "There are + N + remaining (to be answered)."
+      },
+      {
+       "n": 105,
+       "q": "I was the one before the last competitor in the race.",
+       "word": "SECOND",
+       "frame": "I came ___ in the race.",
+       "answers": [
+        "second to last",
+        "second from last",
+        "second last"
+       ],
+       "explain": "second to last / second from last = áp chót."
+      }
+     ]
+    },
+    {
+     "type": "essay",
+     "title": "III. Essay writing (200–250 words)",
+     "points": 10,
+     "items": [],
+     "graded": false,
+     "prompt": "Some individuals believe that teenagers are suffering from more pressures than previous generations. To what extent do you agree or disagree with this statement? Write an essay of about 200-250 words to express your opinion.",
+     "guide": "Mở bài: nêu quan điểm (VD: đồng ý phần lớn – thanh thiếu niên ngày nay chịu nhiều áp lực hơn, dù dạng áp lực khác). Thân bài 1: áp lực học tập, thi cử cạnh tranh gay gắt; kỳ vọng của cha mẹ; định hướng nghề nghiệp sớm. Thân bài 2: mạng xã hội – so sánh bản thân, hình ảnh hoàn hảo, bắt nạt trực tuyến; thông tin quá tải. Nhượng bộ: thế hệ trước khó khăn vật chất (chiến tranh, nghèo đói), nay đời sống đầy đủ hơn. Kết bài: khẳng định quan điểm, đề xuất gia đình – nhà trường hỗ trợ sức khỏe tinh thần.",
+     "words": 230
+    }
+   ]
+  }
+ ]
+}

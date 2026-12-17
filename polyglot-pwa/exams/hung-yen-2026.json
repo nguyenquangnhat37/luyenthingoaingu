@@ -1,0 +1,814 @@
+{
+ "id": "hung-yen-2026",
+ "title": "Chuyên Anh Hưng Yên 2026–2027",
+ "school": "THPT chuyên Hưng Yên",
+ "province": "Hưng Yên",
+ "year": 2026,
+ "date": "",
+ "minutes": 150,
+ "source": "Đề Chuyên Anh Hưng Yên 2026.txt",
+ "sections": [
+  {
+   "title": "SECTION I. LISTENING",
+   "parts": [
+    {
+     "type": "listening",
+     "title": "Part 1–4. Listening (Q1–25)",
+     "points": 2.5,
+     "items": [],
+     "graded": false,
+     "range": [
+      1,
+      25
+     ],
+     "note": "Không có file nghe đi kèm đề nên phần này không chấm tự động."
+    }
+   ]
+  },
+  {
+   "title": "SECTION II. VOCABULARY AND GRAMMAR",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Part 1. Choose the best word or phrase.",
+     "points": 1.0,
+     "items": [
+      {
+       "n": 26,
+       "q": "We all have to follow the rules - none of us is ______ the law.",
+       "options": [
+        "beyond",
+        "over",
+        "above",
+        "onto"
+       ],
+       "answer": 2,
+       "explain": "be above the law = đứng trên pháp luật."
+      },
+      {
+       "n": 27,
+       "q": "The defendant answered every question from the judge ______ he had no prior knowledge of the incident whatsoever.",
+       "options": [
+        "in that",
+        "as if",
+        "as such",
+        "in case"
+       ],
+       "answer": 1,
+       "explain": "as if = như thể (anh ta không hề biết gì về vụ việc)."
+      },
+      {
+       "n": 28,
+       "q": "By the time I reached the station, the last train had already departed. I ______ in such a panic after all.",
+       "options": [
+        "didn’t need to leave",
+        "mustn’t have left",
+        "couldn’t have left",
+        "needn’t have left"
+       ],
+       "answer": 3,
+       "explain": "needn't have + V3 = lẽ ra không cần làm (nhưng đã làm): đằng nào tàu cũng đã chạy."
+      },
+      {
+       "n": 29,
+       "q": "Widely regarded as one of the most innovative architects of the twentieth century, ______.",
+       "options": [
+        "critics have long admired the buildings of Le Corbusier",
+        "it was Le Corbusier’s buildings that inspired a whole generation",
+        "Le Corbusier’s influence can still be felt in modern urban design",
+        "Le Corbusier left an indelible mark on the history of architecture"
+       ],
+       "answer": 3,
+       "explain": "Cụm phân từ đầu câu phải cùng chủ ngữ với mệnh đề chính → chủ ngữ là Le Corbusier (D). C sai vì chủ ngữ là \"influence\"."
+      },
+      {
+       "n": 30,
+       "q": "After the scandal broke, the politician’s reputation was so ______ damaged that even his closest allies began to distance themselves from him.",
+       "options": [
+        "inadvertently",
+        "irreparably",
+        "inherently",
+        "intrusively"
+       ],
+       "answer": 1,
+       "explain": "irreparably damaged = bị tổn hại không thể cứu vãn."
+      },
+      {
+       "n": 31,
+       "q": "The ethics committee has demanded that all submitted research data ______ by an independent body before publication.",
+       "options": [
+        "has been verified",
+        "is verified",
+        "be verified",
+        "was verified"
+       ],
+       "answer": 2,
+       "explain": "demand that + S + V(nguyên mẫu) → be verified (giả định cách, bị động)."
+      },
+      {
+       "n": 32,
+       "q": "She always intended to start meditating but never ______ it because of her daily commitments.",
+       "options": [
+        "went in for",
+        "got round to",
+        "came down with",
+        "looked out for"
+       ],
+       "answer": 1,
+       "explain": "get round to sth = rốt cuộc cũng thu xếp được để làm việc gì."
+      },
+      {
+       "n": 33,
+       "q": "The witness’s testimony provided ______ proof of the suspect’s involvement in the international smuggling ring.",
+       "options": [
+        "thick",
+        "heavy",
+        "stiff",
+        "concrete"
+       ],
+       "answer": 3,
+       "explain": "concrete proof = bằng chứng xác thực."
+      },
+      {
+       "n": 34,
+       "q": "Her speech about the importance of family really ______ with the audience, moving many to tears.",
+       "options": [
+        "hit the nail",
+        "struck a chord",
+        "beat the clock",
+        "rang a bell"
+       ],
+       "answer": 1,
+       "explain": "strike a chord with sb = chạm đến cảm xúc của ai."
+      },
+      {
+       "n": 35,
+       "q": "Anna: “I didn’t expect the exam to be that difficult.” Ben: “______”",
+       "options": [
+        "I couldn’t care less. I tried my best.",
+        "Tell me about it. I barely finished on time.",
+        "Why are you always complaining?",
+        "No problem, I can help you next time."
+       ],
+       "answer": 1,
+       "explain": "\"Tell me about it\" = Tôi cũng thấy y như vậy (đồng cảm)."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "title": "Part 2. Give the correct form of the capital words.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 36,
+       "answers": [
+        "involuntarily"
+       ],
+       "explain": "Trạng từ bổ nghĩa cho \"absent\"; vắng mặt do bệnh, ngoài ý muốn → involuntarily.",
+       "base": "VOLUNTARY"
+      },
+      {
+       "n": 37,
+       "answers": [
+        "constriction"
+       ],
+       "explain": "significant + danh từ: constriction = sự co thắt.",
+       "base": "CONSTRICT"
+      },
+      {
+       "n": 38,
+       "answers": [
+        "resilient"
+       ],
+       "explain": "remain + tính từ: resilient = kiên cường.",
+       "base": "RESILIENCE"
+      },
+      {
+       "n": 39,
+       "answers": [
+        "triumphant"
+       ],
+       "explain": "be + tính từ: triumphant = thắng lợi vang dội.",
+       "base": "TRIUMPH"
+      },
+      {
+       "n": 40,
+       "answers": [
+        "comeback"
+       ],
+       "explain": "her + danh từ: comeback = sự trở lại.",
+       "base": "COME"
+      }
+     ],
+     "passage": "Celine Dion, the world-renowned Canadian singer, has officially announced her return to the stage for a series of concerts in Paris. This news comes after the star has been (36. VOLUNTARY) __________ absent from the stage since 2022 due to a rare neurological disorder known as stiff person syndrome. This condition causes muscle spasms and significant (37. CONSTRICT) __________ on her vocal cords, which had previously made singing nearly impossible. Despite these immense physical challenges, Dion has remained (38. RESILIENCE) __________, expressing her excitement to perform once again. Her deep connection to Paris is well-documented, as she has often described the city as a source of blissful and optimistic perspective. Her recent performance at the Paris Olympics was (39. TRIUMPH) __________, as critics praised the emotional depth of her voice, proving that she has truly “nailed the landing” of her (40. COME) __________."
+    },
+    {
+     "type": "errors",
+     "title": "Part 3. Identify the 5 mistakes and correct them.",
+     "points": 0.5,
+     "items": [],
+     "first": 41,
+     "count": 5,
+     "unit": "Câu",
+     "fixed": false,
+     "lines": [
+      {
+       "no": 1,
+       "text": "Those who sleep less than six hours a night run the risk of disturbing their biological clock."
+      },
+      {
+       "no": 2,
+       "text": "This disruption affects the normal behaviour of genes necessity for good health, including those associated with stress and immunity."
+      },
+      {
+       "no": 3,
+       "text": "Scientific tests conducted recently have revealed changes in more than 700 genes, many of them play a crucial role in regulating bodily functions."
+      },
+      {
+       "no": 4,
+       "text": "Every mechanism that are altered could contribute to a wide range of ailments, such as heart disease and obesity."
+      },
+      {
+       "no": 5,
+       "text": "Sleep loss also has an effect on genes that regulate the body clock, making it more difficult for them to maintain stable patterns."
+      },
+      {
+       "no": 6,
+       "text": "This implies that poor sleep patterns might trigger a vicious circle in which disruption becomes increasingly severe, making it harder to reserve."
+      },
+      {
+       "no": 7,
+       "text": "Although many genes are undoubtedly disrupted, researchers cannot determine whether these changes are temporary or to pose a threat to long-term health."
+      },
+      {
+       "no": 8,
+       "text": "It is essential to maintain a consistent sleep schedule to ensure the body functions optimally."
+      }
+     ],
+     "key": [
+      {
+       "line": 2,
+       "wrong": "necessity",
+       "right": "necessary"
+      },
+      {
+       "line": 3,
+       "wrong": "play",
+       "right": "playing"
+      },
+      {
+       "line": 4,
+       "wrong": "are",
+       "right": "is"
+      },
+      {
+       "line": 6,
+       "wrong": "reserve",
+       "right": "reverse"
+      },
+      {
+       "line": 7,
+       "wrong": "to pose",
+       "right": "pose"
+      },
+      {
+       "line": 3,
+       "wrong": "play",
+       "right": "which play"
+      }
+     ],
+     "explain": {
+      "necessary": "genes (which are) necessary for good health – cần tính từ.",
+      "playing": "many of them playing a crucial role (rút gọn mệnh đề) – hoặc many of which play.",
+      "is": "Every mechanism + động từ số ít.",
+      "reverse": "harder to reverse = khó đảo ngược (reserve = đặt trước – sai nghĩa).",
+      "pose": "whether these changes are temporary or pose a threat – song song hai động từ chia thì.",
+      "which play": "many of which play a crucial role (cũng chấp nhận)."
+     },
+     "instr": "Ví dụ: Sentence 0: vital → vitally"
+    }
+   ]
+  },
+  {
+   "title": "SECTION III. READING",
+   "parts": [
+    {
+     "type": "gap",
+     "title": "Part 1. Fill in each blank with ONE suitable word.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 46,
+       "answers": [
+        "why"
+       ],
+       "explain": "This is why = Đây là lý do vì sao."
+      },
+      {
+       "n": 47,
+       "answers": [
+        "with"
+       ],
+       "explain": "associate A with B = gắn A với B."
+      },
+      {
+       "n": 48,
+       "answers": [
+        "sense",
+        "feeling"
+       ],
+       "explain": "a sense of urgency = cảm giác cấp bách."
+      },
+      {
+       "n": 49,
+       "answers": [
+        "missing"
+       ],
+       "explain": "avoid + V-ing; miss out = bỏ lỡ."
+      },
+      {
+       "n": 50,
+       "answers": [
+        "loyalty"
+       ],
+       "explain": "brand loyalty = lòng trung thành với thương hiệu."
+      }
+     ],
+     "passage": "What Advertisers Want From You\n\nAdvertisers use clever psychology to build long-term relationships with consumers. Their goal is to persuade you to feel a certain way about their brand using several powerful tools. First, they seek your trust. This is (46) __________ tech companies use minimalist designs and banks use the color blue to signal security. If you trust a brand, you are more likely to become a repeat customer. Next, they aim for an emotional connection. By featuring happy families or inspiring stories, brands like Coca-Cola associate their products (47) __________ happiness and love. They want you to buy their product to recapture those positive emotions. Finally, advertisers create a (48) __________ of urgency. Phrases like “Limited time only!” pressure consumers to make quick decisions to avoid (49) __________ out. By influencing your perception, advertisers build brand (50) __________ so that you will return to buy a product again and again. They aren’t just selling a product; they are selling an idea and a promise. Next time you see an advert, ask yourself: what feeling are they trying to sell me?"
+    },
+    {
+     "type": "mcq",
+     "title": "Part 2. Choose the best answer to fill in each blank.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 51,
+       "q": "",
+       "options": [
+        "struggle",
+        "manage",
+        "remember",
+        "promise"
+       ],
+       "answer": 0,
+       "explain": "struggle to recall = vật lộn mãi mới nhớ ra."
+      },
+      {
+       "n": 52,
+       "q": "",
+       "options": [
+        "helping to increase the capacity of our brains",
+        "giving us access to limited online knowledge",
+        "storing useful information outside our brains",
+        "encouraging dependence on modern technology"
+       ],
+       "answer": 2,
+       "explain": "Máy tính, điện thoại là \"ổ cứng ngoài\" → lưu thông tin bên ngoài bộ não."
+      },
+      {
+       "n": 53,
+       "q": "",
+       "options": [
+        "wisdom",
+        "detail",
+        "culture",
+        "message"
+       ],
+       "answer": 0,
+       "explain": "wisdom contained in them … access to IT (danh từ không đếm được, số ít)."
+      },
+      {
+       "n": 54,
+       "q": "",
+       "options": [
+        "whose expertise was only appreciated by the general public",
+        "whose intellectual achievements were widely admired across Europe",
+        "who could recite by heart whole tracts of religious or philosophical works",
+        "who depended largely on their relationship for their reputation"
+       ],
+       "answer": 2,
+       "explain": "Họ trở thành \"thư viện di động\" → thuộc lòng cả những tác phẩm dài."
+      },
+      {
+       "n": 55,
+       "q": "",
+       "options": [
+        "deliberately ignoring factual information",
+        "becoming distracted by digital media",
+        "putting value on quality over quantity",
+        "developing increasingly shorter attention spans"
+       ],
+       "answer": 2,
+       "explain": "Đọc kỹ thay vì đọc nhiều → coi trọng chất lượng hơn số lượng."
+      }
+     ],
+     "passage": "Although our memory has to cope with an enormous amount of information, we often criticise it for letting us down when we (51) __________ to recall names, passwords or appropriate quotations at crucial moments. We tend to assume that others are naturally more gifted, with above-average memories. In reality, however, everyone has similar potential, and the difference lies in how effectively individuals train and use their memory. The reason we are out of the habit is partly to do with technology. Today’s computers and digital devices serve as our external hard drives, (52) __________. Our phones keep our to-do lists and alert us of upcoming appointments, while our computers store any number of pertinent facts that can be retrieved at the touch of a key.\n\nSix hundred years ago, a trained memory was not just a handy tool; it was a pre-requisite for a cultured mind. Since books were thin on the ground, memorizing the (53) __________ contained in them was the only way to maintain access to it. It was not uncommon to find learned scholars (54) __________. Such people became walking libraries albeit libraries with a fairly limited stock. They were able to do this because they read intensively rather than extensively, (55) __________."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 3. Read the passage and choose the best answer.",
+     "points": 1.0,
+     "items": [
+      {
+       "n": 56,
+       "q": "According to paragraph 1, what causes FOMO in the digital age?",
+       "options": [
+        "The inability of individuals to perceive the reality of social status",
+        "The deliberate design of platforms to exploit social belonging",
+        "The actual loss of social benefits when one chooses to disconnect",
+        "The human preference for physical interactions over digital ones"
+       ],
+       "answer": 1,
+       "explain": "Nền tảng được thiết kế để phô bày thành công và che giấu khó khăn → khai thác nhu cầu được thuộc về."
+      },
+      {
+       "n": 57,
+       "q": "The word crystallized in paragraph 1 is CLOSEST in meaning to ______.",
+       "options": [
+        "focused completely",
+        "identified clearly",
+        "simplified significantly",
+        "obscured gradually"
+       ],
+       "answer": 1,
+       "explain": "crystallized = trở nên rõ ràng, được định hình rõ."
+      },
+      {
+       "n": 58,
+       "q": "What does green-FOMO in paragraph 2 primarily illustrate?",
+       "options": [
+        "A condition caused by overexposure to nature-themed content online",
+        "A strategy using environmental guilt to drive consumer behavior",
+        "A corporate initiative holding employees accountable for sustainability",
+        "A reward system for environmentally responsible purchasing"
+       ],
+       "answer": 1,
+       "explain": "green-FOMO: thông điệp bền vững khiến người tiêu dùng thấy \"thiếu đạo đức\" nếu không theo kịp → dùng cảm giác tội lỗi về môi trường để thúc đẩy mua sắm."
+      },
+      {
+       "n": 59,
+       "q": "Which best summarizes the argument in paragraph 2?",
+       "options": [
+        "Marketing blurs the line between genuine recommendations and paid promotions through influencers.",
+        "Green-FOMO reframes sustainability as a moral standard overriding personal failure.",
+        "Influencers reconcile genuine lifestyle choices with sustainability obligations.",
+        "Marketing uses social anxiety and ethical pressure to sustain consumer engagement."
+       ],
+       "answer": 3,
+       "explain": "Đoạn 2: marketing khai thác cả lo âu xã hội (influencer) lẫn áp lực đạo đức (green-FOMO)."
+      },
+      {
+       "n": 60,
+       "q": "How does the modern consumption model maintain momentum?",
+       "options": [
+        "Purchases relieve feelings of personal ethical inadequacy.",
+        "Influencers promote authentic lifestyles for self-improvement.",
+        "Consumers recognize manipulative social proofing strategies.",
+        "Buying products resolves permanent concerns about sustainability."
+       ],
+       "answer": 0,
+       "explain": "Người tiêu dùng mua để xoa dịu cảm giác \"thiếu đạo đức\" → vòng tiêu dùng được duy trì."
+      },
+      {
+       "n": 61,
+       "q": "What challenge limits adopting JOMO?",
+       "options": [
+        "It focuses on maximizing external engagement.",
+        "It requires a broader shift in people’s mindset.",
+        "It encourages rejecting all productive activities.",
+        "It depends mainly on individual willpower."
+       ],
+       "answer": 1,
+       "explain": "\"not simply a matter of personal resolve; it demands … a broader rethinking\" → cần thay đổi tư duy rộng hơn."
+      },
+      {
+       "n": 62,
+       "q": "The phrase This trend refers to ______.",
+       "options": [
+        "workplace integration",
+        "cognitive fragmentation",
+        "digital tools",
+        "constant availability"
+       ],
+       "answer": 3,
+       "explain": "\"This trend\" = văn hóa \"luôn sẵn sàng liên lạc\" (constant availability)."
+      },
+      {
+       "n": 63,
+       "q": "What does the author imply about deep work in paragraph 3?",
+       "options": [
+        "It is sustained cognitive effort eroded by constant connectivity.",
+        "It is a management system rewarding rapid-response behavior.",
+        "It is a benchmark successfully enabled by digital infrastructure.",
+        "It is the shallow communication style preferred by modern organizations."
+       ],
+       "answer": 0,
+       "explain": "Kết nối liên tục khiến tư duy sâu, bền bỉ ngày càng khó."
+      },
+      {
+       "n": 64,
+       "q": "Which of the following can be inferred from the passage?",
+       "options": [
+        "The attention economy is designed to support individuals reclaiming cognitive sovereignty.",
+        "Achieving JOMO depends mainly on personal self-discipline.",
+        "Digital tools meant to boost productivity may actually undermine it.",
+        "Ethical consumption trends have successfully eliminated FOMO-related anxiety."
+       ],
+       "answer": 2,
+       "explain": "Công cụ số dùng để tăng hiệu quả lại vô tình làm khó làm việc sâu → C."
+      },
+      {
+       "n": 65,
+       "q": "Which of the following best serves as the main idea for the entire passage?",
+       "options": [
+        "How workplaces use FOMO and JOMO to maintain productivity",
+        "How digital structures exploit FOMO and the emergence of JOMO",
+        "How influencers promoting JOMO resolve anxiety caused by social proofing",
+        "How FOMO reshaped marketing by enabling influencers to exploit consumers"
+       ],
+       "answer": 1,
+       "explain": "Bài nói về việc cấu trúc số khai thác FOMO và sự xuất hiện của JOMO."
+      }
+     ],
+     "passage": "The Fear of Missing Out (FOMO), once a minor psychological observation, has now been crystallized as a key force driving the digital economy. At its heart, FOMO is not simply a personal anxiety but a predictable outcome of what might be called “algorithmic sociality”. Digital platforms are built to showcase success and idealized lives while concealing everyday struggles, producing a distorted picture of reality. Within this environment, stepping back from constant participation is treated as a kind of social irrelevance, and the imagined cost of logging off feels far greater than any genuine benefit of simply being present - a reversal of priorities that is increasingly accepted without question.\n\nModern marketing has skillfully taken advantage of this weakness, moving well beyond traditional advertising into subtler forms of “social proofing.” Influencers, who serve as the primary messengers, routinely blur the line between authentic personal choices and paid promotions, making a “missed opportunity” feel like a personal shortcoming rather than a commercial manipulation. The growing phenomenon of “green-FOMO” adds another layer, with sustainability messaging making consumers feel morally inadequate if they fail to keep up with the latest eco-conscious trends.\n\nThe consequences for how organizations are run are just as notable. The modern workplace, now deeply embedded with digital communication tools to enhance efficiency, has unintentionally built a culture of “constant availability”. This trend pulls workers in too many directions at once, making sustained, deep thinking increasingly difficult. Managers find themselves caught in a contradiction: they expect high-quality output while operating in environments that reward quick, surface-level responses. The result is a workforce that is perpetually connected yet progressively cut off from genuinely meaningful deep work.\n\nIn response, the idea of JOMO - the Joy of Missing Out - has gained traction as a way of reclaiming control over one’s own attention and inner life. Where FOMO looks outward with envy, JOMO turns inward, valuing the quality of personal experience over the volume of external engagement. That said, embracing JOMO is not simply a matter of personal resolve; it demands a deliberate withdrawal from the attention-driven systems that surround us, and a broader rethinking of how society values rest in a culture that equates ceaseless activity with professional and social worth."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 4. Choose the correct sentences (A–E) to fill in the gaps.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 66,
+       "q": "",
+       "options": [
+        "Consequently, millions of tons of textile waste end up in landfills annually.",
+        "This not only harms aquatic life but also adversely affects people who depend on these water sources for daily life.",
+        "Environmentalists argue that the true price of cheap clothing is paid by the planet.",
+        "If these efforts continue, the fashion industry may eventually become less damaging to the environment.",
+        "Furthermore, washing synthetic clothes releases tiny plastic particles into oceans around the world."
+       ],
+       "answer": 2,
+       "explain": "Sau \"creates serious environmental problems\" → cái giá thật của quần áo rẻ do hành tinh gánh."
+      },
+      {
+       "n": 67,
+       "q": "",
+       "options": [
+        "Consequently, millions of tons of textile waste end up in landfills annually.",
+        "This not only harms aquatic life but also adversely affects people who depend on these water sources for daily life.",
+        "Environmentalists argue that the true price of cheap clothing is paid by the planet.",
+        "If these efforts continue, the fashion industry may eventually become less damaging to the environment.",
+        "Furthermore, washing synthetic clothes releases tiny plastic particles into oceans around the world."
+       ],
+       "answer": 4,
+       "explain": "Đoạn về sợi tổng hợp → Furthermore, giặt đồ tổng hợp thải vi nhựa ra đại dương."
+      },
+      {
+       "n": 68,
+       "q": "",
+       "options": [
+        "Consequently, millions of tons of textile waste end up in landfills annually.",
+        "This not only harms aquatic life but also adversely affects people who depend on these water sources for daily life.",
+        "Environmentalists argue that the true price of cheap clothing is paid by the planet.",
+        "If these efforts continue, the fashion industry may eventually become less damaging to the environment.",
+        "Furthermore, washing synthetic clothes releases tiny plastic particles into oceans around the world."
+       ],
+       "answer": 1,
+       "explain": "Đoạn về ô nhiễm nước → hại sinh vật thủy sinh và người dùng nguồn nước."
+      },
+      {
+       "n": 69,
+       "q": "",
+       "options": [
+        "Consequently, millions of tons of textile waste end up in landfills annually.",
+        "This not only harms aquatic life but also adversely affects people who depend on these water sources for daily life.",
+        "Environmentalists argue that the true price of cheap clothing is paid by the planet.",
+        "If these efforts continue, the fashion industry may eventually become less damaging to the environment.",
+        "Furthermore, washing synthetic clothes releases tiny plastic particles into oceans around the world."
+       ],
+       "answer": 0,
+       "explain": "Quần áo bị vứt bỏ nhiều → Consequently, hàng triệu tấn rác dệt may ra bãi rác."
+      },
+      {
+       "n": 70,
+       "q": "",
+       "options": [
+        "Consequently, millions of tons of textile waste end up in landfills annually.",
+        "This not only harms aquatic life but also adversely affects people who depend on these water sources for daily life.",
+        "Environmentalists argue that the true price of cheap clothing is paid by the planet.",
+        "If these efforts continue, the fashion industry may eventually become less damaging to the environment.",
+        "Furthermore, washing synthetic clothes releases tiny plastic particles into oceans around the world."
+       ],
+       "answer": 3,
+       "explain": "Đoạn kết về tín hiệu tích cực → If these efforts continue …"
+      }
+     ],
+     "passage": "The Hidden Cost of Fast Fashion\n\nIn recent years, fast fashion has become increasingly popular among teenagers and young adults. Clothes are produced rapidly, sold cheaply, and replaced almost immediately by new trends. While this business model allows consumers to buy fashionable items at affordable prices, it also creates serious environmental problems. (66) __________.\n\nThe fashion industry is currently responsible for a significant amount of global carbon emissions. Factories consume enormous quantities of energy, especially in countries where electricity is generated mainly from coal. In addition, synthetic materials such as polyester are made from fossil fuels and can take hundreds of years to decompose. (67) __________.\n\nThere are also other concerns related to water pollution. Textile factories often release untreated chemicals into rivers and lakes, damaging ecosystems and threatening human health. In some developing countries, local communities no longer have access to clean water because nearby factories have contaminated their supplies. (68) __________.\n\nConsumers also play an important role in this issue. Many people buy clothes not because they truly need them, but because social media constantly encourages them to follow the latest trends. As a result, huge amounts of clothing are thrown away each year, even when they are still wearable. (69) __________.\n\nHowever, there are signs of positive change. Some fashion companies have started using recycled fabrics and more sustainable production methods. Meanwhile, consumers are gradually becoming more aware of the environmental consequences of their choices. Buying fewer clothes, reusing old items, and supporting ethical brands can all make a difference. (70) __________.",
+     "shared": true
+    },
+    {
+     "type": "mcq",
+     "title": "Part 5. Choose the most suitable heading for each paragraph.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 71,
+       "q": "Paragraph B",
+       "options": [
+        "Other experiments following Calhoun’s experiment offering a clearer indication",
+        "The effects of crowding on people in the social scope",
+        "Extreme psychological reaction to crowding",
+        "Problems that result in crowding",
+        "Responsibility does not work",
+        "What causes the upset feel of crowding",
+        "Definitions of crowding and density",
+        "Nature and results of Calhoun’s experiment"
+       ],
+       "answer": 6,
+       "explain": "Đoạn B phân biệt density và crowding → định nghĩa."
+      },
+      {
+       "n": 72,
+       "q": "Paragraph C",
+       "options": [
+        "Other experiments following Calhoun’s experiment offering a clearer indication",
+        "The effects of crowding on people in the social scope",
+        "Extreme psychological reaction to crowding",
+        "Problems that result in crowding",
+        "Responsibility does not work",
+        "What causes the upset feel of crowding",
+        "Definitions of crowding and density",
+        "Nature and results of Calhoun’s experiment"
+       ],
+       "answer": 7,
+       "explain": "Đoạn C mô tả thí nghiệm của Calhoun và kết quả."
+      },
+      {
+       "n": 73,
+       "q": "Paragraph D",
+       "options": [
+        "Other experiments following Calhoun’s experiment offering a clearer indication",
+        "The effects of crowding on people in the social scope",
+        "Extreme psychological reaction to crowding",
+        "Problems that result in crowding",
+        "Responsibility does not work",
+        "What causes the upset feel of crowding",
+        "Definitions of crowding and density",
+        "Nature and results of Calhoun’s experiment"
+       ],
+       "answer": 0,
+       "explain": "Đoạn D: các nghiên cứu tiếp theo trên người cho thấy rõ hơn (social density)."
+      },
+      {
+       "n": 74,
+       "q": "Paragraph E",
+       "options": [
+        "Other experiments following Calhoun’s experiment offering a clearer indication",
+        "The effects of crowding on people in the social scope",
+        "Extreme psychological reaction to crowding",
+        "Problems that result in crowding",
+        "Responsibility does not work",
+        "What causes the upset feel of crowding",
+        "Definitions of crowding and density",
+        "Nature and results of Calhoun’s experiment"
+       ],
+       "answer": 5,
+       "explain": "Đoạn E: lý do đông đúc khiến ta khó chịu (quá tải kích thích, thiếu riêng tư)."
+      },
+      {
+       "n": 75,
+       "q": "Paragraph F",
+       "options": [
+        "Other experiments following Calhoun’s experiment offering a clearer indication",
+        "The effects of crowding on people in the social scope",
+        "Extreme psychological reaction to crowding",
+        "Problems that result in crowding",
+        "Responsibility does not work",
+        "What causes the upset feel of crowding",
+        "Definitions of crowding and density",
+        "Nature and results of Calhoun’s experiment"
+       ],
+       "answer": 1,
+       "explain": "Đoạn F: nghiên cứu thực địa về tác động của mật độ xã hội lên con người."
+      }
+     ],
+     "passage": "A. Of the great myriad of problems which man and the world face today, there are three significant trends which stand above all others in importance: the unprecedented population growth throughout the world - a net increase of 1,400,000 people per week - and all of its associations and consequences; the increasing urbanization of these people, so that more and more of them are rushing into cities and urban areas of the world; and the tremendous explosion of communication and social contact throughout the world, so that every part of the world is now aware of every other part. All of these trends are producing increased crowding and the perception of crowding.\n\nB. It is important to emphasize at the outset that crowding and density are not necessarily the same. Density is the number of individuals per unit area or unit space. It is a simple physical measurement. Crowding is a product of density, communication, contact, and activity. It implies a pressure, a force, and a psychological reaction. It may occur at widely different densities. The frontiersman may have felt crowded when someone built a homestead a mile away. The suburbanite may feel relatively uncrowded in a small house on a half-acre lot if it is surrounded by trees, bushes, and a hedgerow, even though he lives under much higher physical density than did the frontiersman. Hence, crowding is very much a psychological and ecological phenomenon and not just a physical condition.\n\nC. A classic crowding study was done by Calhoun (1962), who put rats into a physical environment designed to accommodate 50 rats and provided enough food, water, and nesting materials for the number of rats in the environment. The rat population peaked at 80, providing a look at cramped living conditions. Although the rats experienced no resource limitations other than space restriction, a number of negative conditions developed: the two most dominant males took harems of several female rats and occupied more than their share of space, leaving other rats even more crowded; many females stopped building nests and abandoned their infant rats; the pregnancy rate declined; infant and adult mortality rates increased; more aggressive and physical attacks occurred; sexual variation increased, including hypersexuality, inhibited sexuality, homosexuality, and bisexuality.\n\nD. Calhoun’s results have led to other research on crowding’s effect on human beings, and these research findings have suggested that high density is not the single cause of negative effects on humans. When crowding is defined only in terms of spatial density (the amount of space per person), the effects of crowding are variable. However, if crowding is defined in terms of social density, or the number of people who must interact, then crowding better predicts negative psychological and physical effects.\n\nE. There are several reasons why crowding makes us feel uncomfortable. One reason is related to stimulus overload - there are just too many stimuli competing for our attention. We cannot notice or respond to all of them. This feeling is typical of the harried mother, who has several children competing for her attention, while she is on the phone and the doorbell is ringing. This leaves her feeling confused, fatigued and yearning to withdraw from the situation. There are strong feelings of a lack of privacy - being unable to pay attention to what you want without being repeatedly interrupted or observed by others.\n\nF. Field studies done in a variety of settings illustrate that social density is associated with negative effects on human beings. In prison studies, males generally became more aggressive with increases in density. In male prison, inmates living in conditions of higher densities were more likely to suffer from the fight. Males rated themselves as more aggressive in small rooms (a situation of high spatial density), whilst the females rated themselves as more aggressive in large rooms (Stokols et al., 1973). These differences relate to the different personal space requirements of the genders. Besides, Baum and Greenberg found that high density leads to decreased attraction, both physical attraction and liking towards others and it appears to have gender differences in the impact that density has on attraction levels, with males experiencing a more extreme reaction. Also, the greater the density is, the less the helping behavior. One reason why the level of helping behavior may be reduced in crowded situations links to the concept of diffusion of responsibility. The more people that are present in a situation that requires help, the less often help is given. This may be due to the fact that people diffuse responsibility among themselves with no one feeling that they ought to be the one to help.",
+     "instr": "Ví dụ: Paragraph A: iv. Có hai tiêu đề thừa.",
+     "labels": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii"
+     ],
+     "shared": true
+    }
+   ]
+  },
+  {
+   "title": "SECTION IV. WRITING",
+   "parts": [
+    {
+     "type": "rewrite",
+     "title": "Part 1. Finish each sentence so that it means the same.",
+     "points": 0.3,
+     "items": [
+      {
+       "n": 76,
+       "q": "I only understood Hamlet after seeing it on the stage.",
+       "word": "",
+       "frame": "Only after ___",
+       "answers": [
+        "seeing it on the stage did I understand Hamlet",
+        "seeing Hamlet on the stage did I understand it",
+        "seeing it on stage did I understand Hamlet",
+        "seeing Hamlet on stage did I understand it",
+        "I had seen Hamlet on the stage did I understand it",
+        "I saw Hamlet on the stage did I understand it",
+        "I had seen it on the stage did I understand Hamlet",
+        "I saw it on the stage did I understand Hamlet"
+       ],
+       "explain": "Only after + V-ing/mệnh đề + trợ động từ + S + V (đảo ngữ)."
+      },
+      {
+       "n": 77,
+       "q": "The little boy could prepare well for the presentation because his mother supported him.",
+       "word": "",
+       "frame": "Without his ___",
+       "answers": [
+        "mother's support, the little boy could not have prepared well for the presentation",
+        "mother's support, the little boy would not have been able to prepare well for the presentation",
+        "mother's support, the little boy could not prepare well for the presentation",
+        "mother supporting him, the little boy could not have prepared well for the presentation",
+        "mother's support, he could not have prepared well for the presentation"
+       ],
+       "explain": "Without + danh từ, S + could not have + V3 (điều kiện loại 3)."
+      },
+      {
+       "n": 78,
+       "q": "He worked diligently, but his efforts were not recognized by his boss.",
+       "word": "",
+       "frame": "Diligently as ___",
+       "answers": [
+        "he worked, his efforts were not recognized by his boss",
+        "he worked, his efforts were not recognised by his boss",
+        "he worked, his boss did not recognize his efforts",
+        "he worked, his boss did not recognise his efforts",
+        "he worked, his efforts went unrecognized by his boss"
+       ],
+       "explain": "Adv/Adj + as + S + V, … = Mặc dù … (nhượng bộ đảo)."
+      }
+     ]
+    },
+    {
+     "type": "rewrite",
+     "title": "Part 2. Complete the second sentence using the word given.",
+     "points": 0.2,
+     "items": [
+      {
+       "n": 79,
+       "q": "Bruce isn’t good at languages.",
+       "word": "FLAIR",
+       "frame": "Bruce ___ languages.",
+       "answers": [
+        "has no flair for",
+        "does not have a flair for",
+        "does not have any flair for",
+        "has little flair for",
+        "lacks a flair for"
+       ],
+       "explain": "have a flair for = có năng khiếu về."
+      },
+      {
+       "n": 80,
+       "q": "She needs to improve her English skills before moving to England to look for a new job.",
+       "word": "BRUSH",
+       "frame": "She needs to ___ before moving to England to look for a new job.",
+       "answers": [
+        "brush up on her English skills",
+        "brush up her English skills",
+        "brush up on her English",
+        "brush up her English"
+       ],
+       "explain": "brush up (on) sth = trau dồi lại."
+      }
+     ]
+    },
+    {
+     "type": "essay",
+     "title": "Part 3. Essay (about 250 words)",
+     "points": 2.0,
+     "items": [],
+     "graded": false,
+     "prompt": "Many young people now spend more time in the virtual world than in the real one. What problems does this trend cause? What are the solutions to it?",
+     "guide": "Mở bài: giới thiệu xu hướng giới trẻ dành nhiều thời gian cho thế giới ảo hơn đời thực. Vấn đề: (1) sức khỏe – ít vận động, mỏi mắt, mất ngủ; (2) kỹ năng giao tiếp trực tiếp kém, cô lập; (3) học tập sa sút, nghiện mạng xã hội/game, so sánh bản thân → lo âu. Giải pháp: (1) cá nhân tự đặt giới hạn thời gian dùng thiết bị, \"digital detox\"; (2) gia đình làm gương, tổ chức hoạt động chung; (3) nhà trường tăng hoạt động ngoại khóa, thể thao, CLB; dạy kỹ năng số an toàn. Kết bài: thế giới ảo hữu ích nhưng cần cân bằng với đời thực.",
+     "words": 250
+    }
+   ]
+  }
+ ]
+}

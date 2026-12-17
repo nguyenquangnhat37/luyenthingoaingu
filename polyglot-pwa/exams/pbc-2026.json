@@ -1,0 +1,1040 @@
+{
+ "id": "pbc-2026",
+ "title": "Chuyên Anh Phan Bội Châu (Nghệ An) 2026–2027",
+ "school": "THPT chuyên Phan Bội Châu",
+ "province": "Nghệ An",
+ "year": 2026,
+ "date": "",
+ "minutes": 150,
+ "source": "PBC 2026-2027.txt",
+ "sections": [
+  {
+   "title": "SECTION A: LISTENING",
+   "parts": [
+    {
+     "type": "listening",
+     "title": "Part 1–3. Listening (25 câu)",
+     "points": 25,
+     "items": [],
+     "graded": false,
+     "range": [
+      1,
+      25
+     ],
+     "note": "Không có file nghe đi kèm đề nên phần này không chấm tự động."
+    }
+   ]
+  },
+  {
+   "title": "SECTION B: LEXICO-GRAMMAR",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Part 1. Choose the best option (câu 26–35 = câu 1–10 trong đề).",
+     "points": 10,
+     "items": [
+      {
+       "n": 26,
+       "q": "It was the first time in the history of this corporation that the board of directors ______ such a generous year- end bonus to all staff members.",
+       "options": [
+        "awarded",
+        "were awarding",
+        "have awarded",
+        "had awarded"
+       ],
+       "answer": 3,
+       "explain": "It was the first time (in the past) that + S + had V3."
+      },
+      {
+       "n": 27,
+       "q": "Not until the chief accountant carefully analyzed the quarterly report ______ how serious the company’s financial deficit actually was.",
+       "options": [
+        "did she realize",
+        "she did realized",
+        "had she realized",
+        "she had realized"
+       ],
+       "answer": 0,
+       "explain": "Not until + mệnh đề + trợ động từ + S + V (đảo ngữ ở mệnh đề chính)."
+      },
+      {
+       "n": 28,
+       "q": "The fire alarm ______ accidentally in the middle of the night, waking up all the hotel guests.",
+       "options": [
+        "went out",
+        "set off",
+        "went off",
+        "came on"
+       ],
+       "answer": 2,
+       "explain": "go off = (chuông báo) reo."
+      },
+      {
+       "n": 29,
+       "q": "Despite the ______ schedule, the delegates managed to cover all the pressing issues on the agenda.",
+       "options": [
+        "exhaustive",
+        "exhausted",
+        "exhausting",
+        "exhaustion"
+       ],
+       "answer": 2,
+       "explain": "exhausting schedule = lịch trình gây kiệt sức."
+      },
+      {
+       "n": 30,
+       "q": "The athlete managed to win the gold medal ______ he was still recovering from a severe knee injury.",
+       "options": [
+        "regardless of",
+        "despite",
+        "even though",
+        "nevertheless"
+       ],
+       "answer": 2,
+       "explain": "even though + mệnh đề (despite/regardless of + danh từ)."
+      },
+      {
+       "n": 31,
+       "q": "The health department requires that all medical equipment _________ thoroughly after each surgical procedure.",
+       "options": [
+        "must be sterilized",
+        "be sterilized",
+        "is sterilized",
+        "to be sterilized"
+       ],
+       "answer": 1,
+       "explain": "require that + S + (should) be V3."
+      },
+      {
+       "n": 32,
+       "q": "We were driving along the highway when a deer jumped in front of our car entirely ______.",
+       "options": [
+        "out of bounds",
+        "out of sight",
+        "out of order",
+        "out of the blue"
+       ],
+       "answer": 3,
+       "explain": "out of the blue = bất ngờ."
+      },
+      {
+       "n": 33,
+       "q": "Choose the words CLOSEST in meaning to the underlined word: The board of directors holds a strategic meeting s̲e̲m̲i̲a̲n̲n̲u̲a̲l̲l̲y̲ to review the company’s financial progress.",
+       "options": [
+        "twice a year",
+        "once every two years",
+        "twice a month",
+        "every other month"
+       ],
+       "answer": 0,
+       "explain": "semiannually = hai lần một năm."
+      },
+      {
+       "n": 34,
+       "q": "Choose the words OPPOSITE in meaning to the underlined words: When the major project completely failed, the lead architect was d̲o̲w̲n̲ ̲i̲n̲ ̲t̲h̲e̲ ̲d̲u̲m̲p̲s̲ for weeks.",
+       "options": [
+        "utterly miserable",
+        "rather uncertain",
+        "on top of the world",
+        "under the weather"
+       ],
+       "answer": 2,
+       "explain": "down in the dumps = buồn chán ↔ on top of the world = vô cùng hạnh phúc."
+      },
+      {
+       "n": 35,
+       "q": "Choose the option from A, B, C, or D that best completes the following exchange. Tom and Mary are discussing the impact of technology. Tom: “I think artificial intelligence will completely change the way we work in the future.” Mary: “______. Most routine tasks in our office are already being automated.”",
+       "options": [
+        "I couldn’t agree less with what you just said",
+        "You took the words right out of my mouth",
+        "I think you may have a point there",
+        "I wouldn't go that far"
+       ],
+       "answer": 1,
+       "explain": "Đồng tình mạnh và đưa dẫn chứng → You took the words right out of my mouth."
+      }
+     ],
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "errors",
+     "title": "Part 2. The passage contains 10 mistakes (câu 36–45).",
+     "points": 10,
+     "items": [],
+     "first": 36,
+     "count": 10,
+     "unit": "Dòng",
+     "fixed": false,
+     "lines": [
+      {
+       "no": 1,
+       "text": "In our contemporary, technologically saturated environment, constant smartphone"
+      },
+      {
+       "no": 2,
+       "text": "notifications have a severe affect on mental health and academic performance. A"
+      },
+      {
+       "no": 3,
+       "text": "growing reliance in digital gadgets makes it increasingly difficult for students to maintain"
+      },
+      {
+       "no": 4,
+       "text": "focus, especially when one notification is followed almost immediately by another."
+      },
+      {
+       "no": 5,
+       "text": "For many youngsters, spending a weekend at a screen-free retreat is benefiting."
+      },
+      {
+       "no": 6,
+       "text": "The idea may seem intimidating at first, particularly for those who are constantly"
+      },
+      {
+       "no": 7,
+       "text": "connected to social networks. Yet stepping away from cyberspace can strengthen face-"
+      },
+      {
+       "no": 8,
+       "text": "to-face relationships and encourage an unique appreciation of outdoor activities."
+      },
+      {
+       "no": 9,
+       "text": "Despite they may worry about missing messages or being socially cut off at first, most"
+      },
+      {
+       "no": 10,
+       "text": "participants soon find that the initial unease begins to fade."
+      },
+      {
+       "no": 11,
+       "text": "Health professions often recommend leaving all digital devices outside the bedroom,"
+      },
+      {
+       "no": 12,
+       "text": "especially during the final hour before sleep. This habit protects sleep at a time"
+      },
+      {
+       "no": 13,
+       "text": "which the body needs deep rest and recovery, and it stops users from letting persuasive"
+      },
+      {
+       "no": 14,
+       "text": "algorithms to control their attention."
+      },
+      {
+       "no": 15,
+       "text": "Regular periods away from screens can also reduce mental exhaustion. If teenagers"
+      },
+      {
+       "no": 16,
+       "text": "commits to establishing clear technological boundaries, they are more likely to use"
+      },
+      {
+       "no": 17,
+       "text": "digital tools with purpose rather than out of habit. The goal is to use devices in a highly"
+      },
+      {
+       "no": 18,
+       "text": "mindfully and balanced way."
+      }
+     ],
+     "key": [
+      {
+       "line": 2,
+       "wrong": "affect",
+       "right": "effect"
+      },
+      {
+       "line": 3,
+       "wrong": "in",
+       "right": "on"
+      },
+      {
+       "line": 5,
+       "wrong": "benefiting",
+       "right": "beneficial"
+      },
+      {
+       "line": 8,
+       "wrong": "an",
+       "right": "a"
+      },
+      {
+       "line": 9,
+       "wrong": "Despite",
+       "right": "Although"
+      },
+      {
+       "line": 11,
+       "wrong": "professions",
+       "right": "professionals"
+      },
+      {
+       "line": 13,
+       "wrong": "which",
+       "right": "when"
+      },
+      {
+       "line": 14,
+       "wrong": "to control",
+       "right": "control"
+      },
+      {
+       "line": 16,
+       "wrong": "commits",
+       "right": "commit"
+      },
+      {
+       "line": 18,
+       "wrong": "mindfully",
+       "right": "mindful"
+      },
+      {
+       "line": 9,
+       "wrong": "Despite",
+       "right": "Though"
+      },
+      {
+       "line": 13,
+       "wrong": "which",
+       "right": "in which"
+      },
+      {
+       "line": 9,
+       "wrong": "Despite",
+       "right": "Even though"
+      }
+     ],
+     "explain": {
+      "effect": "have an effect on (danh từ) – affect là động từ.",
+      "on": "reliance on = sự phụ thuộc vào.",
+      "beneficial": "be beneficial = có lợi (tính từ).",
+      "a": "unique /juː/ bắt đầu bằng phụ âm → a unique.",
+      "Although": "Despite + N/V-ing; trước mệnh đề dùng Although/Though.",
+      "Though": "Cũng chấp nhận Though.",
+      "Even though": "Cũng chấp nhận Even though.",
+      "professionals": "Health professionals = nhân viên y tế (người).",
+      "when": "at a time when = vào lúc mà.",
+      "in which": "Cũng chấp nhận in which.",
+      "control": "let sb/sth + V nguyên thể (không \"to\").",
+      "commit": "teenagers (số nhiều) → commit.",
+      "mindful": "in a highly mindful and balanced way (tính từ bổ nghĩa cho way, song song với balanced)."
+     },
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "gap",
+     "title": "Part 3. Use the word in capitals to form a word that fits (câu 46–55 = câu 1–10).",
+     "points": 10,
+     "items": [
+      {
+       "n": 46,
+       "answers": [
+        "stimulating"
+       ],
+       "explain": "stimulating content = nội dung hấp dẫn, kích thích.",
+       "base": "STIMULATE"
+      },
+      {
+       "n": 47,
+       "answers": [
+        "global"
+       ],
+       "explain": "a global phenomenon = hiện tượng toàn cầu.",
+       "base": "GLOBE"
+      },
+      {
+       "n": 48,
+       "answers": [
+        "widespread"
+       ],
+       "explain": "increasingly widespread = ngày càng phổ biến.",
+       "base": "WIDE"
+      },
+      {
+       "n": 49,
+       "answers": [
+        "emergence"
+       ],
+       "explain": "the emergence of digital educators = sự xuất hiện.",
+       "base": "EMERGE"
+      },
+      {
+       "n": 50,
+       "answers": [
+        "capability",
+        "capabilities",
+        "capacity"
+       ],
+       "explain": "its capability to foster … = khả năng.",
+       "base": "CAPABLE"
+      },
+      {
+       "n": 51,
+       "answers": [
+        "recommendation",
+        "recommendations"
+       ],
+       "explain": "course recommendation feature = tính năng gợi ý khóa học.",
+       "base": "RECOMMEND"
+      },
+      {
+       "n": 52,
+       "answers": [
+        "expectations"
+       ],
+       "explain": "career goals and expectations (song song với goals).",
+       "base": "EXPECT"
+      },
+      {
+       "n": 53,
+       "answers": [
+        "criticism",
+        "criticisms"
+       ],
+       "explain": "not without criticism = không tránh khỏi chỉ trích.",
+       "base": "CRITICAL"
+      },
+      {
+       "n": 54,
+       "answers": [
+        "misunderstanding",
+        "misunderstandings"
+       ],
+       "explain": "repeated misunderstandings = những hiểu lầm lặp lại.",
+       "base": "UNDERSTAND"
+      },
+      {
+       "n": 55,
+       "answers": [
+        "extensive"
+       ],
+       "explain": "be in extensive use = được sử dụng rộng rãi.",
+       "base": "EXTEND"
+      }
+     ],
+     "passage": "E-Learning Platforms\n\nE-learning is a digital educational framework that enables students to access virtual courses enriched with interactive quizzes, videos, and discussion forums. The rise of online learning can be attributed to its appeal to modern students who appreciate its flexible interface, (46)____content and opportunities for self-paced study.\n\nIn recent years, e-learning has developed into a (47)______ phenomenon, with its use becoming increasingly (48)______ among learners in both urban and rural areas. This broad access has made e-learning one of the most convenient educational methods across the country. Its popularity has also accelerated the (49)______ of digital educators who use these platforms to reach larger classes and share their academic expertise.\n\nThe system is particularly popular among high schoolers and working professionals who value its (50)______ to foster adaptability, critical thinking, and technical skills. Furthermore, the platform’s course (51)______ feature plays a significant role in this success, allowing users to discover new subjects tailored to their career goals and (52)_____.\n\nVirtual education's rise has not been without (53)______, however. Critics raise concerns about the system's potential to compromise academic integrity and cause repeated (54)______ among students lacking direct teacher supervision. Despite these concerns, online learning continues to be in (55)______ use among learners of different age groups nationwide.",
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    }
+   ]
+  },
+  {
+   "title": "SECTION C: READING",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Part 1. Choose the best answer for each blank (câu 56–65 = câu 1–10).",
+     "points": 10,
+     "items": [
+      {
+       "n": 56,
+       "q": "",
+       "options": [
+        "wealth",
+        "quantity",
+        "multitude",
+        "extent"
+       ],
+       "answer": 0,
+       "explain": "a wealth of opportunities = vô số cơ hội (a multitude of cũng dùng được, nhưng \"a wealth of\" là kết hợp tự nhiên nhất)."
+      },
+      {
+       "n": 57,
+       "q": "",
+       "options": [
+        "toll",
+        "price",
+        "damage",
+        "burden"
+       ],
+       "answer": 0,
+       "explain": "take a toll on = gây tổn hại cho."
+      },
+      {
+       "n": 58,
+       "q": "",
+       "options": [
+        "capable",
+        "prone",
+        "associated",
+        "involved"
+       ],
+       "answer": 1,
+       "explain": "prone to stress = dễ bị căng thẳng."
+      },
+      {
+       "n": 59,
+       "q": "",
+       "options": [
+        "tiring",
+        "distracting",
+        "stressful",
+        "overwhelming"
+       ],
+       "answer": 3,
+       "explain": "overwhelming = choáng ngợp, quá tải."
+      },
+      {
+       "n": 60,
+       "q": "",
+       "options": [
+        "overlooked",
+        "anonymous",
+        "unattended",
+        "deserted"
+       ],
+       "answer": 1,
+       "explain": "isolated and anonymous = cô lập và vô danh (giữa hàng triệu người lạ)."
+      },
+      {
+       "n": 61,
+       "q": "",
+       "options": [
+        "combat",
+        "strike",
+        "defeat",
+        "clash"
+       ],
+       "answer": 0,
+       "explain": "combat the negative effects = chống lại tác động tiêu cực."
+      },
+      {
+       "n": 62,
+       "q": "",
+       "options": [
+        "break",
+        "absence",
+        "escape",
+        "exit"
+       ],
+       "answer": 2,
+       "explain": "an escape from the concrete jungle = lối thoát khỏi rừng bê tông."
+      },
+      {
+       "n": 63,
+       "q": "",
+       "options": [
+        "In spite of",
+        "In response to",
+        "Instead of",
+        "Regardless of"
+       ],
+       "answer": 1,
+       "explain": "In response to these findings = Để đáp lại những phát hiện này."
+      },
+      {
+       "n": 64,
+       "q": "",
+       "options": [
+        "Despite",
+        "However",
+        "Since",
+        "Although"
+       ],
+       "answer": 3,
+       "explain": "Although + mệnh đề, … (While cũng được)."
+      },
+      {
+       "n": 65,
+       "q": "",
+       "options": [
+        "unless",
+        "in case",
+        "provided",
+        "even if"
+       ],
+       "answer": 2,
+       "explain": "provided (that) = miễn là."
+      }
+     ],
+     "passage": "As the world's population continues to grow, more and more people are migrating to cities. While urban living offers a(n) (56)______ of opportunities, it can also have a profound impact on our mental well-being. On the one hand, cities are vibrant and culturally rich, providing endless possibilities for entertainment and career advancement. However, the constant noise, pollution, and fast-paced lifestyle can take a (57)____on our health.\n\nResearch has shown that city dwellers are more (58) ______ to stress and anxiety compared to those living in rural areas. The sheer volume of daily stimuli can be (59) ______, leaving individuals feeling exhausted and drained at the end of the day. Furthermore, despite being surrounded by millions of strangers, it is surprisingly easy to feel isolated and (60) ______ in a metropolis. This sense of urban loneliness is a growing concern among psychologists today.\n\nTo (61)______ these negative effects, experts recommend spending regular time in green spaces. Parks and botanical gardens act as an oasis, offering a much-needed (62)______ from the concrete jungle. Regular exposure to nature has been proven to lower blood pressure and improve overall mood. (63)______ these findings, modern city planners are increasingly incorporating natural elements into urban design.\n\nIn addition to green spaces, fostering a sense of community is crucial. (64)______ urban life definitely has its challenges, it is entirely possible to thrive in a large city (65)______ we prioritize our mental health and make a conscious effort to stay connected to nature and to each other.",
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "gap",
+     "title": "Part 2. Fill each space with ONE word (câu 66–75 = câu 1–10).",
+     "points": 10,
+     "items": [
+      {
+       "n": 66,
+       "answers": [
+        "myth",
+        "illusion",
+        "notion",
+        "allure"
+       ],
+       "explain": "the seductive myth of infallibility = huyền thoại quyến rũ về sự không thể sai."
+      },
+      {
+       "n": 67,
+       "answers": [
+        "wedded",
+        "attached",
+        "committed",
+        "devoted",
+        "clinging",
+        "tied"
+       ],
+       "explain": "narratives to which they have long been wedded = gắn bó chặt chẽ."
+      },
+      {
+       "n": 68,
+       "answers": [
+        "Much",
+        "Try"
+       ],
+       "explain": "Much as we might wish … = Dù rất muốn …"
+      },
+      {
+       "n": 69,
+       "answers": [
+        "to"
+       ],
+       "explain": "liken A to B = ví A với B."
+      },
+      {
+       "n": 70,
+       "answers": [
+        "null"
+       ],
+       "explain": "render sth null and void = làm vô hiệu."
+      },
+      {
+       "n": 71,
+       "answers": [
+        "extent",
+        "degree"
+       ],
+       "explain": "the extent to which = mức độ mà."
+      },
+      {
+       "n": 72,
+       "answers": [
+        "gives",
+        "gave"
+       ],
+       "explain": "give the lie to = chứng minh là sai."
+      },
+      {
+       "n": 73,
+       "answers": [
+        "nothing",
+        "no"
+       ],
+       "explain": "necessitates nothing less than = đòi hỏi không gì khác hơn."
+      },
+      {
+       "n": 74,
+       "answers": [
+        "To",
+        "For"
+       ],
+       "explain": "To/For all intents and purposes = xét về mọi mặt thực tế."
+      },
+      {
+       "n": 75,
+       "answers": [
+        "anything"
+       ],
+       "explain": "anything but = hoàn toàn không phải."
+      }
+     ],
+     "passage": "THE FALLIBILITY OF HUMAN MEMORY\n\nMemory is not a faithful recording device but a highly malleable reconstruction. We all harbour an innate desire to trust our recollections, seeking solace in the continuity of our personal narratives. For neuroscientists, unravelling the mechanics of memory is crucial for dispelling the seductive (66)______ of infallibility. By scrutinizing these cognitive flaws, individuals can learn to utterly divorce themselves from the self-serving narratives to which they have long been (67)______ and develop a more grounded sense of self.\n\n(68)______ as we might wish to view memory as a pristine archive, it is perhaps more apt to liken it (69)______ a constantly shifting kaleidoscope. Contemporary psychologists are striving to definitively render such outdated misconceptions (70)______ and void, incorporating cognitive behavioural strategies to build resilient psyches.\n\nPioneering researchers have played an instrumental role in reshaping the (71)______ to which eyewitness testimony is trusted. Their groundbreaking work (72)______ the lie to the notion that we can perfectly recall our pasts, making memory a highly contested domain in jurisprudence.\n\nDeciphering memory errors like the Mandela effect necessitates (73)______ less than a profound re- evaluation of human consciousness. By delving into suggestibility, we can better comprehend modern-day phenomena like the rapid spread of misinformation. (74)______ all intents and purposes, our recollection of the past is (75)______ but a perfect ledger; it is a precarious, living tapestry of our present state of mind.",
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 3. Choose the answer that fits best (câu 76–83 = câu 1–8).",
+     "points": 8,
+     "items": [
+      {
+       "n": 76,
+       "q": "According to the first paragraph, what is the author’s main objection to the conventional interpretation of adolescent lethargy?",
+       "options": [
+        "It assumes that teenagers are biologically incapable of developing punctual habits before adulthood.",
+        "It moralizes a physiologically grounded delay by recasting it as weakness or poor discipline.",
+        "It exaggerates the role of schooling while ignoring the influence of family routines on sleep.",
+        "It treats chronobiology as a convenient excuse for adolescents who reject adult expectations."
+       ],
+       "answer": 1,
+       "explain": "\"Yet chronobiology complicates that moral story\" – sự chậm pha sinh học bị đạo đức hóa thành thiếu kỷ luật."
+      },
+      {
+       "n": 77,
+       "q": "What does the discussion of “catch-up sleep” and “social jetlag” suggest?",
+       "options": [
+        "Alternating between imposed schedules and biological rhythms allows the body clock to stabilise around a midpoint over time.",
+        "Weekend recovery partially restores cognitive function but creates a cumulative metabolic cost that persists into the school week.",
+        "Repeated movement between imposed schedules and biological timing creates a costly instability.",
+        "Social jetlag measures the psychological fatigue produced mainly by one severe night of sleep loss."
+       ],
+       "answer": 2,
+       "explain": "\"the repeated wrenching of the body clock between competing schedules\" → bất ổn gây tốn kém."
+      },
+      {
+       "n": 78,
+       "q": "What role does the evolutionary discussion in paragraph 3 play in the author’s argument?",
+       "options": [
+        "It proves that modern adolescents should maintain the nocturnal duties once required in tribal life.",
+        "It demonstrates that digital habits, not biological predisposition, are the primary driver of contemporary adolescent sleep difficulties.",
+        "It presents pre-industrial sleep patterns as morally superior to modern educational timetables.",
+        "It provides historical evidence that adolescent nocturnality predates modern social conditions."
+       ],
+       "answer": 3,
+       "explain": "\"it undercuts the claim that teenage nocturnality is a recent moral decay\"."
+      },
+      {
+       "n": 79,
+       "q": "Which distinction is most important to the author’s argument in paragraph 4?",
+       "options": [
+        "The distinction between mitigating the symptoms of phase delay and abolishing the biological shift itself.",
+        "The distinction between adolescents who use screens irresponsibly and those who practise good sleep hygiene.",
+        "The distinction between pre-industrial adolescents and modern adolescents as biologically separate groups.",
+        "The distinction between sleep hygiene as an individual practice and circadian delay as a scheduling problem."
+       ],
+       "answer": 0,
+       "explain": "\"Yet mitigation is not eradication\"."
+      },
+      {
+       "n": 80,
+       "q": "What is the author’s point about the neurological evidence in paragraph 5?",
+       "options": [
+        "It proves that adolescent sleep delay should be treated as a genuine neurological disorder.",
+        "It shows that prefrontal development makes teenagers broadly unfit for academic responsibility.",
+        "It explains why forced early performance is especially costly during a normal developmental phase.",
+        "It confirms that adolescents with good sleep hygiene develop prefrontal capacity at a normal rate."
+       ],
+       "answer": 2,
+       "explain": "\"a biologically ordinary phase becomes costly when institutions systematically require…\"."
+      },
+      {
+       "n": 81,
+       "q": "Which distinction is most central to the author’s argument across the passage?",
+       "options": [
+        "The distinction between adolescent irresponsibility and adult moral consistency.",
+        "The distinction between digital distraction and traditional educational discipline.",
+        "The distinction between neurological disorder and culturally conditioned behavioral failure.",
+        "The distinction between biological timing and the institutional framing of normality."
+       ],
+       "answer": 3,
+       "explain": "Xuyên suốt: nhịp sinh học vs. cách thể chế định nghĩa \"bình thường\"."
+      },
+      {
+       "n": 82,
+       "q": "Why does the author mention Edina Public Schools and the Seattle School District?",
+       "options": [
+        "To show that early school schedules are historically contingent rather than biologically inevitable.",
+        "To demonstrate that school start-time reform has conclusively solved adolescent sleep deprivation.",
+        "To argue that local reforms matter only when they produce identical results in every district.",
+        "To show that neurobiological evidence justifies replacing all schedules with individually tailored timetables."
+       ],
+       "answer": 0,
+       "explain": "\"they show that the early timetable is not a law of nature\"."
+      },
+      {
+       "n": 83,
+       "q": "Which statement best captures the author’s qualification of school start-time reform?",
+       "options": [
+        "Reform is valuable because it proves adolescent sleep delay is socially produced, not biological.",
+        "Reform cannot abolish phase delay, but it exposes early scheduling as historically contingent.",
+        "Reform is unnecessary because disciplined teenagers can overcome circadian delay through sleep hygiene.",
+        "Reform is persuasive only if it yields identical academic gains in all participating districts."
+       ],
+       "answer": 1,
+       "explain": "\"nor do they abolish the adolescent phase delay itself… the early timetable is not a law of nature\"."
+      }
+     ],
+     "passage": "The Chronopolitical Misreading of Adolescent Sleep\n\nOne of the more durable assumptions in modern schooling and parenting is that adolescent lethargy is, at bottom, a failure of discipline. The chronically somnolent teenager is still routinely interpreted as obstinate, indulgent or insufficiently trained into adult habits of punctuality. Yet chronobiology complicates that moral story. During puberty, the adolescent sleep cycle undergoes an ontogenetic phase shift: melatonin secretion is delayed, sleep pressure accumulates differently, and early-morning alertness becomes physiologically harder to achieve. What adults often read as recalcitrance may therefore be better understood as a biological rhythm being forced into an institutionally convenient timetable.\n\nThe difficulty is not merely that teenagers go to bed late and wake late. Rather, their internal timing system is repeatedly made to oscillate between incompatible regimes: school-week obligations impose exogenous demands, while weekends allow the endogenous drive to reassert itself. “Catch-up sleep” can reduce the subjective feeling of exhaustion, but it does not necessarily restore temporal stability. Indeed, the very alternation between deprivation and compensation produces what researchers often call social jetlag: a metabolic and cognitive cost generated less by a single late night than by the repeated wrenching of the body clock between competing schedules.\n\nNor is this phase delay simply a pathology of smartphones or electric light. Evolutionary accounts remain necessarily inferential, but anthropological evidence suggests that staggered sleep patterns may have had adaptive value in pre-industrial communities, where the wakefulness of adolescents could contribute to collective vigilance while older adults slept. Whether or not this explanation is exhaustive, it undercuts the claim that teenage nocturnality is a recent moral decay. Digital culture can certainly intensify the problem, but it amplifies a pre-existing biological disposition rather than inventing it.\n\nThat distinction matters because circadian misalignment does not manifest with uniform severity. In communities where artificial light plays a limited role, the symptoms may be less conspicuous; in screen-saturated societies, they may be magnified. Yet mitigation is not eradication. A teenager may develop excellent sleep hygiene, limit evening screen exposure and maintain a consistent bedtime, but such discipline works within the parameters of a shifted biological system. It can reduce friction between biology and schedule; it cannot convert adolescent chronobiology into adult chronobiology on command.\n\nThe developmental stakes are considerable. Chronic sleep deprivation often coincides with a period in which the prefrontal cortex is still maturing, and restorative sleep supports memory consolidation as well as emotional regulation. The point is not that adolescents are neurologically defective. It is that a biologically ordinary phase becomes costly when institutions systematically require young people to perform cognitive labour at times when their bodies are least prepared for it. The problem lies in the collision between developmental timing and social timing.\n\nNevertheless, adult society tends to treat its own timetable as neutral. Early rising is associated with maturity, diligence and moral seriousness, while sleeping late is made to signify carelessness or sloth. This hierarchy is not simply descriptive; it is institutionally reinforced. Corporate hours, school bells and transport systems all confer Page 7 of 12 an aura of normality on adult schedules, making them appear biologically superior when they may merely be socially privileged.\n\nAdult chronotypes themselves are diverse, but that diversity is partly obscured by the fact that institutions are built around adult working rhythms.\n\nThis helps explain why school start-time reform remains contentious. Examples such as Edina Public Schools in Minnesota and the Seattle School District are not proof that every reform produces identical outcomes, nor do they abolish the adolescent phase delay itself. Their significance is more modest but more philosophically unsettling: they show that the early timetable is not a law of nature. Institutional arrangements can be altered when they are made to answer to neurobiological evidence rather than inherited habits of adult convenience.\n\nThe larger question, then, is not whether teenagers should be excused from responsibility. Sleep hygiene, digital boundaries and personal routines remain important. But a society that treats adolescent biology as a character defect mistakes compliance for maturity and convenience for truth. If education is to be genuinely developmental, it must ask not only how young people can adapt to institutions, but also when institutions should be recalibrated to fit the young people they claim to serve.",
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 4. Questions 1–6 (câu 84–89). Choose the correct heading for sections A–F.",
+     "points": 6,
+     "items": [
+      {
+       "n": 84,
+       "q": "Section A",
+       "options": [
+        "Commercialising neurochemical vulnerability through attention capture",
+        "Critical agency as an alternative to protective prohibition",
+        "Selfhood made accountable to an enduring digital audience",
+        "Evolved belonging translated into visible, revisable metrics",
+        "The authenticity paradox of curated self-presentation",
+        "Autonomy restored by limiting dependence on digital platforms",
+        "Abundant contact as a substitute for mutual vulnerability",
+        "Neurochemical reinforcement as a sufficient account of compulsion"
+       ],
+       "answer": 2,
+       "explain": "A: bản ngã bị lưu trữ, đánh giá lâu dài trước khán giả số (\"archived, circulated and judged\")."
+      },
+      {
+       "n": 85,
+       "q": "Section B",
+       "options": [
+        "Commercialising neurochemical vulnerability through attention capture",
+        "Critical agency as an alternative to protective prohibition",
+        "Selfhood made accountable to an enduring digital audience",
+        "Evolved belonging translated into visible, revisable metrics",
+        "The authenticity paradox of curated self-presentation",
+        "Autonomy restored by limiting dependence on digital platforms",
+        "Abundant contact as a substitute for mutual vulnerability",
+        "Neurochemical reinforcement as a sufficient account of compulsion"
+       ],
+       "answer": 3,
+       "explain": "B: nhu cầu thuộc về (tiến hóa) được chuyển thành chỉ số đo đếm, có thể thay đổi."
+      },
+      {
+       "n": 86,
+       "q": "Section C",
+       "options": [
+        "Commercialising neurochemical vulnerability through attention capture",
+        "Critical agency as an alternative to protective prohibition",
+        "Selfhood made accountable to an enduring digital audience",
+        "Evolved belonging translated into visible, revisable metrics",
+        "The authenticity paradox of curated self-presentation",
+        "Autonomy restored by limiting dependence on digital platforms",
+        "Abundant contact as a substitute for mutual vulnerability",
+        "Neurochemical reinforcement as a sufficient account of compulsion"
+       ],
+       "answer": 4,
+       "explain": "C: \"must seem authentic while suppressing…\" – nghịch lý chân thực."
+      },
+      {
+       "n": 87,
+       "q": "Section D",
+       "options": [
+        "Commercialising neurochemical vulnerability through attention capture",
+        "Critical agency as an alternative to protective prohibition",
+        "Selfhood made accountable to an enduring digital audience",
+        "Evolved belonging translated into visible, revisable metrics",
+        "The authenticity paradox of curated self-presentation",
+        "Autonomy restored by limiting dependence on digital platforms",
+        "Abundant contact as a substitute for mutual vulnerability",
+        "Neurochemical reinforcement as a sufficient account of compulsion"
+       ],
+       "answer": 6,
+       "explain": "D: tiếp xúc dồi dào thay cho sự gần gũi, dám bộc lộ."
+      },
+      {
+       "n": 88,
+       "q": "Section E",
+       "options": [
+        "Commercialising neurochemical vulnerability through attention capture",
+        "Critical agency as an alternative to protective prohibition",
+        "Selfhood made accountable to an enduring digital audience",
+        "Evolved belonging translated into visible, revisable metrics",
+        "The authenticity paradox of curated self-presentation",
+        "Autonomy restored by limiting dependence on digital platforms",
+        "Abundant contact as a substitute for mutual vulnerability",
+        "Neurochemical reinforcement as a sufficient account of compulsion"
+       ],
+       "answer": 0,
+       "explain": "E: mô hình thương mại kiếm lời từ điểm yếu thần kinh (viii sai vì bài nói \"not the whole explanation\")."
+      },
+      {
+       "n": 89,
+       "q": "Section F",
+       "options": [
+        "Commercialising neurochemical vulnerability through attention capture",
+        "Critical agency as an alternative to protective prohibition",
+        "Selfhood made accountable to an enduring digital audience",
+        "Evolved belonging translated into visible, revisable metrics",
+        "The authenticity paradox of curated self-presentation",
+        "Autonomy restored by limiting dependence on digital platforms",
+        "Abundant contact as a substitute for mutual vulnerability",
+        "Neurochemical reinforcement as a sufficient account of compulsion"
+       ],
+       "answer": 1,
+       "explain": "F: thay vì cấm đoán, cần năng lực thuật toán và tác nhân số có đạo đức."
+      }
+     ],
+     "passage": "THE PERFORMATIVE IDENTITY OF THE DIGITAL ADOLESCENT\n\nA. The contemporary adolescent does not merely use digital platforms; increasingly, he or she becomes socially legible through them. Identity is no longer formed only through classroom encounters, family rituals or neighbourhood friendships, but through a semi-public arena in which the self is continuously displayed, interpreted and corrected. Smartphones have collapsed the distinction between private experimentation and public performance: an awkward opinion, an unflattering image or an unguarded joke may be archived, circulated and judged long after the moment has passed. In this sense, social media has become less a communicative accessory than an infrastructure of adolescent selfhood, turning identity formation into a process of perpetual visibility.\n\nB. This digital visibility is powerful because it attaches itself to an old biological need. Adolescents have always been unusually sensitive to peer evaluation; evolutionary psychologists often interpret this sensitivity as part of a broader drive toward social belonging and group acceptance. What digital platforms do is not create this need ex nihilo, but translate it into quantifiable signals. Likes, shares, comments and follower counts transform belonging into a dashboard of social worth. The adolescent is therefore not simply “seeking attention” in the crude sense. Rather, a developmentally normal hunger for recognition is converted into a measurable economy of approval, making social status appear both instantly visible and endlessly revisable.\n\nC. The result is the emergence of a carefully managed performative self. Digital adolescents learn, often without explicit instruction, to anticipate how a future audience might interpret each image, caption or silence. The online persona must appear spontaneous while being painstakingly curated; it must seem authentic while suppressing precisely those awkward, contradictory and unfinished elements that make adolescence psychologically real. This labour of self-presentation can become corrosive. When the curated avatar begins to diverge too sharply from the lived self, teenagers may experience not simple vanity but a more destabilising dissonance: the sense that the version of themselves most rewarded by others is also the least truthful.\n\nD. Yet the constant availability of others does not necessarily produce genuine intimacy. A teenager may be connected to hundreds of acquaintances and still lack relationships grounded in vulnerability, trust and sustained attention. Much online exchange is reciprocal only in the thinnest sense: one visible gesture is exchanged for another, while little emotional risk is actually taken. Such interactions can simulate recognition without requiring the depth of mutual presence on which intimacy depends. The paradox is therefore not that adolescents are isolated because they lack contact, but that they may be lonely precisely within networks that provide abundant contact while impoverishing its quality.\n\nE. The psychological strain is intensified by the design of the platforms themselves. Their architecture is not neutral: it is calibrated to keep attention returning through variable rewards, intermittent reinforcement and dopaminergic feedback loops. These neurochemical mechanisms matter, but they are not the whole explanation. What makes the system especially insidious is that adolescent susceptibility is embedded in a commercial model that profits from prolonged engagement. Insecurity, curiosity and the fear of exclusion become monetisable resources. The compulsive scroll is therefore not merely a weakness of adolescent willpower; it is also the predictable outcome of environments engineered to make disengagement difficult.\n\nF. A serious educational response cannot consist simply of confiscation or moral panic. Strict bans may reduce exposure in the short term, but they do little to teach young people how to interpret, challenge or resist the systems they will inevitably encounter. The more demanding task is to cultivate algorithmic literacy, metacognitive awareness and ethical digital agency. Adolescents need to understand how platforms rank information, manipulate attention and convert behaviour into data. Only then can they move from being passive objects of digital validation to critical participants capable of using technology without allowing it to define the terms of their self-worth.",
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm.",
+     "labels": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi",
+      "vii",
+      "viii"
+     ],
+     "shared": true
+    },
+    {
+     "type": "mcq",
+     "title": "Part 4. Questions 7–12 (câu 90–95). TRUE / FALSE / NOT GIVEN",
+     "points": 6,
+     "items": [
+      {
+       "n": 90,
+       "q": "The passage suggests that digital platforms do not generate adolescents’ need for recognition from nothing, but alter its social force by making approval measurable, visible and revisable.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 0,
+       "explain": "B: \"not create this need ex nihilo, but translate it into quantifiable signals… instantly visible and endlessly revisable\"."
+      },
+      {
+       "n": 91,
+       "q": "The performative self is presented as harmful chiefly because adolescents deliberately falsify their identities in order to secure social dominance over their peers.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "C: tác hại là sự bất hòa (\"not simple vanity\") giữa avatar và con người thật, không phải cố ý giả mạo để thống trị."
+      },
+      {
+       "n": 92,
+       "q": "Adolescents who maintain strong offline social relationships are suggested to develop a more stable sense of identity than those whose primary social interactions are digital.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 2,
+       "explain": "Bài không so sánh người có quan hệ ngoài đời mạnh với người chủ yếu giao tiếp trực tuyến."
+      },
+      {
+       "n": 93,
+       "q": "The passage presents neurochemical reinforcement as fully accounting for compulsive digital engagement, leaving no explanatory role for the commercial incentive structures of platforms.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "E: \"These neurochemical mechanisms matter, but they are not the whole explanation\"."
+      },
+      {
+       "n": 94,
+       "q": "The author’s objection to strict bans is not that they can never reduce exposure, but that they leave adolescents without the interpretive capacities needed for an unavoidable digital environment.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 0,
+       "explain": "F: \"Strict bans may reduce exposure in the short term, but they do little to teach…\"."
+      },
+      {
+       "n": 95,
+       "q": "The passage reports that schools teaching algorithmic literacy have reduced students’ dependence on likes, comments and follower counts more effectively than schools relying on device restrictions.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 2,
+       "explain": "Bài không báo cáo kết quả so sánh giữa các trường."
+      }
+     ],
+     "instr": "Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    }
+   ]
+  },
+  {
+   "title": "SECTION D: WRITING",
+   "parts": [
+    {
+     "type": "rewrite",
+     "title": "Part 1. Rewrite using the word given (3–8 words) (câu 96–100 = câu 1–5).",
+     "points": 5,
+     "items": [
+      {
+       "n": 96,
+       "q": "He resented the way she spoke to him.",
+       "word": "EXCEPTION",
+       "frame": "___",
+       "answers": [
+        "He took exception to the way she spoke to him",
+        "He took exception to the way she talked to him"
+       ],
+       "explain": "take exception to sth = phật ý, bực bội vì."
+      },
+      {
+       "n": 97,
+       "q": "Everyone was in a deep sleep when the fire started.",
+       "word": "SOUND",
+       "frame": "___",
+       "answers": [
+        "Everyone was sound asleep when the fire started",
+        "Everybody was sound asleep when the fire started",
+        "Everyone was sound asleep when the fire broke out"
+       ],
+       "explain": "sound asleep = ngủ say."
+      },
+      {
+       "n": 98,
+       "q": "The century-old firm may not survive if the impending economic recession deepens.",
+       "word": "BALANCE",
+       "frame": "___",
+       "answers": [
+        "The century-old firm's survival may hang in the balance if the impending economic recession deepens",
+        "The survival of the century-old firm may hang in the balance if the impending economic recession deepens",
+        "The survival of the century-old firm will hang in the balance if the impending economic recession deepens",
+        "The century-old firm's future may hang in the balance if the impending economic recession deepens",
+        "The future of the century-old firm may hang in the balance if the impending economic recession deepens",
+        "The fate of the century-old firm may hang in the balance if the impending economic recession deepens"
+       ],
+       "explain": "hang in the balance = ở thế ngàn cân treo sợi tóc."
+      },
+      {
+       "n": 99,
+       "q": "They accused John of breaking the window.",
+       "word": "PUT",
+       "frame": "___",
+       "answers": [
+        "They put the blame on John for breaking the window",
+        "They put the blame for breaking the window on John",
+        "They put the blame for the broken window on John"
+       ],
+       "explain": "put the blame on sb for sth = đổ lỗi cho ai."
+      },
+      {
+       "n": 100,
+       "q": "The dense clouds parted just long enough for me to see the majestic comet briefly.",
+       "word": "FLEETING",
+       "frame": "___",
+       "answers": [
+        "The dense clouds parted just long enough for me to catch a fleeting glimpse of the majestic comet",
+        "The dense clouds parted just long enough for me to get a fleeting glimpse of the majestic comet",
+        "I caught a fleeting glimpse of the majestic comet when the dense clouds parted",
+        "I caught a fleeting glimpse of the majestic comet as the dense clouds parted"
+       ],
+       "explain": "catch a fleeting glimpse of = thoáng thấy."
+      }
+     ],
+     "instr": "Viết lại cả câu. Đề không ghi điểm từng phần: app tính mỗi câu 1 điểm."
+    },
+    {
+     "type": "essay",
+     "title": "Part 2. Letter to the Editor (at least 200 words)",
+     "points": 15,
+     "items": [],
+     "graded": false,
+     "prompt": "PART 2. A popular national educational magazine, Youth & Future, recently published an editorial arguing that all secondary schools should strictly ban the use of AI tools, such as ChatGPT, in order to prevent cheating and protect students' critical thinking. The magazine has invited student readers to submit letters sharing their views on this controversial issue. Write a letter of at least 200 words to the Editor responding to their article. In your letter, you should: - explain why completely banning AI is not a wise solution in today’s technology-driven world; - suggest better ways for schools to teach and assess students’ use of AI; - persuade readers that using AI responsibly can prepare students better for future study and work. Use your name and address as Thao Duong – 32 Minh Khai Street, Thanh Vinh Ward, Nghe An Province.",
+     "guide": "Dear Editor, → lý do viết: phản hồi bài xã luận đề xuất cấm AI. Đoạn 1: cấm hoàn toàn không khả thi và lỗi thời – học sinh vẫn dùng ở nhà; AI là kỹ năng thiết yếu tương lai. Đoạn 2: giải pháp: dạy dùng AI có trách nhiệm (trích dẫn, kiểm chứng), đổi cách đánh giá (thuyết trình, làm bài tại lớp, quá trình viết, vấn đáp), quy định rõ khi nào được dùng. Đoạn 3: dùng AI đúng cách giúp tư duy phản biện, tiết kiệm thời gian, chuẩn bị cho đại học và công việc. Kết: kêu gọi nhà trường \"hướng dẫn thay vì cấm\". Yours faithfully, Thao Duong.",
+     "words": 220
+    },
+    {
+     "type": "essay",
+     "title": "Part 3. Essay (at least 300 words)",
+     "points": 20,
+     "items": [],
+     "graded": false,
+     "prompt": "Some people argue that parents should organize their teenagers’ after-school time with extra classes and planned activities to guarantee their success in a highly competitive world. Others, however, believe that without completely free, unstructured time, teenagers will never learn how to manage themselves or discover their true passions. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+     "guide": "Mở bài: giới thiệu hai quan điểm; nêu ý kiến (VD: cần cân bằng – có định hướng nhưng phải chừa thời gian tự do). Đoạn 1 – lịch trình có tổ chức: kiến thức, kỹ năng, kỷ luật, tránh lãng phí thời gian vào game/mạng xã hội. Đoạn 2 – thời gian tự do: tự quản lý bản thân, khám phá đam mê, nghỉ ngơi, giảm áp lực, sáng tạo; lịch quá dày → kiệt sức, thiếu tự lập. Đoạn 3 – ý kiến: cha mẹ cùng con xây dựng lịch, để con tự chọn một số hoạt động; tăng dần quyền tự chủ theo tuổi. Kết bài: thành công lâu dài cần cả năng lực lẫn khả năng tự định hướng.",
+     "words": 320
+    }
+   ]
+  }
+ ]
+}

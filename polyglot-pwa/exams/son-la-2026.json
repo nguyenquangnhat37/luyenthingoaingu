@@ -1,0 +1,766 @@
+{
+ "id": "son-la-2026",
+ "title": "Chuyên Anh Sơn La 2026–2027",
+ "school": "THPT chuyên Sơn La",
+ "province": "Sơn La",
+ "year": 2026,
+ "date": "02/6/2026",
+ "minutes": 150,
+ "source": "Đề Chuyên Anh Sơn La 2026.txt",
+ "sections": [
+  {
+   "title": "SECTION I: LISTENING",
+   "parts": [
+    {
+     "type": "listening",
+     "title": "Part 1–4. Listening (Q1–25)",
+     "points": 2.5,
+     "items": [],
+     "graded": false,
+     "range": [
+      1,
+      25
+     ],
+     "note": "Không có file nghe (và tranh của Part 1) đi kèm đề nên phần này không chấm tự động."
+    }
+   ]
+  },
+  {
+   "title": "SECTION II: LEXICO-GRAMMAR",
+   "parts": [
+    {
+     "type": "mcq",
+     "title": "Part 1. Choose the best option to complete the passage.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 26,
+       "q": "",
+       "options": [
+        "which many environmental scientists strongly support",
+        "where many environmental scientists strongly support",
+        "that many environmental scientists support them strongly",
+        "whom many environmental scientists strongly support"
+       ],
+       "answer": 0,
+       "explain": "which thay cho cả ý \"giảm phát thải đáng kể\"; A đúng cấu trúc (không thừa tân ngữ như C)."
+      },
+      {
+       "n": 27,
+       "q": "",
+       "options": [
+        "Reduce pollution in crowded cities",
+        "Reducing pollution in crowded cities",
+        "Reduced pollution in crowded cities",
+        "To reduce pollution in crowded cities"
+       ],
+       "answer": 1,
+       "explain": "Chủ ngữ là danh động từ: Reducing pollution … has encouraged …"
+      },
+      {
+       "n": 28,
+       "q": "",
+       "options": [
+        "although public transportation is improving",
+        "despite public transportation is improving",
+        "because of public transportation improving",
+        "only when public transportation improved"
+       ],
+       "answer": 0,
+       "explain": "although + mệnh đề (despite + danh từ/V-ing)."
+      },
+      {
+       "n": 29,
+       "q": "",
+       "options": [
+        "Because environmental problems are becoming more serious",
+        "Much as environmental problems are becoming more serious",
+        "Although environmental problems becoming more serious",
+        "As though environmental problems become more serious"
+       ],
+       "answer": 0,
+       "explain": "Because: nguyên nhân – vấn đề môi trường ngày càng nghiêm trọng nên các thành phố hỗ trợ tài chính."
+      },
+      {
+       "n": 30,
+       "q": "",
+       "options": [
+        "if the governments encouraging people to use greener transportation",
+        "were the governments to encourage people to use greener transportation",
+        "should the governments encourage people to use greener transportation",
+        "unless the governments encourage people to use greener transportation"
+       ],
+       "answer": 2,
+       "explain": "Đảo ngữ điều kiện loại 1: should the governments encourage … (= if the governments encourage), mệnh đề chính dùng \"can\"."
+      }
+     ],
+     "passage": "GREEN TRANSPORTATION\n\nAs cities continue to grow rapidly, traffic congestion and air pollution have become serious concerns in many countries. To solve these problems, some governments are investing heavily in public transportation systems, such as electric buses and underground railways. These solutions are expected to reduce carbon emissions significantly, (26) ______.\n\nIn many urban areas, cycling has also become increasingly popular. People who ride bicycles regularly not only improve their physical health but also help protect the environment. (27) ______ has encouraged local authorities to build more bike lanes and public parks.\n\nHowever, not everyone is willing to change their daily habits. Some people continue using private vehicles, (28) ______. Environmental experts argue that long-term change requires both education and stricter environmental policies. (29) ______, many cities are now offering financial support for citizens who choose eco-friendly transportation. In the future, (30) ______, this can help create cleaner and more sustainable communities."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 2. Choose the best option to complete the passage.",
+     "points": 1.0,
+     "items": [
+      {
+       "n": 31,
+       "q": "",
+       "options": [
+        "has evolved",
+        "evolved",
+        "is evolving",
+        "evolves"
+       ],
+       "answer": 0,
+       "explain": "Hiện tại hoàn thành: đã dần phát triển thành (từng bị coi là không thực tế)."
+      },
+      {
+       "n": 32,
+       "q": "",
+       "options": [
+        "adopt",
+        "had adopted",
+        "would adopt",
+        "have adopted"
+       ],
+       "answer": 1,
+       "explain": "Điều kiện hỗn hợp: If + had V3 (10 năm trước), S + would be (hiện tại)."
+      },
+      {
+       "n": 33,
+       "q": "",
+       "options": [
+        "least",
+        "much",
+        "less",
+        "more"
+       ],
+       "answer": 2,
+       "explain": "less expensive than = rẻ hơn."
+      },
+      {
+       "n": 34,
+       "q": "",
+       "options": [
+        "reach",
+        "take",
+        "hit",
+        "make"
+       ],
+       "answer": 0,
+       "explain": "reach a milestone = đạt cột mốc."
+      },
+      {
+       "n": 35,
+       "q": "",
+       "options": [
+        "viewed",
+        "been viewed",
+        "being viewed",
+        "been viewing"
+       ],
+       "answer": 1,
+       "explain": "have often been viewed as = thường được xem là (bị động hiện tại hoàn thành)."
+      },
+      {
+       "n": 36,
+       "q": "",
+       "options": [
+        "looks through",
+        "sets up",
+        "brings about",
+        "runs after"
+       ],
+       "answer": 0,
+       "explain": "look through the data = rà soát, kiểm tra dữ liệu."
+      },
+      {
+       "n": 37,
+       "q": "",
+       "options": [
+        "to be",
+        "being",
+        "for being",
+        "to have"
+       ],
+       "answer": 0,
+       "explain": "ready to be processed = sẵn sàng để được xử lý."
+      },
+      {
+       "n": 38,
+       "q": "",
+       "options": [
+        "cope",
+        "come",
+        "run",
+        "face"
+       ],
+       "answer": 1,
+       "explain": "come up against = đối mặt với (khó khăn)."
+      },
+      {
+       "n": 39,
+       "q": "",
+       "options": [
+        "reliable",
+        "more reliable",
+        "most reliable",
+        "reliably"
+       ],
+       "answer": 1,
+       "explain": "The more …, the more reliable … (càng … càng …)."
+      },
+      {
+       "n": 40,
+       "q": "",
+       "options": [
+        "put",
+        "give",
+        "bring",
+        "take"
+       ],
+       "answer": 3,
+       "explain": "take sth into account = cân nhắc."
+      }
+     ],
+     "passage": "THE RISE OF PAPERLESS EXAMS\n\nIn the rapidly evolving landscape of modern education, the traditional pen-and-paper method of examination is undergoing a massive, highly anticipated technological transformation. Digital evaluation, once dismissed as an impractical alternative for schools, (31) ______ into a fundamental component of institutional assessment. With environmental sustainability becoming a critical priority, many school authorities are replacing paper booklets with portable tablets. If educational leaders (32) ______ digital testing platforms a decade ago, the entire academic sector would be far more ecologically sustainable today.\n\nSome skeptical school administrators initially argued that the initial technological costs would be far too high for standard budgets. However, progressive research proved that processing electronic tests across online networks is significantly (33) ______ expensive than printing thousands of physical paper sheets each year. Furthermore, this innovative approach streamlines administrative workflows, allowing schools to eliminate physical waste and (34) ______ a major milestone in modernizing classroom infrastructure.\n\nTraditional high-stakes examinations have often (35) ______ as the absolute metric for measuring student intelligence, but paperless testing completely redefines this classroom experience. In these secure online setups, students submit answers through specialized software. A digital encryption program (36) ______ the exam data, monitoring security protocols continuously until each electronic script is ready (37) ______ processed by external examiners.\n\nOf course, transitioning to completely paperless assessments is not a walk in the park. IT coordinators must (38) ______ up against unexpected technical glitches and internet connectivity issues. Yet, test software continues to improve, and advanced algorithms protect student exam integrity. It is clear that the more we refine these digital platforms, the (39) ______ our evaluation systems will become. Educational policy makers must now work together to (40) ______ into account the vital operational advantages of electronic testing for all future student generations."
+    },
+    {
+     "type": "gap",
+     "title": "Part 3. Give the correct form of the CAPITAL word.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 41,
+       "q": "Being banned from social media, some Australian teenagers expressed ___, believing it limited their personal freedom.",
+       "base": "SATISFY",
+       "answers": [
+        "dissatisfaction"
+       ],
+       "explain": "express + danh từ: dissatisfaction = sự bất mãn."
+      },
+      {
+       "n": 42,
+       "q": "The sudden ___ of the ancient civilization still puzzles archeologists today.",
+       "base": "APPEAR",
+       "answers": [
+        "disappearance"
+       ],
+       "explain": "The sudden + danh từ: disappearance = sự biến mất."
+      },
+      {
+       "n": 43,
+       "q": "He was praised for his ___ leadership during the economic crisis.",
+       "base": "DECIDE",
+       "answers": [
+        "decisive"
+       ],
+       "explain": "decisive leadership = sự lãnh đạo quyết đoán."
+      },
+      {
+       "n": 44,
+       "q": "The customer service department deals with a wide variety of ___ every day.",
+       "base": "COMPLAIN",
+       "answers": [
+        "complaints"
+       ],
+       "explain": "a wide variety of + danh từ số nhiều: complaints."
+      },
+      {
+       "n": 45,
+       "q": "The data gathered from the research is still ___ and requires further analysis.",
+       "base": "CONCLUDE",
+       "answers": [
+        "inconclusive"
+       ],
+       "explain": "Dữ liệu cần phân tích thêm → inconclusive = chưa đi đến kết luận."
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "title": "Part 4. Fill in each blank with ONE preposition or article.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 46,
+       "q": "He had a great talent ___ singing, and decided to become an opera singer.",
+       "base": "",
+       "answers": [
+        "for"
+       ],
+       "explain": "have a talent for = có năng khiếu về."
+      },
+      {
+       "n": 47,
+       "q": "People ought to be aware ___ the damage they are causing to the environment.",
+       "base": "",
+       "answers": [
+        "of"
+       ],
+       "explain": "be aware of = nhận thức được."
+      },
+      {
+       "n": 48,
+       "q": "If you concentrated more ___ your school work, your grades would improve.",
+       "base": "",
+       "answers": [
+        "on"
+       ],
+       "explain": "concentrate on = tập trung vào."
+      },
+      {
+       "n": 49,
+       "q": "I can’t use my car at the moment. It’s in the garage ___ repair.",
+       "base": "",
+       "answers": [
+        "for",
+        "under"
+       ],
+       "explain": "in the garage for repair = đang ở xưởng để sửa."
+      },
+      {
+       "n": 50,
+       "q": "Last year, Moc Chau Highland attracted ___ large number of tourists.",
+       "base": "",
+       "answers": [
+        "a"
+       ],
+       "explain": "a large number of + N số nhiều."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "SECTION III: READING",
+   "parts": [
+    {
+     "type": "gap",
+     "title": "Part 1. Fill each blank with ONE correct word.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 51,
+       "answers": [
+        "who",
+        "that"
+       ],
+       "explain": "students who have mastered … (đại từ quan hệ chỉ người)."
+      },
+      {
+       "n": 52,
+       "answers": [
+        "enables",
+        "allows",
+        "helps",
+        "equips"
+       ],
+       "explain": "enable sb to V = giúp ai có thể làm gì."
+      },
+      {
+       "n": 53,
+       "answers": [
+        "into"
+       ],
+       "explain": "put sth into practice = áp dụng vào thực tế."
+      },
+      {
+       "n": 54,
+       "answers": [
+        "as",
+        "because",
+        "since"
+       ],
+       "explain": "as/because: nêu lý do khó khăn."
+      },
+      {
+       "n": 55,
+       "answers": [
+        "fully",
+        "well",
+        "better"
+       ],
+       "explain": "fully prepared = được chuẩn bị đầy đủ."
+      }
+     ],
+     "passage": "In today’s rapidly evolving job market, academic excellence alone no longer guarantees career success. Consequently, secondary schools are increasingly incorporating interpersonal development into their core curricula, recognizing that students (51) ______ have mastered emotional intelligence tend to perform better in team environments. Educators emphasize that critical thinking and conflict resolution are not innate talents; rather, they are competencies that can be systematically cultivated.\n\nAcquiring these abilities (52) ______ adolescents to navigate complex social dynamics, which is essential for fostering long-term professional relationships. Furthermore, when schools prioritize cooperative projects, students learn to negotiate and compromise effectively. This hands-on approach ensures that learners do not just absorb theoretical knowledge but actually put these vital skills (53) ______ practice.\n\nHowever, integrating soft skills training into traditional frameworks presents challenges, (54) ______ standard grading systems are often ill-equipped to measure subjective growth. Despite these structural hurdles, institutions must persevere in balancing metrics with holistic growth. Ultimately, fostering adaptability prepares the next generation for an unpredictable future, ensuring they graduate (55) ______ prepared to face modern workplace challenges."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 2. Which section (A–D) contains the following information?",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 56,
+       "q": "Traditional land-clearing practices are considered a major contributor to the current ecological degradation.",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 2,
+       "explain": "C: đốt rơm rạ, phụ phẩm nông nghiệp là nguyên nhân chính."
+      },
+      {
+       "n": 57,
+       "q": "The visible decline in atmospheric quality has had a direct negative impact on regional commercial earnings.",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 1,
+       "explain": "B: du lịch, nhà hàng sụt giảm khách vì không khí ô nhiễm."
+      },
+      {
+       "n": 58,
+       "q": "Special tracking equipment is being utilized by authorities to spot illegal activities in restricted areas.",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 2,
+       "explain": "C: dùng ảnh vệ tinh để giám sát đốt lộ thiên và xử phạt."
+      },
+      {
+       "n": 59,
+       "q": "Medical authorities are recommending that certain segments of the population limit their open-air exposure.",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 0,
+       "explain": "A: khuyên trẻ em và người già tránh ra ngoài."
+      },
+      {
+       "n": 60,
+       "q": "Educational initiatives aim to empower regional citizens to observe environmental indicators on their own.",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "answer": 3,
+       "explain": "D: chiến dịch giúp cộng đồng tự theo dõi chỉ số chất lượng không khí."
+      }
+     ],
+     "passage": "THE SILENT THREAT OF AIR POLLUTION\n\nHow is the environmental crisis affecting regional health and everyday life in Southeast Asia? Below are four viewpoints exploring the alarming levels of atmospheric contamination and the comprehensive efforts required to cope with its consequences.\n\nA. In several northern provinces, toxic smog has reached dangerous level, causing a huge increase number of patients in hospital admissions. Dense layers of fine particulate matter, known as PM2.5, are covering major cities, making breathing hazardous for vulnerable citizens. Medical professionals report that thousands of residents have sought urgent treatment for respiratory issues and severe eye irritations over the past few weeks. Health agencies are distributing protective face masks and strongly advising people, particularly children and the elderly, to avoid spending time outdoors until the hazardous haze clears.\n\nB. The environmental crisis is not just a health hazard; it is also damaging the local economy. Thick layers of dust have severely limited visibility, leading to multiple flight cancellations and delays that disrupt regional travel. Tourism, a major source of income for suburban areas, has experienced a sharp decline as international visitors change their travel itineraries to avoid contaminated zones. Restaurant owners and hospitality operators express deep concern over dwindling customer numbers, noting that the visible lack of clean air is discouraging commercial activities and affecting community livelihoods.\n\nC. Environmental researchers have identified agricultural burning and forest fires as the primary drivers behind this massive pollution. During the dry season, farmers frequently clear land by setting fire to agricultural waste, a traditional method that releases heavy volumes of smoke into the atmosphere. This situation is further worsened by stagnant weather patterns that trap toxic particles close to the ground, preventing them from blowing away. To address this, local enforcement units are employing advanced satellite imagery to monitor open burning and penalize landowners who violate environmental safety zones.\n\nD. Dealing with a transnational crisis of this scale requires strong cross-border cooperation and proactive civic engagement. Regional leaders are calling for coordinated policies to implement sustainable farming alternatives, replacing burning methods with modern bio-waste recycling systems. Concurrently, environmental educators are introducing campaigns to help community groups monitor local air quality indexes independently. By promoting a deeper scientific understanding of sustainable ecosystems, authorities believe future generations will be better equipped to reduce ecological degradation.",
+     "shared": true
+    },
+    {
+     "type": "mcq",
+     "title": "Part 3. Choose the best option to answer the questions.",
+     "points": 0.7,
+     "items": [
+      {
+       "n": 61,
+       "q": "What does the word \"shattered\" in paragraph 1 closest in meaning to?",
+       "options": [
+        "restored",
+        "destroyed",
+        "protected",
+        "followed"
+       ],
+       "answer": 1,
+       "explain": "shatter = phá vỡ → destroyed."
+      },
+      {
+       "n": 62,
+       "q": "What does the phrase \"these technological advancements\" in paragraph 4 refer to?",
+       "options": [
+        "Repetitive tasks and grammar corrections",
+        "Cultural nuances and subtle emotional cues",
+        "AI-driven applications and intelligent software platforms",
+        "Blended learning approaches and classroom instruction"
+       ],
+       "answer": 2,
+       "explain": "\"these technological advancements\" = các ứng dụng, nền tảng AI đã nêu."
+      },
+      {
+       "n": 63,
+       "q": "Which of the following is mentioned as a specific feature of AI-powered writing assistants?",
+       "options": [
+        "They can automatically translate essays into multiple languages.",
+        "They can grade papers faster than human teachers do.",
+        "They offer advanced vocabulary alternatives to improve writing.",
+        "They force students to memorize complex dictionary definitions."
+       ],
+       "answer": 2,
+       "explain": "\"suggesting sophisticated alternatives that enhance a user's writing style\"."
+      },
+      {
+       "n": 64,
+       "q": "What is the main idea of the passage?",
+       "options": [
+        "The historical shift from traditional classrooms to online universities.",
+        "The superiority of human teachers over modern software tools.",
+        "The technical process of developing speech-recognition algorithms.",
+        "The advantages, limitations, and balanced utilization of AI in English learning."
+       ],
+       "answer": 3,
+       "explain": "Bài nêu lợi ích, hạn chế và cách dùng AI cân bằng."
+      },
+      {
+       "n": 65,
+       "q": "Which of the following best paraphrases the underlined sentence of paragraph 3?",
+       "options": [
+        "Because language is social and cultural, AI programs often struggle to accurately understand emotional subtleties and idioms.",
+        "Native speakers prefer interacting with machines rather than dealing with cultural and context misunderstandings.",
+        "Emotional cues, cultural context and idioms are easy for modern technology to process without human intervention.",
+        "Students must avoid idioms, emotional cues and cultural contexts if they want to speak grammatically perfect English."
+       ],
+       "answer": 0,
+       "explain": "Ngôn ngữ gắn với xã hội, văn hóa nên máy móc thường không hiểu đúng các sắc thái cảm xúc, thành ngữ."
+      },
+      {
+       "n": 66,
+       "q": "Which of the following is NOT mentioned as a problem caused by an over-reliance on AI?",
+       "options": [
+        "A lack of emotional intelligence in conversation practice.",
+        "High financial subscription costs for advanced language applications.",
+        "The potential for students to develop a mechanical way of speaking.",
+        "Difficulties in understanding cultural nuances and idiomatic expressions."
+       ],
+       "answer": 1,
+       "explain": "Bài không nhắc đến chi phí đăng ký cao."
+      },
+      {
+       "n": 67,
+       "q": "What can be inferred from the passage about the ideal future of language education?",
+       "options": [
+        "Human teachers will eventually be replaced completely by superior AI systems.",
+        "Technology and human educators should be combined to create the best learning experience.",
+        "AI systems should only be used by advanced students who already know cultural nuances.",
+        "Traditional classrooms without technology are the most effective way to learn English."
+       ],
+       "answer": 1,
+       "explain": "\"a harmonious partnership between human empathy and technological precision\"."
+      }
+     ],
+     "passage": "POTENTIALS OF AI IN ENGLISH LEARNING\n\nThe integration of Artificial Intelligence (AI) into educational systems has fundamentally revolutionized how students approach language acquisition, particularly in mastering English. Traditionally, learning a second language required intensive classroom instruction, rigid grammar drills, and limited opportunities for interactive conversation. However, the emergence of AI-driven applications has shattered these conventional boundaries, offering language learners highly flexible, personalized, and engaging tools that accommodate individual study preferences and varying levels of proficiency.\n\nOne of the primary benefits of AI in English education is the provision of instantaneous feedback. Advanced speech-recognition software allows learners to practice speaking and pronunciation in real time without the fear of public embarrassment. These intelligent platforms instantly detect accent inconsistencies and phonetic errors, guiding students to adjust their intonation immediately. Furthermore, AI-powered writing assistants evaluate essays by analyzing grammatical structures and vocabulary choices, suggesting sophisticated alternatives that enhance a user's writing style and overall comprehension.\n\nHowever, relying heavily on automated systems for language education presents notable drawbacks. The most critical issue is the lack of genuine cultural nuance and emotional intelligence in AI interactions. Language is inherently social and deeply tied to cultural contexts, idioms, and subtle emotional cues that machines often fail to interpret accurately. Consequently, over-reliance on technology can lead to mechanical language use, where students speak grammatically perfect English but struggle to navigate natural, spontaneous conversations with native speakers.\n\nTo optimize these technological advancements, educators must advocate for a blended learning approach. AI should not be viewed as a total replacement for human instructors, but rather as a complementary tool that enhances classroom learning. While software can efficiently handle repetitive tasks, vocabulary memorization, and basic grammar corrections, human teachers remain indispensable for cultivating critical thinking, explaining cultural subtleties, and fostering authentic communication. Ultimately, the future of English learning lies in a harmonious partnership between human empathy and technological precision."
+    },
+    {
+     "type": "mcq",
+     "title": "Part 4 (68–71). Choose the correct heading for each paragraph (i–vi).",
+     "points": 0.4,
+     "items": [
+      {
+       "n": 68,
+       "q": "Paragraph A",
+       "options": [
+        "The role of chemical and physical signals",
+        "Why individual sacrifice ensures group survival",
+        "The evolution of different ant species",
+        "A decentralized approach to task management",
+        "Collective intelligence versus individual limitations",
+        "The impact of diet on colony hierarchy"
+       ],
+       "answer": 4,
+       "explain": "A: cá thể kiến hạn chế nhưng tập thể có \"swarm intelligence\"."
+      },
+      {
+       "n": 69,
+       "q": "Paragraph B",
+       "options": [
+        "The role of chemical and physical signals",
+        "Why individual sacrifice ensures group survival",
+        "The evolution of different ant species",
+        "A decentralized approach to task management",
+        "Collective intelligence versus individual limitations",
+        "The impact of diet on colony hierarchy"
+       ],
+       "answer": 3,
+       "explain": "B: phân công lao động không do thủ lĩnh trung tâm mà tự hình thành."
+      },
+      {
+       "n": 70,
+       "q": "Paragraph C",
+       "options": [
+        "The role of chemical and physical signals",
+        "Why individual sacrifice ensures group survival",
+        "The evolution of different ant species",
+        "A decentralized approach to task management",
+        "Collective intelligence versus individual limitations",
+        "The impact of diet on colony hierarchy"
+       ],
+       "answer": 0,
+       "explain": "C: pheromone (hóa học), tín hiệu xúc giác và rung động (vật lý)."
+      },
+      {
+       "n": 71,
+       "q": "Paragraph D",
+       "options": [
+        "The role of chemical and physical signals",
+        "Why individual sacrifice ensures group survival",
+        "The evolution of different ant species",
+        "A decentralized approach to task management",
+        "Collective intelligence versus individual limitations",
+        "The impact of diet on colony hierarchy"
+       ],
+       "answer": 1,
+       "explain": "D: hy sinh cá nhân vì sự tồn tại của đàn."
+      }
+     ],
+     "passage": "ANTS' SOCIETY: A LESSON TO BE LEARNT\n\nA. Ants are often dismissed as mere garden pests, yet they inhabit one of the most sophisticated social structures in the animal kingdom. Unlike solitary insects, ants live in highly organized colonies that function as a single \"superorganism\". This means that while an individual ant may possess limited intelligence, the collective behavior of the colony exhibits a remarkable level of problem-solving and strategic planning. This phenomenon, known as \"swarm intelligence\", allows ants to navigate complex environments, manage resources, and defend their territory with a level of efficiency that rivals human logistical systems.\n\nB. The foundation of this success lies in a strict division of labor. Within a colony, roles are not assigned by a central leader but emerge through a decentralized process based on age, size, and the immediate needs of the group. Younger workers typically remain within the nest to tend to the queen and the larvae, while older, more experienced ants take on the hazardous task of foraging for food. This transition is not merely behavioral; in some species, it involves physiological changes. This fluid yet disciplined structure ensures that the colony can adapt to internal changes or external threats without the need for constant oversight.\n\nC. Communication is the \"glue\" that holds this intricate society together. Since ants cannot speak, they rely on an elaborate system of chemical signals called pheromones. When a scout finds a food source, it leaves a chemical trail for others to follow. The strength of the trail is reinforced as more ants use it, creating a \"feedback loop\" that directs the workforce to the most abundant resources. Furthermore, ants use tactile signals and vibrations to convey urgency or danger. By studying these mechanisms, researchers in robotics and computer science are developing algorithms to improve how autonomous vehicles and data networks operate.\n\nD. Beyond efficiency, the ant colony offers a profound lesson in altruism. Individual ants frequently sacrifice their own well-being, and even their lives, for the survival of the colony. For instance, some species have \"door-keeper\" ants with heads shaped specifically to plug the entrance of the nest, while others will explode to release toxic chemicals when under attack. This selflessness is driven by genetic relatedness; because members of a colony are closely related, ensuring the survival of the queen and her offspring is the most effective way to pass on their genetic legacy. It is a stark reminder that in nature, cooperation is often a more powerful survival strategy than competition.",
+     "labels": [
+      "i",
+      "ii",
+      "iii",
+      "iv",
+      "v",
+      "vi"
+     ],
+     "shared": true
+    },
+    {
+     "type": "mcq",
+     "title": "Part 4 (72–75). TRUE / FALSE / NOT GIVEN",
+     "points": 0.4,
+     "items": [
+      {
+       "n": 72,
+       "q": "The queen ant actively assigns specific tasks to each worker based on their age.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 1,
+       "explain": "\"roles are not assigned by a central leader\" → FALSE."
+      },
+      {
+       "n": 73,
+       "q": "Pheromone trails become more potent as the number of ants using them increases.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 0,
+       "explain": "\"The strength of the trail is reinforced as more ants use it\" → TRUE."
+      },
+      {
+       "n": 74,
+       "q": "Scientific industries are applying ant communication principles to modern technology.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 0,
+       "explain": "Robotics, khoa học máy tính đang phát triển thuật toán dựa trên cơ chế này → TRUE."
+      },
+      {
+       "n": 75,
+       "q": "\"Door-keeper\" ants are the most aggressive members of the colony.",
+       "options": [
+        "True",
+        "False",
+        "Not Given"
+       ],
+       "answer": 2,
+       "explain": "Bài chỉ nói đầu của chúng có hình dạng để bịt cửa tổ, không nói hung hăng nhất → NOT GIVEN."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "SECTION IV: WRITING",
+   "parts": [
+    {
+     "type": "rewrite",
+     "title": "Part 1. Finish each sentence so that it means the same.",
+     "points": 0.5,
+     "items": [
+      {
+       "n": 76,
+       "q": "Mai didn't remember that she had had the English club meeting until her friend called her.",
+       "word": "",
+       "frame": "Only after ___",
+       "answers": [
+        "her friend called her did Mai remember that she had had the English club meeting",
+        "her friend had called her did Mai remember that she had had the English club meeting",
+        "her friend called her did Mai remember the English club meeting",
+        "her friend called her did Mai remember that she had the English club meeting",
+        "her friend called did Mai remember that she had had the English club meeting"
+       ],
+       "explain": "Only after + mệnh đề + trợ động từ + S + V (đảo ngữ)."
+      },
+      {
+       "n": 77,
+       "q": "The young programmer developed a revolutionary app, and her dedication inspired the whole class.",
+       "word": "",
+       "frame": "The young programmer, whose ___",
+       "answers": [
+        "dedication inspired the whole class, developed a revolutionary app"
+       ],
+       "explain": "Mệnh đề quan hệ không xác định với whose + N."
+      },
+      {
+       "n": 78,
+       "q": "They expect that the principal will announce the winner of the STEM Contest tomorrow.",
+       "word": "",
+       "frame": "The principal is ___",
+       "answers": [
+        "expected to announce the winner of the STEM Contest tomorrow"
+       ],
+       "explain": "Bị động với động từ tường thuật: S + is expected + to V."
+      },
+      {
+       "n": 79,
+       "q": "It is absolutely useless to try to memorize the entire textbook the night before the final exam.",
+       "word": "",
+       "frame": "There is no point ___",
+       "answers": [
+        "trying to memorize the entire textbook the night before the final exam",
+        "in trying to memorize the entire textbook the night before the final exam",
+        "trying to memorise the entire textbook the night before the final exam",
+        "in trying to memorise the entire textbook the night before the final exam"
+       ],
+       "explain": "There is no point (in) + V-ing = làm … là vô ích."
+      },
+      {
+       "n": 80,
+       "q": "The last time Sophia interacted with her pen pal from France was two months ago.",
+       "word": "",
+       "frame": "Sophia has not ___",
+       "answers": [
+        "interacted with her pen pal from France for two months",
+        "interacted with her French pen pal for two months"
+       ],
+       "explain": "The last time … was + khoảng thời gian ago = S + has not V3 + for + khoảng thời gian."
+      }
+     ]
+    },
+    {
+     "type": "essay",
+     "title": "Part 2. Email writing (70–80 words)",
+     "points": 0.5,
+     "items": [],
+     "graded": false,
+     "prompt": "You are Minh and you have just started a new online course. Email a friend - David, to tell him about the course and why you enjoy it so much. Your email MUST be between 70 and 80 words.",
+     "guide": "Bố cục email: Hi David, → mở đầu hỏi thăm ngắn. Nội dung: tên khóa học (VD: khóa luyện nói tiếng Anh/khóa lập trình), học bao lâu/mấy buổi; lý do thích: giáo viên nhiệt tình, bài học tương tác, linh hoạt thời gian, có bạn học khắp nơi. Rủ David cùng tham gia. Kết: Best wishes, Minh. Đảm bảo 70–80 từ.",
+     "words": 80
+    },
+    {
+     "type": "essay",
+     "title": "Part 3. Paragraph writing (140–160 words)",
+     "points": 1.5,
+     "items": [],
+     "graded": false,
+     "prompt": "Write an academic paragraph to discuss at least two of the following personal and social benefits of community volunteering: developing empathy, learning practical life skills, and strengthening community bonds. Your paragraph MUST be between 140 - 160 words.",
+     "guide": "Câu chủ đề: hoạt động tình nguyện mang lại nhiều lợi ích cho cá nhân và xã hội. Lợi ích 1 – phát triển sự thấu cảm: tiếp xúc với người già, trẻ em khó khăn → hiểu và chia sẻ. Lợi ích 2 – kỹ năng sống: làm việc nhóm, tổ chức, giao tiếp, giải quyết vấn đề. Lợi ích 3 – gắn kết cộng đồng: mọi người cùng hướng tới mục tiêu chung, tin tưởng nhau hơn. Câu kết: khuyến khích học sinh tham gia tình nguyện thường xuyên.",
+     "words": 150
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+POLYGLOT – ỨNG DỤNG LUYỆN NGOẠI NGỮ (PWA) – v1.4.0
+=====================================================
+
+A. CHẠY THỬ TRÊN MÁY TÍNH
+1. Giải nén file zip.
+2. Mở cửa sổ lệnh (PowerShell) trong thư mục polyglot-pwa, chạy:
+      python -m http.server 5173
+   (cần cài Python: https://www.python.org — hoặc dùng: npx serve .)
+3. Mở trình duyệt: http://localhost:5173
+   Lưu ý: KHÔNG mở trực tiếp file index.html bằng double-click (sẽ không chạy).
+
+B. CÀI LÊN ĐIỆN THOẠI ANDROID (miễn phí, qua GitHub Pages)
+1. Tạo tài khoản https://github.com → New repository (đặt tên vd: polyglot, chọn Public).
+2. Bấm "uploading an existing file" → kéo thả TOÀN BỘ nội dung bên trong thư mục polyglot-pwa
+   (index.html phải nằm ở gốc repo) → Commit changes.
+3. Settings → Pages → Source: "Deploy from a branch", Branch: main, thư mục /(root) → Save.
+4. Sau 1–2 phút, link có dạng: https://<tên-tài-khoản>.github.io/polyglot/
+5. Mở link trên Chrome Android → menu ⋮ → "Cài đặt ứng dụng" / "Thêm vào màn hình chính".
+   Ứng dụng sẽ có biểu tượng riêng và chạy cả khi không có mạng (nội dung đã mở).
+   Cách khác: Vercel (https://vercel.com) → Add New Project → kéo thả thư mục polyglot-pwa → Deploy.
+   Lưu ý bản quyền: đề thi chuyên thuộc các Sở GD&ĐT; nên đặt repo ở chế độ riêng tư nếu có thể
+   hoặc xoá thư mục exams/ trước khi đăng công khai.
+
+C. SỬ DỤNG
+- Thanh dưới: Trang chủ · Học · Luyện tập · Ôn tập · Lỗi sai.
+- Đổi ngôn ngữ (EN/RU/FR/DE) bằng nút cờ trên cùng.
+- Học: flashcard (từ đồng/trái nghĩa, V2/V3), bảng chữ cái; bấm loa để nghe phát âm.
+- Luyện tập: ngữ pháp, viết lại câu, word formation, phát âm (nói vào micro, sai phải nói lại),
+  nghe (trắc nghiệm, chép chính tả), đọc hiểu, và 🏆 Luyện đề thi chuyên Anh (khi chọn tiếng Anh).
+- Luyện đề: chọn đề → "Bắt đầu tính giờ" hoặc "Luyện tự do" → Nộp bài → xem điểm (thang 10),
+  đáp án, giải thích; "Chỉ xem câu sai", "Lưu câu sai" (sang mục Lỗi sai).
+  Nếu câu trả lời của bạn đúng theo cách khác: bấm "✓ Bài của tôi cũng đúng – tính điểm".
+  Phần nghe không chấm (không có file audio). Bài luận chấm bằng AI nếu có Gemini key.
+- Ôn tập: lặp lại ngắt quãng (SM-2); "Học lại ngay" để ôn tiếp các thẻ vừa sai.
+- Lỗi sai: xem lại lỗi, ghi chú, đánh dấu đã sửa.
+
+D. AI GEMINI (tuỳ chọn)
+1. Lấy key miễn phí tại https://aistudio.google.com/apikey
+2. Vào Cài đặt (⚙) → dán key → Lưu. Key chỉ lưu trong máy bạn.
+   Dùng để: chấm câu viết lại, giải thích lỗi, chấm bài luận, tạo bài tập mới.
+
+E. SAO LƯU TIẾN ĐỘ
+Cài đặt → Xuất dữ liệu (file JSON) / Nhập dữ liệu. Nên xuất trước khi đổi máy hoặc xoá dữ liệu trình duyệt.
+
+F. DÀNH CHO NGƯỜI MUỐN THÊM ĐỀ
+Thư mục exam-src: viết spec trong specs/, chạy:  cd exam-src  →  python -I build.py

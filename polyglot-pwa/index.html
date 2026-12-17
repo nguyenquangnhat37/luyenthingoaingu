@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="description" content="Ứng dụng ôn luyện ngoại ngữ: Tiếng Anh, Nga, Pháp, Đức – Flashcard, ngữ pháp, phát âm, nghe, đọc hiểu, lặp lại ngắt quãng và AI Gemini.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <title>Polyglot – Ôn luyện ngoại ngữ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="bg-slate-100 text-slate-800 antialiased">
+  <div id="app" class="max-w-md mx-auto min-h-screen flex flex-col bg-slate-50 shadow-sm">
+    <!-- Thanh tiêu đề -->
+    <header class="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-slate-200 safe-top">
+      <div class="h-14 px-2 flex items-center gap-1">
+        <button id="back-btn" class="hidden w-10 h-10 rounded-full grid place-items-center hover:bg-slate-100 active:bg-slate-200" aria-label="Quay lại">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+        <h1 id="page-title" class="flex-1 px-2 text-lg font-bold truncate">Polyglot</h1>
+        <span id="offline-badge" class="hidden text-[11px] font-semibold bg-amber-100 text-amber-700 rounded-full px-2 py-0.5">Ngoại tuyến</span>
+        <button id="lang-btn" class="h-10 px-3 rounded-full flex items-center gap-1 bg-indigo-50 text-indigo-700 font-semibold active:bg-indigo-100" aria-label="Đổi ngôn ngữ">
+          <span id="lang-flag" class="text-xl leading-none">🇬🇧</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <a href="#/settings" class="w-10 h-10 rounded-full grid place-items-center hover:bg-slate-100 active:bg-slate-200" aria-label="Cài đặt">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.3 4.3c.4-1.8 3-1.8 3.4 0a1.7 1.7 0 002.6 1.1c1.5-.9 3.3.8 2.4 2.4a1.7 1.7 0 001 2.5c1.8.5 1.8 3 0 3.5a1.7 1.7 0 00-1 2.5c.9 1.6-.9 3.4-2.4 2.4a1.7 1.7 0 00-2.6 1.1c-.4 1.8-3 1.8-3.4 0a1.7 1.7 0 00-2.6-1.1c-1.5.9-3.3-.8-2.4-2.4a1.7 1.7 0 00-1-2.5c-1.8-.5-1.8-3 0-3.5a1.7 1.7 0 001-2.5c-.9-1.6.9-3.4 2.4-2.4a1.7 1.7 0 002.6-1.1z"/><circle cx="12" cy="12" r="3"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <!-- Nội dung màn hình -->
+    <main id="view" class="flex-1 px-4 pt-4 pb-28"></main>
+
+    <!-- Thanh điều hướng dưới cùng (giống app native) -->
+    <nav class="fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 safe-bottom">
+      <div class="max-w-md mx-auto grid grid-cols-5 h-16 text-[11px] font-medium text-slate-500">
+        <a href="#/home" data-tab="home" class="nav-tab">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 11.5L12 4l9 7.5M5 10v10h5v-6h4v6h5V10"/></svg>
+          <span>Trang chủ</span>
+        </a>
+        <a href="#/learn" data-tab="learn" class="nav-tab">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5m0-13c2-1.5 5-2 8-1.5v13c-3-.5-6 0-8 1.5m0-13v13"/></svg>
+          <span>Học</span>
+        </a>
+        <a href="#/practice" data-tab="practice" class="nav-tab">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3a3 3 0 00-3 3v6a3 3 0 006 0V6a3 3 0 00-3-3zM5 11a7 7 0 0014 0M12 18v3"/></svg>
+          <span>Luyện tập</span>
+        </a>
+        <a href="#/review" data-tab="review" class="nav-tab relative">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v6h6M20 20v-6h-6M5.5 15a7.5 7.5 0 0012.6 2.4M18.5 9A7.5 7.5 0 005.9 6.6"/></svg>
+          <span>Ôn tập</span>
+          <b id="due-badge" class="hidden absolute top-1.5 left-1/2 ml-2 min-w-[18px] h-[18px] px-1 rounded-full bg-rose-500 text-white text-[10px] leading-[18px] text-center"></b>
+        </a>
+        <a href="#/mistakes" data-tab="mistakes" class="nav-tab">
+          <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v4m0 3.5h.01M10.3 3.9L2.4 17.5A2 2 0 004.1 20.5h15.8a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg>
+          <span>Lỗi sai</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <div id="toast-root" class="fixed top-16 inset-x-0 z-50 flex flex-col items-center gap-2 pointer-events-none px-4"></div>
+  <div id="sheet-root"></div>
+
+  <noscript><p style="padding:2rem;text-align:center">Ứng dụng cần bật JavaScript.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
